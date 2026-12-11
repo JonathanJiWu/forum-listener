@@ -2,7 +2,7 @@
 "use strict";
 
 (() => {
-  const HOW = "https://github.com/JonathanJiWu/reddit-listener#quick-start";
+  const HOW = "https://github.com/JonathanJiWu/forum-listener#quick-start";
   const MESSAGES = {
     "": "This is a read-only demo, so this needs your own copy of Forum Listener.",
     reddit: "The threads in this demo are made up, so there's no Reddit page to open.",
