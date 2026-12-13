@@ -1,9 +1,5 @@
 {
-  "favorites": [
-    "AskHistorians",
-    "books"
-  ],
-  "long_reads": [
+  "deep_answers": [
     {
       "about": "Historians answer in depth and cite their sources. Short or unsourced replies are removed.",
       "name": "AskHistorians",
@@ -94,6 +90,10 @@
       "name": "IAmA",
       "topic": "Everyday questions"
     }
+  ],
+  "favorites": [
+    "AskHistorians",
+    "books"
   ],
   "recent": [],
   "suggestions": [

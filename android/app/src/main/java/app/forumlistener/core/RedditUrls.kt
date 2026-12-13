@@ -185,7 +185,7 @@ object RedditUrls {
         return BrowseTarget(BrowseTarget.Kind.SEARCH, "https://www.reddit.com/search/?q=" + quotePlus(text))
     }
 
-    /** Reddit's `t=` values for a subreddit's top posts, with their labels (as in listener/reddit/long_reads.py). */
+    /** Reddit's `t=` values for a subreddit's top posts, with their labels (as in listener/reddit/deep_answers.py). */
     val TOP_PERIODS = listOf("week" to "This week", "month" to "This month", "year" to "This year", "all" to "All time")
     const val DEFAULT_TOP_PERIOD = "month"
 

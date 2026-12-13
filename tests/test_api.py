@@ -20,7 +20,7 @@ from fastapi.testclient import TestClient
 
 from listener import services
 from listener.jobs import JobRunner
-from listener.reddit import long_reads
+from listener.reddit import deep_answers
 from listener.tts.tone import ToneEngine
 from listener.web import create_app
 
@@ -422,14 +422,14 @@ def test_browse_shortcuts_are_shared_with_the_web(client, app):
     auth = _pair(client, app)
     start = client.get("/api/v1/browse", headers=auth).json()
     assert start["favorites"] == [] and "AskHistorians" in start["suggestions"]
-    assert start["long_reads"][0] == {"name": "AskHistorians", "topic": "History and society",
-                                      "about": long_reads.LONG_READS[0].about}
-    assert [pick["name"] for pick in start["long_reads"]] == list(services.BROWSE_SUGGESTIONS)
+    assert start["deep_answers"][0] == {"name": "AskHistorians", "topic": "History and society",
+                                      "about": deep_answers.PICKS[0].about}
+    assert [pick["name"] for pick in start["deep_answers"]] == list(services.BROWSE_SUGGESTIONS)
     saved = client.put("/api/v1/browse/favorites", json={"favorites": ["r/AskHistorians", "books", "BOOKS"]},
                        headers=auth).json()
     contract("browse", saved)
     assert saved["favorites"] == ["AskHistorians", "books"] and "AskHistorians" not in saved["suggestions"]
-    assert saved["long_reads"][0]["name"] == "AskHistorians"  # the picks stay; the app stars the favorites
+    assert saved["deep_answers"][0]["name"] == "AskHistorians"  # the picks stay; the app stars the favorites
     assert "r/books" in client.get("/browse").text  # the web page shows the same list
     bad = client.put("/api/v1/browse/favorites", json={"favorites": ["not a sub!"]}, headers=auth)
     assert bad.status_code == 422 and "isn't a subreddit" in bad.json()["detail"]

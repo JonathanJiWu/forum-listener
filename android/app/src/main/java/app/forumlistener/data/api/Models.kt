@@ -66,16 +66,16 @@ data class MeResponse(val device: Device)
 @Serializable
 data class RecentThread(val id: String, val title: String, val subreddit: String? = null, val url: String? = null)
 
-/** A subreddit the Browse page suggests for its long, careful answers; the app opens its top posts. */
+/** A subreddit the Browse page suggests under Deep answers, for its long, careful answers; the app opens its top posts. */
 @Serializable
 data class SubredditPick(val name: String, val topic: String = "", val about: String = "")
 
 @Serializable
 data class BrowseStart(
     val favorites: List<String> = emptyList(),
-    /** The same picks by name only, as servers from before [longReads] send them. */
+    /** The same picks by name only, as servers from before [deepAnswers] send them. */
     val suggestions: List<String> = emptyList(),
-    val longReads: List<SubredditPick> = emptyList(),
+    val deepAnswers: List<SubredditPick> = emptyList(),
     val recent: List<RecentThread> = emptyList(),
 )
 

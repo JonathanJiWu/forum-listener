@@ -33,7 +33,7 @@ from listener import __version__, services
 from listener.config import Settings, get_settings
 from listener.jobs import JOB_LABELS, Worker
 from listener.pipeline.render import script_to_text, to_markdown
-from listener.reddit import long_reads
+from listener.reddit import deep_answers
 from listener.reddit.capture import MAX_BUNDLE_BYTES, CaptureError
 from listener.reddit.urls import browse_target, parse_reddit_url
 from listener.store import Store
@@ -617,24 +617,24 @@ async def episode_delete(request: Request, episode_id: str):
 
 # ------------------------------------------------------------------ browse
 @router.get("/browse", response_class=HTMLResponse)
-def browse(request: Request, t: str = long_reads.DEFAULT_PERIOD):
+def browse(request: Request, t: str = deep_answers.DEFAULT_PERIOD):
     """Reddit can't be shown inside this page, so Browse opens it in a tab next to this one.
 
     With the extension installed, every thread there gets a "Digest this thread" button. `t` is the
-    period of the long-read picks' top posts (week, month, year or all); browse.js changes it in place.
+    period of the Deep answers picks' top posts (week, month, year or all); browse.js changes it in place.
     """
     ctx = _ctx(request)
     favorites = services.get_favorites(ctx.store)
     taken = {f.lower() for f in favorites}
-    period = long_reads.period_or_default(t)
+    period = deep_answers.period_or_default(t)
     topics: dict[str, list[dict[str, Any]]] = {}
-    for pick in long_reads.LONG_READS:
+    for pick in deep_answers.PICKS:
         topics.setdefault(pick.topic, []).append({
-            "name": pick.name, "about": pick.about, "url": long_reads.top_url(pick.name, period),
+            "name": pick.name, "about": pick.about, "url": deep_answers.top_url(pick.name, period),
             "favorite": pick.name.lower() in taken})
     recent = ctx.store.list_threads()[:12]
     return page(request, "browse.html", favorites=favorites, topics=topics, period=period,
-                periods=long_reads.TOP_PERIODS, recent=recent, server_url=public_base(request))
+                periods=deep_answers.TOP_PERIODS, recent=recent, server_url=public_base(request))
 
 
 @router.get("/browse/go")
@@ -652,8 +652,8 @@ async def browse_favorites(request: Request):
     store = _ctx(request).store
     names = services.get_favorites(store)
     back = "/browse"
-    if form.get("from") == "picks":  # a long-read pick's star: back to the picks, with the same period
-        back = "/browse?" + urlencode({"t": long_reads.period_or_default(str(form.get("t") or ""))}) + "#long-reads"
+    if form.get("from") == "picks":  # a Deep answers pick's star: back to the picks, with the same period
+        back = "/browse?" + urlencode({"t": deep_answers.period_or_default(str(form.get("t") or ""))}) + "#deep-answers"
     name = services.clean_subreddit(str(form.get("name") or ""))
     if name is None:
         return redirect(back, "Type a subreddit name, like r/AskHistorians.", "error")

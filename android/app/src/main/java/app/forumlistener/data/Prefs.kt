@@ -27,7 +27,7 @@ data class AppSettings(
     val skipForwardS: Int = 30,
     val downloadOnWifiOnly: Boolean = false,
     val notificationsAsked: Boolean = false,
-    /** The period of the top posts the Browse page's long-read picks open (Reddit's `t=`). */
+    /** The period of the top posts the Browse page's Deep answers picks open (Reddit's `t=`). */
     val topPeriod: String = RedditUrls.DEFAULT_TOP_PERIOD,
 ) {
     companion object {

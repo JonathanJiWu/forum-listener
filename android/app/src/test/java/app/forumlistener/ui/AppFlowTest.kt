@@ -278,7 +278,7 @@ class AppFlowTest {
     }
 
     @Test
-    fun `the browser's start page suggests long reads and opens their top posts`() {
+    fun `the browser's start page suggests deep answers and opens their top posts`() {
         pair()
         show()
         waitFor(title)

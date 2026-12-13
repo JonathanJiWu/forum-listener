@@ -112,7 +112,7 @@ class BrowseViewModel(private val container: AppContainer) : ViewModel() {
         viewModelScope.launch { _start.value = load { container.api.browse() } }
     }
 
-    /** This phone's settings: the long-read picks open the top posts of the period chosen there. */
+    /** This phone's settings: the Deep answers picks open the top posts of the period chosen there. */
     val settings: StateFlow<AppSettings> = container.prefs.settings
 
     fun setTopPeriod(period: String) {
@@ -394,7 +394,7 @@ private fun StartPage(
 ) {
     val data = start.valueOrNull
     val favorites = data?.favorites.orEmpty()
-    val picks = data?.longReads.orEmpty()
+    val picks = data?.deepAnswers.orEmpty()
     LazyColumn(Modifier.fillMaxSize().readingWidth(), contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp)) {
         item {
             Text("Browse Reddit", style = MaterialTheme.typography.headlineSmall)
@@ -457,7 +457,7 @@ private fun StartPage(
             }
             AddFavorite(onAddFavorite, enabled = data != null)
             val suggestions = data?.suggestions.orEmpty()
-            if (picks.isEmpty() && suggestions.isNotEmpty()) { // a server from before the long-read picks
+            if (picks.isEmpty() && suggestions.isNotEmpty()) { // a server from before Deep answers
                 Spacer(Modifier.height(8.dp))
                 Text("Ideas", style = MaterialTheme.typography.labelLarge)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -468,8 +468,8 @@ private fun StartPage(
             }
         }
         if (picks.isNotEmpty()) {
-            item(key = "long-reads") {
-                SectionTitle("Long reads")
+            item(key = "deep-answers") {
+                SectionTitle("Deep answers")
                 Text(
                     "Subreddits where people ask a real question and others take the time to answer it properly. " +
                         "Open one's top posts, pick a thread and tap Digest this thread.",

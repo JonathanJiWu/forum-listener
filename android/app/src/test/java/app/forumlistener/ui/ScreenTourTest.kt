@@ -137,9 +137,9 @@ class ScreenTourTest {
         tab("Browse")
         waitFor("Your subreddits", substring = true)
         shoot("phone-3-browse")
-        compose.onAllNodes(hasScrollToKeyAction()).onFirst().performScrollToKey("long-reads")
+        compose.onAllNodes(hasScrollToKeyAction()).onFirst().performScrollToKey("deep-answers")
         waitFor("Top posts of")
-        shoot("phone-3-browse-long-reads")
+        shoot("phone-3-browse-deep-answers")
         tab("Library")
         compose.waitUntil(10_000) { compose.onAllNodesWithContentDescription("Play").fetchSemanticsNodes().isNotEmpty() }
         shoot("phone-4-library")

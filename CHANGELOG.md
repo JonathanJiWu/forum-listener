@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **Long reads on the Browse page** (web and Android): 18 subreddits where people ask a real question and others take the time to answer it properly, grouped by topic. Among them are r/AskHistorians, r/changemyview, r/askscience and r/NoStupidQuestions. Each one links to its top posts of the week, month, year or all time, and a star adds it to your subreddits. The period you choose is remembered. The API's `GET /api/v1/browse` sends the picks as `long_reads`; `suggestions` stays, with the same names, for the 0.1.0 app.
+- **Deep answers on the Browse page** (web and Android): 18 subreddits where people ask a real question and others take the time to answer it properly, grouped by topic. Among them are r/AskHistorians, r/changemyview, r/askscience and r/NoStupidQuestions. Each one links to its top posts of the week, month, year or all time, and a star adds it to your subreddits. The period you choose is remembered. The API's `GET /api/v1/browse` sends the picks as `deep_answers`; `suggestions` stays, with the same names, for the 0.1.0 app.
 
 ## 0.1.0 (December 2026)
 

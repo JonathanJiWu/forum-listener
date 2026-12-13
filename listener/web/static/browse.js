@@ -1,5 +1,5 @@
 /* The Browse page: say whether the capture extension will put a "Digest this thread" button on Reddit,
-   and switch the long-read picks between top posts of the week, month, year or all time. */
+   and switch the Deep answers picks between top posts of the week, month, year or all time. */
 "use strict";
 
 (() => {
@@ -12,13 +12,13 @@
   function show(period) {
     if (!periods.has(period)) return;
     form.querySelector(`input[name="t"][value="${period}"]`).checked = true;
-    document.querySelectorAll("#long-reads a[data-top]").forEach((link) => {
+    document.querySelectorAll("#deep-answers a[data-top]").forEach((link) => {
       const url = new URL(link.href);
       url.searchParams.set("t", period);
       link.href = url.href;
     });
     // The stars come back to this period after they save.
-    document.querySelectorAll('#long-reads form input[type="hidden"][name="t"]').forEach((input) => {
+    document.querySelectorAll('#deep-answers form input[type="hidden"][name="t"]').forEach((input) => {
       input.value = period;
     });
   }
