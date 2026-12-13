@@ -308,7 +308,7 @@ dialog .preview { background: var(--surface-2); border-radius: 8px; padding: 0.5
 .chip .link-button { text-decoration: none; font-size: 1.05rem; line-height: 1; padding: 0 0.3rem; color: var(--muted); }
 fieldset.period { border: 0; padding: 0; margin: 0.9rem 0 0.2rem; background: none; }
 fieldset.period legend { padding: 0; margin-bottom: 0.45rem; }
-#long-reads h3 { margin: 1.3rem 0 0.55rem; }
+#deep-answers h3 { margin: 1.3rem 0 0.55rem; }
 .picks .card { background: var(--surface-2); box-shadow: none; }
 .picks .card .actions { gap: 0.4rem 0.9rem; margin-bottom: 0; }
 .picks .card form { margin: 0; }
