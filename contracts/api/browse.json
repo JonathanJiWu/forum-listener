@@ -3,11 +3,116 @@
     "AskHistorians",
     "books"
   ],
+  "long_reads": [
+    {
+      "about": "Historians answer in depth and cite their sources. Short or unsourced replies are removed.",
+      "name": "AskHistorians",
+      "topic": "History and society"
+    },
+    {
+      "about": "Anthropologists and archaeologists on how people live, and lived.",
+      "name": "AskAnthropology",
+      "topic": "History and society"
+    },
+    {
+      "about": "Answers from the social sciences, with the research behind them.",
+      "name": "AskSocialScience",
+      "topic": "History and society"
+    },
+    {
+      "about": "Economists on prices, jobs, trade and policy, with the reasoning shown.",
+      "name": "AskEconomics",
+      "topic": "History and society"
+    },
+    {
+      "about": "Scientists answer questions about the natural world. Experts carry a flair, and guesses are removed.",
+      "name": "askscience",
+      "topic": "Science and how things work"
+    },
+    {
+      "about": "Physics questions, from everyday puzzles to black holes.",
+      "name": "AskPhysics",
+      "topic": "Science and how things work"
+    },
+    {
+      "about": "Engineers on how things are designed, built and fail, and on the work itself.",
+      "name": "AskEngineers",
+      "topic": "Science and how things work"
+    },
+    {
+      "about": "Complicated things explained in plain words.",
+      "name": "explainlikeimfive",
+      "topic": "Science and how things work"
+    },
+    {
+      "about": "Linguists on how languages work and change.",
+      "name": "asklinguistics",
+      "topic": "Science and how things work"
+    },
+    {
+      "about": "Someone posts a view and asks to be persuaded. Every reply has to argue against it.",
+      "name": "changemyview",
+      "topic": "Ideas and debate"
+    },
+    {
+      "about": "Philosophy questions answered by people who study it.",
+      "name": "askphilosophy",
+      "topic": "Ideas and debate"
+    },
+    {
+      "about": "Open questions that need more than a one-line answer.",
+      "name": "TrueAskReddit",
+      "topic": "Ideas and debate"
+    },
+    {
+      "about": "Any question, however basic. People answer patiently, often at length.",
+      "name": "NoStupidQuestions",
+      "topic": "Everyday questions"
+    },
+    {
+      "about": "Why is everyone talking about this? Answers explain the background.",
+      "name": "OutOfTheLoop",
+      "topic": "Everyday questions"
+    },
+    {
+      "about": "People who lived through it on what life was like.",
+      "name": "AskOldPeople",
+      "topic": "Everyday questions"
+    },
+    {
+      "about": "Detailed advice on debt, saving, budgets and retirement.",
+      "name": "personalfinance",
+      "topic": "Everyday questions"
+    },
+    {
+      "about": "Cooks explain the why behind cooking problems.",
+      "name": "AskCulinary",
+      "topic": "Everyday questions"
+    },
+    {
+      "about": "People with unusual jobs or lives answer whatever they're asked.",
+      "name": "IAmA",
+      "topic": "Everyday questions"
+    }
+  ],
   "recent": [],
   "suggestions": [
+    "AskAnthropology",
+    "AskSocialScience",
+    "AskEconomics",
+    "askscience",
+    "AskPhysics",
+    "AskEngineers",
     "explainlikeimfive",
+    "asklinguistics",
+    "changemyview",
+    "askphilosophy",
+    "TrueAskReddit",
+    "NoStupidQuestions",
+    "OutOfTheLoop",
+    "AskOldPeople",
     "personalfinance",
-    "AskScience",
-    "NoStupidQuestions"
+    "AskCulinary",
+    "IAmA"
   ]
 }

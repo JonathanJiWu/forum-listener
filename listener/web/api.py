@@ -18,6 +18,7 @@ from starlette.concurrency import run_in_threadpool
 
 from listener import __version__, services
 from listener.pipeline.render import to_markdown
+from listener.reddit import long_reads
 from listener.reddit.capture import MAX_BUNDLE_BYTES, CaptureError
 from listener.reddit.urls import parse_reddit_url
 from listener.web import presenters
@@ -111,12 +112,17 @@ def remove_device(request: Request, device_id: str, _device: Device):
 # ================================================================== browse
 @router.get("/browse")
 def browse(request: Request, _device: Device):
-    """The start page of the phone's Reddit browser: the same shortcuts as the web Browse page."""
+    """The start page of the phone's Reddit browser: the same shortcuts as the web Browse page.
+
+    `long_reads` are the subreddits the Browse page suggests, with a line about each; the app links to
+    their top posts. `suggestions` is the same list by name only, for app versions from before it.
+    """
     store = _ctx(request).store
     favorites = services.get_favorites(store)
     taken = {f.lower() for f in favorites}
     return {"favorites": favorites,
             "suggestions": [s for s in services.BROWSE_SUGGESTIONS if s.lower() not in taken],
+            "long_reads": long_reads.payload(),
             "recent": [{"id": t["id"], "title": t["title"], "subreddit": t["subreddit"], "url": t["url"]}
                        for t in store.list_threads()[:12]]}
 

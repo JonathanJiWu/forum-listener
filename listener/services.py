@@ -23,6 +23,7 @@ from listener.artifacts import ArtifactCache
 from listener.config import Settings
 from listener.pipeline.options import DigestOptions
 from listener.reddit.capture import MAX_BUNDLE_BYTES, CaptureError, coerce_bundle, load_bundle_bytes, parse_bytes
+from listener.reddit.long_reads import LONG_READS
 from listener.reddit.normalize import normalize_bundle
 from listener.schemas import Analysis, DigestDoc, Sentence
 from listener.snapshot import ThreadSnapshot
@@ -523,7 +524,8 @@ def progress_payload(row: dict[str, Any] | None, episode_id: str) -> dict[str, A
 
 # ------------------------------------------------------------------- browse
 BROWSE_FAVORITES = "browse_favorites"
-BROWSE_SUGGESTIONS = ("AskHistorians", "explainlikeimfive", "personalfinance", "AskScience", "books", "NoStupidQuestions")
+# The API's `suggestions`, for app versions from before the long-read picks (see listener/reddit/long_reads.py).
+BROWSE_SUGGESTIONS = tuple(pick.name for pick in LONG_READS)
 _SUBREDDIT_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_]{1,20}$")
 MAX_FAVORITES = 40
 

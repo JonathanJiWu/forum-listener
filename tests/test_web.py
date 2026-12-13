@@ -467,6 +467,29 @@ def test_browse_page_and_go_box(client, app):
     assert no_csrf.status_code == 403
 
 
+
+def test_browse_suggests_long_reads_with_links_to_their_top_posts(client, app):
+    page = client.get("/browse").text
+    assert 'id="long-reads"' in page and "<h3>Ideas and debate</h3>" in page
+    assert 'href="https://www.reddit.com/r/AskHistorians/top/?t=month"' in page
+    assert 'href="https://www.reddit.com/r/changemyview/top/?t=month"' in page
+    assert 'id="period-month" name="t" value="month" checked' in page
+    year = client.get("/browse", params={"t": "year"}).text
+    assert 'href="https://www.reddit.com/r/AskHistorians/top/?t=year"' in year and "/top/?t=month" not in year
+    assert 'value="year" checked' in year and 'name="t" value="year">' in year  # the stars keep the period
+    assert "/top/?t=month" in client.get("/browse", params={"t": "decade"}).text  # unknown: the default
+
+    csrf = _csrf(client)
+    star = {"csrf": csrf, "name": "askscience", "action": "add", "from": "picks", "t": "year"}
+    added = client.post("/browse/favorites", data=star, follow_redirects=False)
+    assert added.status_code == 303 and added.headers["location"] == "/browse?t=year#long-reads"
+    assert services.get_favorites(_store(app)) == ["askscience"]
+    page = client.get("/browse", params={"t": "year"}).text
+    assert 'href="https://www.reddit.com/r/askscience/"' in page  # now in "Your subreddits" too
+    assert 'aria-label="Remove r/askscience from your subreddits">★ In your subreddits' in page
+    odd = client.post("/browse/favorites", data={**star, "action": "remove", "t": "<b>"}, follow_redirects=False)
+    assert odd.headers["location"] == "/browse?t=month#long-reads" and services.get_favorites(_store(app)) == []
+
 def test_pairing_a_phone_from_settings(client, app):
     store = _store(app)
     settings_page = client.get("/settings").text

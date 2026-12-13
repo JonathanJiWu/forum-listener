@@ -36,6 +36,7 @@ import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.InputChip
@@ -80,6 +81,7 @@ import app.forumlistener.AppContainer
 import app.forumlistener.capture.CaptureState
 import app.forumlistener.core.Format
 import app.forumlistener.core.RedditUrls
+import app.forumlistener.data.AppSettings
 import app.forumlistener.data.api.BrowseStart
 import app.forumlistener.ui.common.Load
 import app.forumlistener.ui.common.LocalSnackbar
@@ -108,6 +110,13 @@ class BrowseViewModel(private val container: AppContainer) : ViewModel() {
 
     fun refresh() {
         viewModelScope.launch { _start.value = load { container.api.browse() } }
+    }
+
+    /** This phone's settings: the long-read picks open the top posts of the period chosen there. */
+    val settings: StateFlow<AppSettings> = container.prefs.settings
+
+    fun setTopPeriod(period: String) {
+        viewModelScope.launch { container.prefs.update { it.copy(topPeriod = period) } }
     }
 
     fun favorites(): List<String> = _start.value.valueOrNull?.favorites.orEmpty()
@@ -145,6 +154,7 @@ fun BrowseScreen(browser: BrowserController, vm: BrowseViewModel = containerView
     val state by browser.state.collectAsStateWithLifecycle()
     val capture by browser.capture.state.collectAsStateWithLifecycle()
     val start by vm.start.collectAsStateWithLifecycle()
+    val settings by vm.settings.collectAsStateWithLifecycle()
     val snackbar = LocalSnackbar.current
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
@@ -232,6 +242,8 @@ fun BrowseScreen(browser: BrowserController, vm: BrowseViewModel = containerView
                     onRemoveFavorite = { name ->
                         scope.launch { vm.setFavorite(name, false)?.let { snackbar.showSnackbar(it) } }
                     },
+                    period = settings.topPeriod,
+                    onPeriod = { vm.setTopPeriod(it) },
                     captureSupported = browser.captureSupported,
                 )
             } else {
@@ -376,9 +388,13 @@ private fun StartPage(
     onRetry: () -> Unit,
     onAddFavorite: (String) -> Unit,
     onRemoveFavorite: (String) -> Unit,
+    period: String,
+    onPeriod: (String) -> Unit,
     captureSupported: Boolean,
 ) {
     val data = start.valueOrNull
+    val favorites = data?.favorites.orEmpty()
+    val picks = data?.longReads.orEmpty()
     LazyColumn(Modifier.fillMaxSize().readingWidth(), contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp)) {
         item {
             Text("Browse Reddit", style = MaterialTheme.typography.headlineSmall)
@@ -417,7 +433,6 @@ private fun StartPage(
         }
         item {
             SectionTitle("Your subreddits")
-            val favorites = data?.favorites.orEmpty()
             if (favorites.isEmpty()) {
                 Text(
                     "Add the subreddits you read most. They show up on the web app's Browse page too.",
@@ -442,13 +457,59 @@ private fun StartPage(
             }
             AddFavorite(onAddFavorite, enabled = data != null)
             val suggestions = data?.suggestions.orEmpty()
-            if (suggestions.isNotEmpty()) {
+            if (picks.isEmpty() && suggestions.isNotEmpty()) { // a server from before the long-read picks
                 Spacer(Modifier.height(8.dp))
                 Text("Ideas", style = MaterialTheme.typography.labelLarge)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     for (name in suggestions) {
                         AssistChip(onClick = { onOpen("https://www.reddit.com/r/$name/") }, label = { Text("r/$name") })
                     }
+                }
+            }
+        }
+        if (picks.isNotEmpty()) {
+            item(key = "long-reads") {
+                SectionTitle("Long reads")
+                Text(
+                    "Subreddits where people ask a real question and others take the time to answer it properly. " +
+                        "Open one's top posts, pick a thread and tap Digest this thread.",
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                Spacer(Modifier.height(8.dp))
+                Text("Top posts of", style = MaterialTheme.typography.labelLarge)
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    for ((value, label) in RedditUrls.TOP_PERIODS) {
+                        FilterChip(selected = value == period, onClick = { onPeriod(value) }, label = { Text(label) })
+                    }
+                }
+            }
+            for ((topic, group) in picks.groupBy { it.topic }) {
+                if (topic.isNotEmpty()) {
+                    item(key = "topic:$topic") {
+                        Text(topic, style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(top = 12.dp, bottom = 2.dp))
+                    }
+                }
+                items(group, key = { "pick:${it.name}" }) { pick ->
+                    val starred = favorites.any { it.equals(pick.name, ignoreCase = true) }
+                    ListItem(
+                        onClick = { onOpen(RedditUrls.topPosts(pick.name, period)) },
+                        supportingContent = if (pick.about.isNotEmpty()) {
+                            { Text(pick.about) }
+                        } else {
+                            null
+                        },
+                        trailingContent = {
+                            IconButton(
+                                onClick = { if (starred) onRemoveFavorite(pick.name) else onAddFavorite(pick.name) },
+                                enabled = data != null,
+                            ) {
+                                Icon(
+                                    if (starred) Icons.Filled.Star else Icons.Outlined.StarOutline,
+                                    contentDescription = if (starred) "Remove r/${pick.name} from your subreddits" else "Add r/${pick.name} to your subreddits",
+                                )
+                            }
+                        },
+                    ) { Text("r/${pick.name}") }
                 }
             }
         }

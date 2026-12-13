@@ -7,6 +7,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import app.forumlistener.core.RedditUrls
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -26,6 +27,8 @@ data class AppSettings(
     val skipForwardS: Int = 30,
     val downloadOnWifiOnly: Boolean = false,
     val notificationsAsked: Boolean = false,
+    /** The period of the top posts the Browse page's long-read picks open (Reddit's `t=`). */
+    val topPeriod: String = RedditUrls.DEFAULT_TOP_PERIOD,
 ) {
     companion object {
         val MAX_COMMENT_CHOICES = listOf(500, 2000, 5000, 0) // 0: no cap
@@ -47,6 +50,7 @@ class AppPrefs(private val store: DataStore<Preferences>, scope: CoroutineScope)
             skipForwardS = p[SKIP_FORWARD] ?: 30,
             downloadOnWifiOnly = p[WIFI_ONLY] ?: false,
             notificationsAsked = p[NOTIFICATIONS_ASKED] ?: false,
+            topPeriod = RedditUrls.topPeriodOrDefault(p[TOP_PERIOD]),
         )
     }.stateIn(scope, SharingStarted.Eagerly, AppSettings())
 
@@ -62,6 +66,7 @@ class AppPrefs(private val store: DataStore<Preferences>, scope: CoroutineScope)
             p[SKIP_FORWARD] = next.skipForwardS
             p[WIFI_ONLY] = next.downloadOnWifiOnly
             p[NOTIFICATIONS_ASKED] = next.notificationsAsked
+            p[TOP_PERIOD] = RedditUrls.topPeriodOrDefault(next.topPeriod)
         }
     }
 
@@ -74,5 +79,6 @@ class AppPrefs(private val store: DataStore<Preferences>, scope: CoroutineScope)
         val SKIP_FORWARD = intPreferencesKey("skip_forward_s")
         val WIFI_ONLY = booleanPreferencesKey("download_wifi_only")
         val NOTIFICATIONS_ASKED = booleanPreferencesKey("notifications_asked")
+        val TOP_PERIOD = stringPreferencesKey("browse_top_period")
     }
 }

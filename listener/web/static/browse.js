@@ -1,5 +1,42 @@
-/* The Browse page: say whether the capture extension will put a "Digest this thread" button on Reddit. */
+/* The Browse page: say whether the capture extension will put a "Digest this thread" button on Reddit,
+   and switch the long-read picks between top posts of the week, month, year or all time. */
 "use strict";
+
+(() => {
+  const form = document.getElementById("period-form");
+  if (!form) return;
+  const KEY = "forum-listener.top-period";
+  const periods = new Set(Array.from(form.querySelectorAll('input[name="t"]'), (input) => input.value));
+  form.querySelectorAll("[data-no-js]").forEach((element) => { element.hidden = true; });
+
+  function show(period) {
+    if (!periods.has(period)) return;
+    form.querySelector(`input[name="t"][value="${period}"]`).checked = true;
+    document.querySelectorAll("#long-reads a[data-top]").forEach((link) => {
+      const url = new URL(link.href);
+      url.searchParams.set("t", period);
+      link.href = url.href;
+    });
+    // The stars come back to this period after they save.
+    document.querySelectorAll('#long-reads form input[type="hidden"][name="t"]').forEach((input) => {
+      input.value = period;
+    });
+  }
+
+  form.addEventListener("change", (event) => {
+    if (event.target.name !== "t") return;
+    show(event.target.value);
+    try { localStorage.setItem(KEY, event.target.value); } catch { /* storage is off: keep it for this page */ }
+    const here = new URL(window.location.href);
+    here.searchParams.set("t", event.target.value);
+    history.replaceState(history.state, "", here);
+  });
+
+  let remembered = null;
+  try { remembered = localStorage.getItem(KEY); } catch { /* storage is off */ }
+  const asked = new URLSearchParams(window.location.search).get("t");
+  if (asked || remembered) show(asked || remembered);
+})();
 
 (() => {
   const panel = document.getElementById("browse-extension");

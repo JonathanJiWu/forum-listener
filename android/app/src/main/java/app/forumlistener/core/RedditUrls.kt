@@ -185,6 +185,17 @@ object RedditUrls {
         return BrowseTarget(BrowseTarget.Kind.SEARCH, "https://www.reddit.com/search/?q=" + quotePlus(text))
     }
 
+    /** Reddit's `t=` values for a subreddit's top posts, with their labels (as in listener/reddit/long_reads.py). */
+    val TOP_PERIODS = listOf("week" to "This week", "month" to "This month", "year" to "This year", "all" to "All time")
+    const val DEFAULT_TOP_PERIOD = "month"
+
+    fun topPeriodOrDefault(period: String?): String =
+        period?.takeIf { p -> TOP_PERIODS.any { it.first == p } } ?: DEFAULT_TOP_PERIOD
+
+    /** A subreddit's top posts of the past week, month or year, or of all time. */
+    fun topPosts(subreddit: String, period: String? = DEFAULT_TOP_PERIOD): String =
+        "https://www.reddit.com/r/$subreddit/top/?t=${topPeriodOrDefault(period)}"
+
     /** Python's urllib.parse.quote_plus: letters, digits and _.-~ stay, spaces become +. */
     internal fun quotePlus(text: String): String = buildString {
         for (byte in text.toByteArray(Charsets.UTF_8)) {

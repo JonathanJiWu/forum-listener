@@ -9,6 +9,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasScrollToIndexAction
 import androidx.compose.ui.test.hasText
@@ -18,6 +19,7 @@ import androidx.compose.ui.test.isSelected
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -90,6 +92,7 @@ internal class FixtureServer : Dispatcher() {
             "GET" to "settings" -> 200 to "settings"
             "GET" to "devices" -> 200 to "devices"
             "GET" to "browse" -> 200 to "browse"
+            "PUT" to "browse/favorites" -> 200 to "browse"
             "POST" to "links" -> 200 to "link"
             else -> when {
                 method == "GET" && path.matches(Regex("jobs/[^/]+")) -> 200 to "job"
@@ -272,6 +275,32 @@ class AppFlowTest {
         // Never captured before, so it goes straight to the browser to capture it.
         waitFor("www.reddit.com/r/personalfinance/comments/pf1")
         assertTrue(fixtures.find("POST", "links")!!.body!!.utf8().contains("comments/pf1"))
+    }
+
+    @Test
+    fun `the browser's start page suggests long reads and opens their top posts`() {
+        pair()
+        show()
+        waitFor(title)
+        tab("Browse")
+        waitFor("Your subreddits")
+        scrollList("This year")
+        compose.onNode(hasText("This year") and isSelectable()).performClick()
+        // Shown as chosen, and saved on the phone for next time.
+        compose.waitUntil(5_000) { compose.onAllNodes(hasText("This year") and isSelected()).fetchSemanticsNodes().isNotEmpty() }
+        assertEquals("year", container.prefs.settings.value.topPeriod)
+        // A favorite already (browse.json): its star is filled, and the others' add it.
+        compose.onAllNodes(hasScrollToIndexAction()).onFirst()
+            .performScrollToNode(hasContentDescription("Remove r/AskHistorians from your subreddits"))
+        scrollList("r/changemyview")
+        compose.onNodeWithContentDescription("Add r/changemyview to your subreddits").performClick()
+        // (Reading the screen lets the app's main thread run while this waits.)
+        compose.waitUntil(5_000) {
+            compose.onAllNodesWithText("r/changemyview").fetchSemanticsNodes().isNotEmpty() && fixtures.find("PUT", "browse/favorites") != null
+        }
+        assertTrue(fixtures.find("PUT", "browse/favorites")!!.body!!.utf8().contains("\"changemyview\""))
+        compose.onNodeWithText("r/changemyview").performClick()
+        waitFor("www.reddit.com/r/changemyview/top/?t=year")
     }
 
     @Test

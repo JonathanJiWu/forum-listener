@@ -96,7 +96,7 @@ There are two other ways to get it: build it yourself (below), or download the `
 Each phone gets its own token, kept encrypted on the phone. Remove a phone from the settings of either app.
 
 **Browse and capture:**
-- The **Browse** tab shows your subreddits, suggestions and recent threads. Reddit opens in the built-in browser.
+- The **Browse** tab shows your subreddits, the long-read suggestions and recent threads. Reddit opens in the built-in browser.
 - Log in to Reddit there with your username and password. Signing in with Google or Apple doesn't work inside apps.
 - Logged out, Reddit refuses full captures. You can still capture the comments shown on the page.
 - On a thread, tap **Digest this thread**. Or share a link to Forum Listener from the Reddit app, or from any other app.
@@ -115,7 +115,8 @@ For a release build, put `store_file`, `store_password`, `key_alias` and `key_pa
 
 ## Using it
 
-- **Browse.** Your subreddits, suggestions and recently captured threads, and a box that goes to a thread, a subreddit, a user or a search.
+- **Browse.** Your subreddits, recently captured threads, and a box that goes to a thread, a subreddit, a user or a search.
+  - **Long reads** suggests subreddits where people ask a real question and others take the time to answer it, such as r/AskHistorians, r/changemyview, r/askscience and r/NoStupidQuestions. Each one links to its top posts of the week, month, year or all time; the star adds it to your subreddits.
   - On the web, Reddit opens in a tab next to the app, and the extension adds a **Digest this thread** button to every thread page.
   - In the Android app, Reddit opens in the built-in browser.
 - **Preflight.** Before anything runs you see:

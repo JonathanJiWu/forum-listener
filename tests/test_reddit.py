@@ -6,9 +6,11 @@ import pytest
 
 from listener.reddit.capture import CaptureError, coerce_bundle, load_bundle_bytes
 from listener.reddit.fixtures import FixtureError, fixture_bundle, parse_fixture
+from listener.reddit.long_reads import LONG_READS, TOP_PERIODS, payload, period_or_default, top_url
 from listener.reddit.markdown import clean_markdown, strip_spans
 from listener.reddit.normalize import author_keys, normalize_bundle
 from listener.reddit.urls import parse_reddit_url
+from listener.services import clean_subreddit
 
 
 # --------------------------------------------------------------------------- URLs
@@ -221,3 +223,17 @@ def test_fixture_bundle_roundtrip_is_deterministic(small_thread_text):
     b = normalize_bundle(fixture_bundle(small_thread_text, default_post_id="pf1"))
     assert a.id == b.id
     assert a.model_dump() == b.model_dump()
+
+
+# --------------------------------------------------------------------- long reads
+def test_long_read_picks_are_subreddits_with_links_to_their_top_posts():
+    names = [pick.name for pick in LONG_READS]
+    assert len(names) == len({name.lower() for name in names})  # no subreddit twice
+    assert all(clean_subreddit(name) == name for name in names)
+    assert {"AskHistorians", "changemyview", "askscience", "NoStupidQuestions"} <= set(names)
+    assert all(pick.topic and pick.about.endswith(".") for pick in LONG_READS)
+    assert [period for period, _label in TOP_PERIODS] == ["week", "month", "year", "all"]
+    assert top_url("AskHistorians") == "https://www.reddit.com/r/AskHistorians/top/?t=month"
+    assert top_url("askscience", "all") == "https://www.reddit.com/r/askscience/top/?t=all"
+    assert top_url("askscience", "decade").endswith("/top/?t=month") and period_or_default(None) == "month"
+    assert payload()[0] == {"name": "AskHistorians", "topic": "History and society", "about": LONG_READS[0].about}

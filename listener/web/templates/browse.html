@@ -46,9 +46,51 @@
     <input id="fav-name" name="name" placeholder="r/name" required maxlength="24" autocomplete="off">
     <button type="submit" name="action" value="add" class="small">Add</button>
   </form>
-  {% if suggestions %}
-  <p class="hint">Ideas: {% for s in suggestions %}<a href="https://www.reddit.com/r/{{ s }}/" target="_blank" rel="noreferrer">r/{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
-  {% endif %}
+</section>
+
+<section class="panel" id="long-reads" aria-labelledby="reads-title">
+  <h2 id="reads-title">Long reads</h2>
+  <p>Subreddits where people ask a real question and others take the time to answer it properly. Open one's
+    top posts on Reddit, pick a thread and press <strong>Digest this thread</strong>.</p>
+  <form method="get" action="/browse#long-reads" id="period-form">
+    <fieldset class="period">
+      <legend>Top posts of</legend>
+      <div class="choices">
+        {% for value, label in periods %}
+        <div class="choice"><input type="radio" id="period-{{ value }}" name="t" value="{{ value }}"{% if value == period %} checked{% endif %}><label for="period-{{ value }}">{{ label }}</label></div>
+        {% endfor %}
+      </div>
+      <button type="submit" class="small" data-no-js>Show</button>
+    </fieldset>
+  </form>
+  {% for topic, picks in topics.items() %}
+  <h3>{{ topic }}</h3>
+  <ul class="cards picks">
+    {% for pick in picks %}
+    <li class="card">
+      <h4><a href="{{ pick.url }}" target="_blank" rel="noreferrer" data-top="{{ pick.name }}">r/{{ pick.name }}</a></h4>
+      <p class="meta">{{ pick.about }}</p>
+      <div class="actions row">
+        <a class="button small" href="{{ pick.url }}" target="_blank" rel="noreferrer" data-top="{{ pick.name }}"
+           aria-label="Top posts of r/{{ pick.name }}">Top posts</a>
+        <form method="post" action="/browse/favorites">
+          <input type="hidden" name="csrf" value="{{ csrf }}">
+          <input type="hidden" name="name" value="{{ pick.name }}">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="{{ period }}">
+          {% if pick.favorite %}
+          <button type="submit" name="action" value="remove" class="link-button small"
+                  aria-label="Remove r/{{ pick.name }} from your subreddits">★ In your subreddits</button>
+          {% else %}
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/{{ pick.name }} to your subreddits">☆ Add to your subreddits</button>
+          {% endif %}
+        </form>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
 </section>
 
 {% if recent %}

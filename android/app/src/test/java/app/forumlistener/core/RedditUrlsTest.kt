@@ -80,4 +80,13 @@ class RedditUrlsTest {
         assertNotNull(RedditUrls.parse("<https://www.reddit.com/comments/abc123/>"))
         assertEquals("caf%C3%A9+%2A~", RedditUrls.quotePlus("café *~"))
     }
+
+    @Test
+    fun `top posts links use reddit's periods, and the month for any other`() {
+        assertEquals(listOf("week", "month", "year", "all"), RedditUrls.TOP_PERIODS.map { it.first })
+        assertEquals("https://www.reddit.com/r/AskHistorians/top/?t=month", RedditUrls.topPosts("AskHistorians"))
+        assertEquals("https://www.reddit.com/r/askscience/top/?t=all", RedditUrls.topPosts("askscience", "all"))
+        assertEquals("https://www.reddit.com/r/askscience/top/?t=month", RedditUrls.topPosts("askscience", "decade"))
+        assertEquals("AskHistorians", app.forumlistener.ui.browse.BrowseViewModel.subredditOf(RedditUrls.topPosts("AskHistorians")))
+    }
 }
