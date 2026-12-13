@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Browse Reddit · Forum Listener</title>
   <meta name="theme-color" content="#1f5f5b">
-  <meta name="csrf-token" content="511279ad3fa3de75862a2ee6f46fef35af059d4c">
+  <meta name="csrf-token" content="3db02a6196af372fc29bafb286da7d5d27681627">
   <link rel="icon" href="../static/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../static/style.css">
   <link rel="stylesheet" href="../static/demo.css">
@@ -59,12 +59,329 @@
   <h2 id="fav-title">Your subreddits</h2>
   <p class="hint">Add the subreddits you read most. They show up in the Android app's browser too.</p>
   <form method="post" action="#" data-demo-off="" class="row">
-    <input type="hidden" name="csrf" value="511279ad3fa3de75862a2ee6f46fef35af059d4c">
+    <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
     <label for="fav-name" class="visually-hidden">Subreddit to add</label>
     <input id="fav-name" name="name" placeholder="r/name" required maxlength="24" autocomplete="off">
     <button type="submit" name="action" value="add" class="small">Add</button>
   </form>
-  <p class="hint">Ideas: <a href="https://www.reddit.com/r/AskHistorians/" target="_blank" rel="noreferrer">r/AskHistorians</a>, <a href="https://www.reddit.com/r/explainlikeimfive/" target="_blank" rel="noreferrer">r/explainlikeimfive</a>, <a href="https://www.reddit.com/r/personalfinance/" target="_blank" rel="noreferrer">r/personalfinance</a>, <a href="https://www.reddit.com/r/AskScience/" target="_blank" rel="noreferrer">r/AskScience</a>, <a href="https://www.reddit.com/r/books/" target="_blank" rel="noreferrer">r/books</a>, <a href="https://www.reddit.com/r/NoStupidQuestions/" target="_blank" rel="noreferrer">r/NoStupidQuestions</a></p>
+</section>
+
+<section class="panel" id="long-reads" aria-labelledby="reads-title">
+  <h2 id="reads-title">Long reads</h2>
+  <p>Subreddits where people ask a real question and others take the time to answer it properly. Open one's
+    top posts on Reddit, pick a thread and press <strong>Digest this thread</strong>.</p>
+  <form method="get" action="#" data-demo-off="" id="period-form">
+    <fieldset class="period">
+      <legend>Top posts of</legend>
+      <div class="choices">
+        <div class="choice"><input type="radio" id="period-week" name="t" value="week"><label for="period-week">This week</label></div>
+        <div class="choice"><input type="radio" id="period-month" name="t" value="month" checked><label for="period-month">This month</label></div>
+        <div class="choice"><input type="radio" id="period-year" name="t" value="year"><label for="period-year">This year</label></div>
+        <div class="choice"><input type="radio" id="period-all" name="t" value="all"><label for="period-all">All time</label></div>
+      </div>
+      <button type="submit" class="small" data-no-js>Show</button>
+    </fieldset>
+  </form>
+  <h3>History and society</h3>
+  <ul class="cards picks">
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskHistorians/top/?t=month" target="_blank" rel="noreferrer" data-top="AskHistorians">r/AskHistorians</a></h4>
+      <p class="meta">Historians answer in depth and cite their sources. Short or unsourced replies are removed.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskHistorians/top/?t=month" target="_blank" rel="noreferrer" data-top="AskHistorians"
+           aria-label="Top posts of r/AskHistorians">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskHistorians">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskHistorians to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskAnthropology/top/?t=month" target="_blank" rel="noreferrer" data-top="AskAnthropology">r/AskAnthropology</a></h4>
+      <p class="meta">Anthropologists and archaeologists on how people live, and lived.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskAnthropology/top/?t=month" target="_blank" rel="noreferrer" data-top="AskAnthropology"
+           aria-label="Top posts of r/AskAnthropology">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskAnthropology">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskAnthropology to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskSocialScience/top/?t=month" target="_blank" rel="noreferrer" data-top="AskSocialScience">r/AskSocialScience</a></h4>
+      <p class="meta">Answers from the social sciences, with the research behind them.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskSocialScience/top/?t=month" target="_blank" rel="noreferrer" data-top="AskSocialScience"
+           aria-label="Top posts of r/AskSocialScience">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskSocialScience">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskSocialScience to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskEconomics/top/?t=month" target="_blank" rel="noreferrer" data-top="AskEconomics">r/AskEconomics</a></h4>
+      <p class="meta">Economists on prices, jobs, trade and policy, with the reasoning shown.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskEconomics/top/?t=month" target="_blank" rel="noreferrer" data-top="AskEconomics"
+           aria-label="Top posts of r/AskEconomics">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskEconomics">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskEconomics to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+  </ul>
+  <h3>Science and how things work</h3>
+  <ul class="cards picks">
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/askscience/top/?t=month" target="_blank" rel="noreferrer" data-top="askscience">r/askscience</a></h4>
+      <p class="meta">Scientists answer questions about the natural world. Experts carry a flair, and guesses are removed.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/askscience/top/?t=month" target="_blank" rel="noreferrer" data-top="askscience"
+           aria-label="Top posts of r/askscience">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="askscience">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/askscience to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskPhysics/top/?t=month" target="_blank" rel="noreferrer" data-top="AskPhysics">r/AskPhysics</a></h4>
+      <p class="meta">Physics questions, from everyday puzzles to black holes.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskPhysics/top/?t=month" target="_blank" rel="noreferrer" data-top="AskPhysics"
+           aria-label="Top posts of r/AskPhysics">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskPhysics">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskPhysics to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskEngineers/top/?t=month" target="_blank" rel="noreferrer" data-top="AskEngineers">r/AskEngineers</a></h4>
+      <p class="meta">Engineers on how things are designed, built and fail, and on the work itself.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskEngineers/top/?t=month" target="_blank" rel="noreferrer" data-top="AskEngineers"
+           aria-label="Top posts of r/AskEngineers">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskEngineers">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskEngineers to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/explainlikeimfive/top/?t=month" target="_blank" rel="noreferrer" data-top="explainlikeimfive">r/explainlikeimfive</a></h4>
+      <p class="meta">Complicated things explained in plain words.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/explainlikeimfive/top/?t=month" target="_blank" rel="noreferrer" data-top="explainlikeimfive"
+           aria-label="Top posts of r/explainlikeimfive">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="explainlikeimfive">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/explainlikeimfive to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/asklinguistics/top/?t=month" target="_blank" rel="noreferrer" data-top="asklinguistics">r/asklinguistics</a></h4>
+      <p class="meta">Linguists on how languages work and change.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/asklinguistics/top/?t=month" target="_blank" rel="noreferrer" data-top="asklinguistics"
+           aria-label="Top posts of r/asklinguistics">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="asklinguistics">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/asklinguistics to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+  </ul>
+  <h3>Ideas and debate</h3>
+  <ul class="cards picks">
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/changemyview/top/?t=month" target="_blank" rel="noreferrer" data-top="changemyview">r/changemyview</a></h4>
+      <p class="meta">Someone posts a view and asks to be persuaded. Every reply has to argue against it.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/changemyview/top/?t=month" target="_blank" rel="noreferrer" data-top="changemyview"
+           aria-label="Top posts of r/changemyview">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="changemyview">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/changemyview to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/askphilosophy/top/?t=month" target="_blank" rel="noreferrer" data-top="askphilosophy">r/askphilosophy</a></h4>
+      <p class="meta">Philosophy questions answered by people who study it.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/askphilosophy/top/?t=month" target="_blank" rel="noreferrer" data-top="askphilosophy"
+           aria-label="Top posts of r/askphilosophy">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="askphilosophy">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/askphilosophy to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/TrueAskReddit/top/?t=month" target="_blank" rel="noreferrer" data-top="TrueAskReddit">r/TrueAskReddit</a></h4>
+      <p class="meta">Open questions that need more than a one-line answer.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/TrueAskReddit/top/?t=month" target="_blank" rel="noreferrer" data-top="TrueAskReddit"
+           aria-label="Top posts of r/TrueAskReddit">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="TrueAskReddit">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/TrueAskReddit to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+  </ul>
+  <h3>Everyday questions</h3>
+  <ul class="cards picks">
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/NoStupidQuestions/top/?t=month" target="_blank" rel="noreferrer" data-top="NoStupidQuestions">r/NoStupidQuestions</a></h4>
+      <p class="meta">Any question, however basic. People answer patiently, often at length.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/NoStupidQuestions/top/?t=month" target="_blank" rel="noreferrer" data-top="NoStupidQuestions"
+           aria-label="Top posts of r/NoStupidQuestions">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="NoStupidQuestions">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/NoStupidQuestions to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/OutOfTheLoop/top/?t=month" target="_blank" rel="noreferrer" data-top="OutOfTheLoop">r/OutOfTheLoop</a></h4>
+      <p class="meta">Why is everyone talking about this? Answers explain the background.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/OutOfTheLoop/top/?t=month" target="_blank" rel="noreferrer" data-top="OutOfTheLoop"
+           aria-label="Top posts of r/OutOfTheLoop">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="OutOfTheLoop">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/OutOfTheLoop to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskOldPeople/top/?t=month" target="_blank" rel="noreferrer" data-top="AskOldPeople">r/AskOldPeople</a></h4>
+      <p class="meta">People who lived through it on what life was like.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskOldPeople/top/?t=month" target="_blank" rel="noreferrer" data-top="AskOldPeople"
+           aria-label="Top posts of r/AskOldPeople">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskOldPeople">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskOldPeople to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/personalfinance/top/?t=month" target="_blank" rel="noreferrer" data-top="personalfinance">r/personalfinance</a></h4>
+      <p class="meta">Detailed advice on debt, saving, budgets and retirement.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/personalfinance/top/?t=month" target="_blank" rel="noreferrer" data-top="personalfinance"
+           aria-label="Top posts of r/personalfinance">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="personalfinance">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/personalfinance to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/AskCulinary/top/?t=month" target="_blank" rel="noreferrer" data-top="AskCulinary">r/AskCulinary</a></h4>
+      <p class="meta">Cooks explain the why behind cooking problems.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/AskCulinary/top/?t=month" target="_blank" rel="noreferrer" data-top="AskCulinary"
+           aria-label="Top posts of r/AskCulinary">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="AskCulinary">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/AskCulinary to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+    <li class="card">
+      <h4><a href="https://www.reddit.com/r/IAmA/top/?t=month" target="_blank" rel="noreferrer" data-top="IAmA">r/IAmA</a></h4>
+      <p class="meta">People with unusual jobs or lives answer whatever they&#39;re asked.</p>
+      <div class="actions row">
+        <a class="button small" href="https://www.reddit.com/r/IAmA/top/?t=month" target="_blank" rel="noreferrer" data-top="IAmA"
+           aria-label="Top posts of r/IAmA">Top posts</a>
+        <form method="post" action="#" data-demo-off="">
+          <input type="hidden" name="csrf" value="3db02a6196af372fc29bafb286da7d5d27681627">
+          <input type="hidden" name="name" value="IAmA">
+          <input type="hidden" name="from" value="picks">
+          <input type="hidden" name="t" value="month">
+          <button type="submit" name="action" value="add" class="link-button small"
+                  aria-label="Add r/IAmA to your subreddits">☆ Add to your subreddits</button>
+        </form>
+      </div>
+    </li>
+  </ul>
 </section>
 
 <section class="panel" aria-labelledby="recent-title">

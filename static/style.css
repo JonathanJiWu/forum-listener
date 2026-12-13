@@ -174,9 +174,9 @@ details[open] > summary { margin-bottom: 0.5rem; }
 
 .cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.9rem 1rem; box-shadow: var(--shadow); display: flex; flex-direction: column; }
-.card h3 { margin: 0 0 0.3rem; font-size: 1rem; }
-.card h3 a { color: var(--fg); text-decoration: none; }
-.card h3 a:hover { text-decoration: underline; }
+.card h3, .card h4 { margin: 0 0 0.3rem; font-size: 1rem; line-height: 1.25; }
+.card h3 a, .card h4 a { color: var(--fg); text-decoration: none; }
+.card h3 a:hover, .card h4 a:hover { text-decoration: underline; }
 .card .actions { margin-top: auto; padding-top: 0.5rem; }
 .meta { color: var(--muted); font-size: 0.88rem; margin: 0.2rem 0; }
 
@@ -306,6 +306,12 @@ dialog .preview { background: var(--surface-2); border-radius: 8px; padding: 0.5
   border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2); }
 .chip form { display: inline; margin: 0; }
 .chip .link-button { text-decoration: none; font-size: 1.05rem; line-height: 1; padding: 0 0.3rem; color: var(--muted); }
+fieldset.period { border: 0; padding: 0; margin: 0.9rem 0 0.2rem; background: none; }
+fieldset.period legend { padding: 0; margin-bottom: 0.45rem; }
+#long-reads h3 { margin: 1.3rem 0 0.55rem; }
+.picks .card { background: var(--surface-2); box-shadow: none; }
+.picks .card .actions { gap: 0.4rem 0.9rem; margin-bottom: 0; }
+.picks .card form { margin: 0; }
 .pairing { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
 .pairing.expired .qr, .pairing.expired .pair-code { opacity: 0.25; }
 .pairing.paired { border-color: var(--accent); }
