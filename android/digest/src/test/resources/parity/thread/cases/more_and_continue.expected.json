@@ -1,0 +1,648 @@
+{
+ "source": "file_import",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_b00821586aba19a2",
+  "post": {
+   "id": "edge1",
+   "subreddit": "test",
+   "title": "Edge cases",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you think?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/edge1/edge_cases/",
+   "flair": null,
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": 0.93,
+   "num_comments": 12,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "c1": {
+    "id": "c1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_c1",
+    "author_key": "A47KV",
+    "is_op": false,
+    "score": 50,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Top one",
+    "text": "Top one",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+    "children": [
+     "c1a",
+     "x1"
+    ],
+    "order": 0,
+    "orphan": false
+   },
+   "c1a": {
+    "id": "c1a",
+    "parent_id": "c1",
+    "depth": 1,
+    "author": "user_c1a",
+    "author_key": "ALQKT",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Child",
+    "text": "Child",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c1a/",
+    "children": [],
+    "order": 1,
+    "orphan": false
+   },
+   "c2": {
+    "id": "c2",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_c2",
+    "author_key": "AQERX",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Has a continue stub",
+    "text": "Has a continue stub",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c2/",
+    "children": [
+     "c2a"
+    ],
+    "order": 2,
+    "orphan": false
+   },
+   "c2a": {
+    "id": "c2a",
+    "parent_id": "c2",
+    "depth": 1,
+    "author": "user_c2a",
+    "author_key": "AE2TN",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Child",
+    "text": "Child",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c2a/",
+    "children": [],
+    "order": 3,
+    "orphan": false
+   },
+   "c3": {
+    "id": "c3",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_c3",
+    "author_key": "ADHXI",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Continue resolved by its children",
+    "text": "Continue resolved by its children",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c3/",
+    "children": [
+     "c3a"
+    ],
+    "order": 4,
+    "orphan": false
+   },
+   "c3a": {
+    "id": "c3a",
+    "parent_id": "c3",
+    "depth": 1,
+    "author": "user_c3a",
+    "author_key": "ATK3Y",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Child",
+    "text": "Child",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c3a/",
+    "children": [],
+    "order": 5,
+    "orphan": false
+   },
+   "c4": {
+    "id": "c4",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_c4",
+    "author_key": "AAUZ6",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Continue resolved by a permalink listing",
+    "text": "Continue resolved by a permalink listing",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c4/",
+    "children": [
+     "c4a"
+    ],
+    "order": 6,
+    "orphan": false
+   },
+   "c5": {
+    "id": "c5",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_c5",
+    "author_key": "AVSUO",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "More stub with a negative count",
+    "text": "More stub with a negative count",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c5/",
+    "children": [],
+    "order": 7,
+    "orphan": false
+   },
+   "c6": {
+    "id": "c6",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_c6",
+    "author_key": "AQZP7",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "More stub with a string count",
+    "text": "More stub with a string count",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c6/",
+    "children": [],
+    "order": 8,
+    "orphan": false
+   },
+   "c4a": {
+    "id": "c4a",
+    "parent_id": "c4",
+    "depth": 1,
+    "author": "user_c4a",
+    "author_key": "A2OZQ",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Deeper",
+    "text": "Deeper",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/c4a/",
+    "children": [],
+    "order": 9,
+    "orphan": false
+   },
+   "x1": {
+    "id": "x1",
+    "parent_id": "c1",
+    "depth": 1,
+    "author": "user_x1",
+    "author_key": "AXJTI",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Loaded",
+    "text": "Loaded",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/x1/",
+    "children": [
+     "x2"
+    ],
+    "order": 10,
+    "orphan": false
+   },
+   "x2": {
+    "id": "x2",
+    "parent_id": "x1",
+    "depth": 2,
+    "author": "user_x2",
+    "author_key": "AEPRU",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Loaded",
+    "text": "Loaded",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/x2/",
+    "children": [],
+    "order": 11,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6"
+  ],
+  "stubs": [
+   {
+    "parent_id": "c1",
+    "kind": "more",
+    "count": 1,
+    "children": [
+     "x3"
+    ],
+    "depth": 1
+   },
+   {
+    "parent_id": "c2a",
+    "kind": "continue",
+    "count": 0,
+    "children": [],
+    "depth": 2
+   },
+   {
+    "parent_id": "c6",
+    "kind": "more",
+    "count": 12,
+    "children": [
+     "q1"
+    ],
+    "depth": 1
+   },
+   {
+    "parent_id": null,
+    "kind": "more",
+    "count": 40,
+    "children": [
+     "y1",
+     "y2"
+    ],
+    "depth": 0
+   },
+   {
+    "parent_id": "nothere",
+    "kind": "more",
+    "count": 1,
+    "children": [
+     "n1"
+    ],
+    "depth": 0
+   },
+   {
+    "parent_id": "c9",
+    "kind": "continue",
+    "count": 0,
+    "children": [],
+    "depth": 2
+   },
+   {
+    "parent_id": null,
+    "kind": "more",
+    "count": 5,
+    "children": [
+     "z1"
+    ],
+    "depth": 0
+   },
+   {
+    "parent_id": "c1",
+    "kind": "continue",
+    "count": 0,
+    "children": [],
+    "depth": 0
+   },
+   {
+    "parent_id": "c6",
+    "kind": "more",
+    "count": 0,
+    "children": [],
+    "depth": 2
+   }
+  ],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "A47KV": {
+    "key": "A47KV",
+    "username": "user_c1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c1"
+    ],
+    "total_score": 50,
+    "distinguished": null
+   },
+   "ALQKT": {
+    "key": "ALQKT",
+    "username": "user_c1a",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c1a"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AQERX": {
+    "key": "AQERX",
+    "username": "user_c2",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c2"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AE2TN": {
+    "key": "AE2TN",
+    "username": "user_c2a",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c2a"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "ADHXI": {
+    "key": "ADHXI",
+    "username": "user_c3",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c3"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "ATK3Y": {
+    "key": "ATK3Y",
+    "username": "user_c3a",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c3a"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AAUZ6": {
+    "key": "AAUZ6",
+    "username": "user_c4",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c4"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AVSUO": {
+    "key": "AVSUO",
+    "username": "user_c5",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c5"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AQZP7": {
+    "key": "AQZP7",
+    "username": "user_c6",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c6"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "A2OZQ": {
+    "key": "A2OZQ",
+    "username": "user_c4a",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c4a"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AXJTI": {
+    "key": "AXJTI",
+    "username": "user_x1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "x1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AEPRU": {
+    "key": "AEPRU",
+    "username": "user_x2",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "x2"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2026-12-02T19:30:00Z",
+  "source": "browser_extension",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+  "coverage": {
+   "reported": 12,
+   "captured": 12,
+   "with_content": 12,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 9,
+   "unexpanded_comments": 59,
+   "continue_threads": 3,
+   "orphans": 0,
+   "budget_hit": false,
+   "mode": "full",
+   "partial": true,
+   "focus_comment_id": null,
+   "requests": 1,
+   "errors": []
+  },
+  "warnings": []
+ }
+}

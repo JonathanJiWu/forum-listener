@@ -1,0 +1,1535 @@
+{
+ "constants": {
+  "max_bundle_bytes": 67108864,
+  "max_inflated_bytes": 268435456,
+  "bundle_format": "forum-listener.capture.v1",
+  "legacy_bundle_formats": [
+   "reddit-listener.capture.v1"
+  ]
+ },
+ "cases": [
+  {
+   "name": "bundle",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t1\",\"data\":{\"id\":\"c1\",\"name\":\"t1_c1\",\"parent_id\":\"t3_edge1\",\"link_id\":\"t3_edge1\",\"author\":\"user_c1\",\"body\":\"x\",\"score\":1,\"created_utc\":1764700060,\"edited\":false,\"depth\":0,\"is_submitter\":false,\"distinguished\":null,\"stickied\":false,\"score_hidden\":false,\"collapsed\":false,\"permalink\":\"/r/test/comments/edge1/edge_cases/c1/\",\"replies\":\"\"}}]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1",
+           "name": "t1_c1",
+           "parent_id": "t3_edge1",
+           "link_id": "t3_edge1",
+           "author": "user_c1",
+           "body": "x",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+           "replies": ""
+          }
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "raw_thread",
+   "text": "[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t1\",\"data\":{\"id\":\"c1\",\"name\":\"t1_c1\",\"parent_id\":\"t3_edge1\",\"link_id\":\"t3_edge1\",\"author\":\"user_c1\",\"body\":\"x\",\"score\":1,\"created_utc\":1764700060,\"edited\":false,\"depth\":0,\"is_submitter\":false,\"distinguished\":null,\"stickied\":false,\"score_hidden\":false,\"collapsed\":false,\"permalink\":\"/r/test/comments/edge1/edge_cases/c1/\",\"replies\":\"\"}}]}}]\n",
+   "source": "browser_extension",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": null,
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": null,
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": null,
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1",
+           "name": "t1_c1",
+           "parent_id": "t3_edge1",
+           "link_id": "t3_edge1",
+           "author": "user_c1",
+           "body": "x",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+           "replies": ""
+          }
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {},
+    "client": {
+     "name": "file",
+     "version": "0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "raw_thread_post_without_id",
+   "text": "[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"title\":\"x\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "file_import",
+    "captured_at": null,
+    "url": "https://www.reddit.com/comments/None/",
+    "requested_url": null,
+    "post_id": null,
+    "focus_comment_id": null,
+    "sort": null,
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "title": "x"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {},
+    "client": {
+     "name": "file",
+     "version": "0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "raw_thread_numeric_permalink",
+   "text": "[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":5}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "file_import",
+    "captured_at": null,
+    "url": "https://www.reddit.com5",
+    "requested_url": null,
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": null,
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": 5
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {},
+    "client": {
+     "name": "file",
+     "version": "0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "legacy_format",
+   "text": "{\"format\":\"reddit-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "reddit-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "missing_defaults",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]]}\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "post_id": "edge1",
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {},
+    "client": {},
+    "source": "file_import"
+   }
+  },
+  {
+   "name": "null_defaults",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":null,\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":null,\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":null,\"unexpanded\":null,\"stats\":null,\"client\":null}\n",
+   "source": "file_import",
+   "error": "The capture does not say which post it is (missing post_id).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "post_id_number",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":12,\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":12,\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": 12,
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": 12,
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "post_id_zero",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":0,\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "The capture does not say which post it is (missing post_id).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "post_id_mismatch",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"other\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "The capture's post_id does not match the post in its first listing.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "post_id_int_vs_string",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":123,\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"123\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": 123,
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "123",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "post_data_null",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":null}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "The capture's post_id does not match the post in its first listing.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "post_data_list",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":[1]}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error_type": "AttributeError"
+  },
+  {
+   "name": "empty_listings",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "The capture has no thread data (empty 'listings').",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "listings_not_list",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":{\"a\":1},\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "The capture has no thread data (empty 'listings').",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "listing_not_thread",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}],[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "listings[1] is not a Reddit thread response ([post_listing, comment_listing]).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "listing_without_post",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t1\",\"data\":{\"id\":\"c1\",\"name\":\"t1_c1\",\"parent_id\":\"t3_edge1\",\"link_id\":\"t3_edge1\",\"author\":\"user_c1\",\"body\":\"Comment c1\",\"score\":1,\"created_utc\":1764700060,\"edited\":false,\"depth\":0,\"is_submitter\":false,\"distinguished\":null,\"stickied\":false,\"score_hidden\":false,\"collapsed\":false,\"permalink\":\"/r/test/comments/edge1/edge_cases/c1/\",\"replies\":\"\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "listings[0] is not a Reddit thread response ([post_listing, comment_listing]).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "listing_children_string",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"children\":\"t3\"}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "listings[0] is not a Reddit thread response ([post_listing, comment_listing]).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "listing_children_null",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"children\":null}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error_type": "TypeError"
+  },
+  {
+   "name": "more_children_not_list",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":{\"a\":1},\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "'more_children' must be a list.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "more_children_empty_string",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":\"\",\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": []
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "unsupported_format",
+   "text": "{\"format\":\"someone-else.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "Unsupported capture format 'someone-else.capture.v1'.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "unsupported_format_number",
+   "text": "{\"format\":2,\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "Unsupported capture format 2.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "unsupported_format_quote",
+   "text": "{\"format\":\"it's \\\"quoted\\\"\\n\u00e9\\u0000\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "Unsupported capture format 'it\\'s \"quoted\"\\n\u00e9\\x00'.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "format_empty",
+   "text": "{\"format\":\"\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "single_listing",
+   "text": "{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}}\n",
+   "source": "file_import",
+   "error": "This looks like a single Reddit listing, not a thread. Save the JSON from reddit.com/comments/<id>.json, which contains both the post and its comments.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "not_a_thread",
+   "text": "{\"hello\":\"world\"}\n",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "list_of_three",
+   "text": "[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[]}}]\n",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "json_null",
+   "text": "null",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "json_number",
+   "text": "42",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "invalid_json",
+   "text": "not json",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "empty",
+   "text": "",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "whitespace",
+   "text": " \n\t",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "trailing_comma",
+   "text": "{\"format\": \"forum-listener.capture.v1\",}",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "single_quotes",
+   "text": "{'format': 1}",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "nan_literal",
+   "text": "NaN",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "leading_zero",
+   "text": "[01]",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "control_character",
+   "text": "{\"a\": \"x\ty\"}",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "bad_escape",
+   "text": "[\"\\x41\"]",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "double_bom",
+   "text": "\ufeff\ufeff{}",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "invalid_utf8",
+   "base64": "eyJhIjogIv8ifQ==",
+   "source": "file_import",
+   "error": "The file is not valid JSON (UnicodeDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "utf8_surrogate_bytes",
+   "base64": "WyLtoIAiXQ==",
+   "source": "file_import",
+   "error": "The file is not valid JSON (UnicodeDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "overlong_utf8",
+   "base64": "WyLAryJd",
+   "source": "file_import",
+   "error": "The file is not valid JSON (UnicodeDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "latin1",
+   "base64": "eyJhIjogImNhZukifQ==",
+   "source": "file_import",
+   "error": "The file is not valid JSON (UnicodeDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "duplicate_keys",
+   "text": "{\"format\": \"x\", \"format\": \"forum-listener.capture.v1\", \"listings\": []}",
+   "source": "file_import",
+   "error": "The capture has no thread data (empty 'listings').",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "escapes_and_surrogates",
+   "text": "[\"\\ud83d\\ude00\", \"\\ud83d\", \"\\u00e9\\/\\b\\f\\n\\r\\t\\\"\\\\\"]",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "deep_nesting",
+   "text": "[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "big_numbers",
+   "text": "[123456789012345678901234567890, 1e400, -0, -0.0, 1E-7, 0.1]",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "int_4300_digits",
+   "text": "[7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777]",
+   "source": "file_import",
+   "error": "Not a Reddit thread file. Use the capture extension, or open reddit.com/comments/<id>.json in your logged-in browser and save the page.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "int_4301_digits",
+   "text": "[77777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777]",
+   "source": "file_import",
+   "error_type": "ValueError"
+  },
+  {
+   "name": "gzip",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmX4BQAA",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1",
+           "name": "t1_c1",
+           "parent_id": "t3_edge1",
+           "link_id": "t3_edge1",
+           "author": "user_c1",
+           "body": "x",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+           "replies": ""
+          }
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "gzip_bad_crc",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19CgEAAAD4BQAA",
+   "source": "file_import",
+   "error": "The file looks gzip-compressed but could not be decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_bad_size",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmUDAAAA",
+   "source": "file_import",
+   "error": "The file looks gzip-compressed but could not be decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_bad_method",
+   "base64": "H4sHAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmX4BQAA",
+   "source": "file_import",
+   "error": "The file looks gzip-compressed but could not be decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_reserved_flag",
+   "base64": "H4sIIAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmX4BQAA",
+   "source": "file_import",
+   "error": "The file looks gzip-compressed but could not be decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_bad_header_crc",
+   "base64": "H4sIAgAAAAAA/wAAAfgFB/p7ImZvcm1hdCI6ImZvcnVtLWxpc3RlbmVyLmNhcHR1cmUudjEiLCJzb3VyY2UiOiJicm93c2VyX2V4dGVuc2lvbiIsImNhcHR1cmVkX2F0IjoiMjAyNi0xMi0wMlQxOTozMDowMFoiLCJ1cmwiOiJodHRwczovL3d3dy5yZWRkaXQuY29tL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzLyIsInJlcXVlc3RlZF91cmwiOiJodHRwczovL3d3dy5yZWRkaXQuY29tL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzLyIsInBvc3RfaWQiOiJlZGdlMSIsImZvY3VzX2NvbW1lbnRfaWQiOm51bGwsInNvcnQiOiJjb25maWRlbmNlIiwibGlzdGluZ3MiOltbeyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDMiLCJkYXRhIjp7ImlkIjoiZWRnZTEiLCJuYW1lIjoidDNfZWRnZTEiLCJzdWJyZWRkaXQiOiJ0ZXN0IiwidGl0bGUiOiJFZGdlIGNhc2VzIiwiYXV0aG9yIjoib3BfdXNlciIsInNlbGZ0ZXh0IjoiV2hhdCBkbyB5b3UgdGhpbms/IiwiaXNfc2VsZiI6dHJ1ZSwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJkb21haW4iOiJzZWxmLnRlc3QiLCJzY29yZSI6MTAwMCwidXB2b3RlX3JhdGlvIjowLjkzLCJudW1fY29tbWVudHMiOjEyLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDAwMCwiZWRpdGVkIjpmYWxzZSwib3Zlcl8xOCI6ZmFsc2UsInNwb2lsZXIiOmZhbHNlLCJsb2NrZWQiOmZhbHNlLCJhcmNoaXZlZCI6ZmFsc2UsImxpbmtfZmxhaXJfdGV4dCI6bnVsbCwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzLyJ9fV19fSx7ImtpbmQiOiJMaXN0aW5nIiwiZGF0YSI6eyJhZnRlciI6bnVsbCwiYmVmb3JlIjpudWxsLCJkaXN0IjpudWxsLCJtb2RoYXNoIjoiIiwiY2hpbGRyZW4iOlt7ImtpbmQiOiJ0MSIsImRhdGEiOnsiaWQiOiJjMSIsIm5hbWUiOiJ0MV9jMSIsInBhcmVudF9pZCI6InQzX2VkZ2UxIiwibGlua19pZCI6InQzX2VkZ2UxIiwiYXV0aG9yIjoidXNlcl9jMSIsImJvZHkiOiJ4Iiwic2NvcmUiOjEsImNyZWF0ZWRfdXRjIjoxNzY0NzAwMDYwLCJlZGl0ZWQiOmZhbHNlLCJkZXB0aCI6MCwiaXNfc3VibWl0dGVyIjpmYWxzZSwiZGlzdGluZ3Vpc2hlZCI6bnVsbCwic3RpY2tpZWQiOmZhbHNlLCJzY29yZV9oaWRkZW4iOmZhbHNlLCJjb2xsYXBzZWQiOmZhbHNlLCJwZXJtYWxpbmsiOiIvci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvYzEvIiwicmVwbGllcyI6IiJ9fV19fV1dLCJtb3JlX2NoaWxkcmVuIjpbXSwidW5leHBhbmRlZCI6W10sInN0YXRzIjp7InJlcXVlc3RzIjoxLCJidWRnZXRfaGl0IjpmYWxzZSwibWF4X2NvbW1lbnRzIjoyMDAwLCJlbGFwc2VkX21zIjo0MCwiZXJyb3JzIjpbXX0sImNsaWVudCI6eyJuYW1lIjoiZm9ydW0tbGlzdGVuZXItZXh0ZW5zaW9uIiwidmVyc2lvbiI6IjAuMS4wIiwibW9kZSI6ImZ1bGwifX0KUbx2ZfgFAAA=",
+   "source": "file_import",
+   "error": "The file looks gzip-compressed but could not be decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_bad_block",
+   "base64": "H4sIAAAAAAAA/wcAAA==",
+   "source": "file_import",
+   "error": "The file looks gzip-compressed but could not be decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_truncated_header",
+   "base64": "H4sI",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_truncated_body",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lcg==",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_magic_only",
+   "base64": "H4s=",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_not_json",
+   "base64": "H4sIAAAAAAAA/wEKAPX/cGxhaW4gdGV4dLgPC0QKAAAA",
+   "source": "file_import",
+   "error": "The file is not valid JSON (JSONDecodeError).",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "gzip_real",
+   "base64": "H4sIAAAAAAAC/91VTW/bMAy971cEPjeO7Rbt6stOA3bYaRgwYEVgKBZTC5EtT6KSFEH++55kJ3U/BnTYsMMuhsSPR/KRlA/J2thWcFKGg2/nWjmmjmxai569pXSbJxeJM97WBKOVNTtHtqI9rJwyHZSjpawiTJEV1/O8mGfF1/y2vMzKLPsOI281lA1z78rFYrfbpfCQitPatAu7YHK8wLGljt2C5D3l8VvVwpFbAMDSDw8jhPljqN44rpQESNRCsja1d9XoFFWd1zrUbUNNtenWSlIHCi6SwJDq7l1S3t0dko3qAtDnQQi1FCyS8pCINZM94awI7NLpJmF8OrdGNsI1gAhMNkpLSx2gz8h8OQF9knQnWooG1Uni/GqgIohBA0SsWAerjzCZRQYgFJ4bg+QS01ce7QyupJHwPnh+awTPpJk9GD/jRnWbD9ArVwWTpGTr6S+0U5pWKBQaA6djsq6OLOVZliFEvzVMlRWsTFJm6e0lSvbtqUvgPy9AmSURh4JrCG6ur26yLLoTsiHQtRbaIWGzxdTm78931xulQ4PGuzb1ZmIuLHqxnQg0eKjWWihbDTQN7esJ2xN0qOQNdR+Py+Px4l9MTf58aurpyORVvPbCnuZ9Okax1ufC88yEgRncV0Y+QPCJtDaYFLI06eEvWnP9sjWSekYp2TBkftUq5kln5ECSV66hx8VkVW/UBCSGrRolZSBiFNZGa9G7idnv9avOh5en1wp7A7KnzXuF4uIpxcVzikfa38Jv8cjvF8R/+N+YLV4wi81YLsNoI9pkpCHyHe170ckQLdwdi7D+h9M/wUVSVh7wjET5nFMr9pPnohjehSHvqoXkKtytNTY85ssjykI6HQfosY1Pf4rz6W8PD0o8lUmW5mmWxK2MPuAR9bz7CVT34T1cBwAA",
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1",
+           "name": "t1_c1",
+           "parent_id": "t3_edge1",
+           "link_id": "t3_edge1",
+           "author": "user_c1",
+           "body": "Hello there",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+           "replies": ""
+          }
+         },
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c2",
+           "name": "t1_c2",
+           "parent_id": "t1_c1",
+           "link_id": "t3_edge1",
+           "author": "user_c2",
+           "body": "Reply",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c2/",
+           "replies": ""
+          }
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "limit_exact",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t1\",\"data\":{\"id\":\"c1\",\"name\":\"t1_c1\",\"parent_id\":\"t3_edge1\",\"link_id\":\"t3_edge1\",\"author\":\"user_c1\",\"body\":\"x\",\"score\":1,\"created_utc\":1764700060,\"edited\":false,\"depth\":0,\"is_submitter\":false,\"distinguished\":null,\"stickied\":false,\"score_hidden\":false,\"collapsed\":false,\"permalink\":\"/r/test/comments/edge1/edge_cases/c1/\",\"replies\":\"\"}}]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "max_bundle_bytes": 1528,
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1",
+           "name": "t1_c1",
+           "parent_id": "t3_edge1",
+           "link_id": "t3_edge1",
+           "author": "user_c1",
+           "body": "x",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+           "replies": ""
+          }
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "limit_over",
+   "text": "{\"format\":\"forum-listener.capture.v1\",\"source\":\"browser_extension\",\"captured_at\":\"2026-12-02T19:30:00Z\",\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"requested_url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"post_id\":\"edge1\",\"focus_comment_id\":null,\"sort\":\"confidence\",\"listings\":[[{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t3\",\"data\":{\"id\":\"edge1\",\"name\":\"t3_edge1\",\"subreddit\":\"test\",\"title\":\"Edge cases\",\"author\":\"op_user\",\"selftext\":\"What do you think?\",\"is_self\":true,\"url\":\"https://www.reddit.com/r/test/comments/edge1/edge_cases/\",\"domain\":\"self.test\",\"score\":1000,\"upvote_ratio\":0.93,\"num_comments\":12,\"created_utc\":1764700000,\"edited\":false,\"over_18\":false,\"spoiler\":false,\"locked\":false,\"archived\":false,\"link_flair_text\":null,\"permalink\":\"/r/test/comments/edge1/edge_cases/\"}}]}},{\"kind\":\"Listing\",\"data\":{\"after\":null,\"before\":null,\"dist\":null,\"modhash\":\"\",\"children\":[{\"kind\":\"t1\",\"data\":{\"id\":\"c1\",\"name\":\"t1_c1\",\"parent_id\":\"t3_edge1\",\"link_id\":\"t3_edge1\",\"author\":\"user_c1\",\"body\":\"x\",\"score\":1,\"created_utc\":1764700060,\"edited\":false,\"depth\":0,\"is_submitter\":false,\"distinguished\":null,\"stickied\":false,\"score_hidden\":false,\"collapsed\":false,\"permalink\":\"/r/test/comments/edge1/edge_cases/c1/\",\"replies\":\"\"}}]}}]],\"more_children\":[],\"unexpanded\":[],\"stats\":{\"requests\":1,\"budget_hit\":false,\"max_comments\":2000,\"elapsed_ms\":40,\"errors\":[]},\"client\":{\"name\":\"forum-listener-extension\",\"version\":\"0.1.0\",\"mode\":\"full\"}}\n",
+   "max_bundle_bytes": 1527,
+   "source": "file_import",
+   "error": "The file is larger than 64 MB.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "limit_inflated_exact",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmX4BQAA",
+   "max_inflated_bytes": 1528,
+   "source": "file_import",
+   "bundle": {
+    "format": "forum-listener.capture.v1",
+    "source": "browser_extension",
+    "captured_at": "2026-12-02T19:30:00Z",
+    "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "requested_url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+    "post_id": "edge1",
+    "focus_comment_id": null,
+    "sort": "confidence",
+    "listings": [
+     [
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t3",
+          "data": {
+           "id": "edge1",
+           "name": "t3_edge1",
+           "subreddit": "test",
+           "title": "Edge cases",
+           "author": "op_user",
+           "selftext": "What do you think?",
+           "is_self": true,
+           "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+           "domain": "self.test",
+           "score": 1000,
+           "upvote_ratio": 0.93,
+           "num_comments": 12,
+           "created_utc": 1764700000,
+           "edited": false,
+           "over_18": false,
+           "spoiler": false,
+           "locked": false,
+           "archived": false,
+           "link_flair_text": null,
+           "permalink": "/r/test/comments/edge1/edge_cases/"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "dist": null,
+        "modhash": "",
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1",
+           "name": "t1_c1",
+           "parent_id": "t3_edge1",
+           "link_id": "t3_edge1",
+           "author": "user_c1",
+           "body": "x",
+           "score": 1,
+           "created_utc": 1764700060,
+           "edited": false,
+           "depth": 0,
+           "is_submitter": false,
+           "distinguished": null,
+           "stickied": false,
+           "score_hidden": false,
+           "collapsed": false,
+           "permalink": "/r/test/comments/edge1/edge_cases/c1/",
+           "replies": ""
+          }
+         }
+        ]
+       }
+      }
+     ]
+    ],
+    "more_children": [],
+    "unexpanded": [],
+    "stats": {
+     "requests": 1,
+     "budget_hit": false,
+     "max_comments": 2000,
+     "elapsed_ms": 40,
+     "errors": []
+    },
+    "client": {
+     "name": "forum-listener-extension",
+     "version": "0.1.0",
+     "mode": "full"
+    }
+   }
+  },
+  {
+   "name": "limit_inflated_over",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmX4BQAA",
+   "max_inflated_bytes": 1527,
+   "source": "file_import",
+   "error": "The capture is larger than 256 MB once decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "limit_inflated_real",
+   "base64": "H4sIAAAAAAAC/91VTW/bMAy971cEPjeO7Rbt6stOA3bYaRgwYEVgKBZTC5EtT6KSFEH++55kJ3U/BnTYsMMuhsSPR/KRlA/J2thWcFKGg2/nWjmmjmxai569pXSbJxeJM97WBKOVNTtHtqI9rJwyHZSjpawiTJEV1/O8mGfF1/y2vMzKLPsOI281lA1z78rFYrfbpfCQitPatAu7YHK8wLGljt2C5D3l8VvVwpFbAMDSDw8jhPljqN44rpQESNRCsja1d9XoFFWd1zrUbUNNtenWSlIHCi6SwJDq7l1S3t0dko3qAtDnQQi1FCyS8pCINZM94awI7NLpJmF8OrdGNsI1gAhMNkpLSx2gz8h8OQF9knQnWooG1Uni/GqgIohBA0SsWAerjzCZRQYgFJ4bg+QS01ce7QyupJHwPnh+awTPpJk9GD/jRnWbD9ArVwWTpGTr6S+0U5pWKBQaA6djsq6OLOVZliFEvzVMlRWsTFJm6e0lSvbtqUvgPy9AmSURh4JrCG6ur26yLLoTsiHQtRbaIWGzxdTm78931xulQ4PGuzb1ZmIuLHqxnQg0eKjWWihbDTQN7esJ2xN0qOQNdR+Py+Px4l9MTf58aurpyORVvPbCnuZ9Okax1ufC88yEgRncV0Y+QPCJtDaYFLI06eEvWnP9sjWSekYp2TBkftUq5kln5ECSV66hx8VkVW/UBCSGrRolZSBiFNZGa9G7idnv9avOh5en1wp7A7KnzXuF4uIpxcVzikfa38Jv8cjvF8R/+N+YLV4wi81YLsNoI9pkpCHyHe170ckQLdwdi7D+h9M/wUVSVh7wjET5nFMr9pPnohjehSHvqoXkKtytNTY85ssjykI6HQfosY1Pf4rz6W8PD0o8lUmW5mmWxK2MPuAR9bz7CVT34T1cBwAA",
+   "max_inflated_bytes": 100,
+   "source": "file_import",
+   "error": "The capture is larger than 256 MB once decompressed.",
+   "error_type": "CaptureError"
+  },
+  {
+   "name": "limit_compressed_over",
+   "base64": "H4sIAAAAAAAA/wH4BQf6eyJmb3JtYXQiOiJmb3J1bS1saXN0ZW5lci5jYXB0dXJlLnYxIiwic291cmNlIjoiYnJvd3Nlcl9leHRlbnNpb24iLCJjYXB0dXJlZF9hdCI6IjIwMjYtMTItMDJUMTk6MzA6MDBaIiwidXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJyZXF1ZXN0ZWRfdXJsIjoiaHR0cHM6Ly93d3cucmVkZGl0LmNvbS9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8iLCJwb3N0X2lkIjoiZWRnZTEiLCJmb2N1c19jb21tZW50X2lkIjpudWxsLCJzb3J0IjoiY29uZmlkZW5jZSIsImxpc3RpbmdzIjpbW3sia2luZCI6Ikxpc3RpbmciLCJkYXRhIjp7ImFmdGVyIjpudWxsLCJiZWZvcmUiOm51bGwsImRpc3QiOm51bGwsIm1vZGhhc2giOiIiLCJjaGlsZHJlbiI6W3sia2luZCI6InQzIiwiZGF0YSI6eyJpZCI6ImVkZ2UxIiwibmFtZSI6InQzX2VkZ2UxIiwic3VicmVkZGl0IjoidGVzdCIsInRpdGxlIjoiRWRnZSBjYXNlcyIsImF1dGhvciI6Im9wX3VzZXIiLCJzZWxmdGV4dCI6IldoYXQgZG8geW91IHRoaW5rPyIsImlzX3NlbGYiOnRydWUsInVybCI6Imh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci90ZXN0L2NvbW1lbnRzL2VkZ2UxL2VkZ2VfY2FzZXMvIiwiZG9tYWluIjoic2VsZi50ZXN0Iiwic2NvcmUiOjEwMDAsInVwdm90ZV9yYXRpbyI6MC45MywibnVtX2NvbW1lbnRzIjoxMiwiY3JlYXRlZF91dGMiOjE3NjQ3MDAwMDAsImVkaXRlZCI6ZmFsc2UsIm92ZXJfMTgiOmZhbHNlLCJzcG9pbGVyIjpmYWxzZSwibG9ja2VkIjpmYWxzZSwiYXJjaGl2ZWQiOmZhbHNlLCJsaW5rX2ZsYWlyX3RleHQiOm51bGwsInBlcm1hbGluayI6Ii9yL3Rlc3QvY29tbWVudHMvZWRnZTEvZWRnZV9jYXNlcy8ifX1dfX0seyJraW5kIjoiTGlzdGluZyIsImRhdGEiOnsiYWZ0ZXIiOm51bGwsImJlZm9yZSI6bnVsbCwiZGlzdCI6bnVsbCwibW9kaGFzaCI6IiIsImNoaWxkcmVuIjpbeyJraW5kIjoidDEiLCJkYXRhIjp7ImlkIjoiYzEiLCJuYW1lIjoidDFfYzEiLCJwYXJlbnRfaWQiOiJ0M19lZGdlMSIsImxpbmtfaWQiOiJ0M19lZGdlMSIsImF1dGhvciI6InVzZXJfYzEiLCJib2R5IjoieCIsInNjb3JlIjoxLCJjcmVhdGVkX3V0YyI6MTc2NDcwMDA2MCwiZWRpdGVkIjpmYWxzZSwiZGVwdGgiOjAsImlzX3N1Ym1pdHRlciI6ZmFsc2UsImRpc3Rpbmd1aXNoZWQiOm51bGwsInN0aWNraWVkIjpmYWxzZSwic2NvcmVfaGlkZGVuIjpmYWxzZSwiY29sbGFwc2VkIjpmYWxzZSwicGVybWFsaW5rIjoiL3IvdGVzdC9jb21tZW50cy9lZGdlMS9lZGdlX2Nhc2VzL2MxLyIsInJlcGxpZXMiOiIifX1dfX1dXSwibW9yZV9jaGlsZHJlbiI6W10sInVuZXhwYW5kZWQiOltdLCJzdGF0cyI6eyJyZXF1ZXN0cyI6MSwiYnVkZ2V0X2hpdCI6ZmFsc2UsIm1heF9jb21tZW50cyI6MjAwMCwiZWxhcHNlZF9tcyI6NDAsImVycm9ycyI6W119LCJjbGllbnQiOnsibmFtZSI6ImZvcnVtLWxpc3RlbmVyLWV4dGVuc2lvbiIsInZlcnNpb24iOiIwLjEuMCIsIm1vZGUiOiJmdWxsIn19ClG8dmX4BQAA",
+   "max_bundle_bytes": 50,
+   "source": "file_import",
+   "error": "The file is larger than 64 MB.",
+   "error_type": "CaptureError"
+  }
+ ]
+}

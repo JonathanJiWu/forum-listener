@@ -1,0 +1,286 @@
+{
+ "source": "browser_extension",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_0c75ff340ed2a7ff",
+  "post": {
+   "id": "abc123",
+   "subreddit": "test",
+   "title": "A test thread",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you *think*?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/abc123/a_test_thread/",
+   "flair": null,
+   "created_utc": 1764698400.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": null,
+   "num_comments": 42,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "c1": {
+    "id": "c1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "alice",
+    "author_key": "AFPMA",
+    "is_op": false,
+    "score": 50,
+    "score_hidden": false,
+    "created_utc": 1764698700.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "First paragraph with a [link](https://www.reddit.com/r/other/).\n\nSecond & last.",
+    "text": "First paragraph with a link [link: reddit.com].\n\nSecond & last.",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [
+     {
+      "url": "https://www.reddit.com/r/other/",
+      "domain": "reddit.com",
+      "text": "link"
+     }
+    ],
+    "has_code": false,
+    "permalink": "/r/test/comments/abc123/comment/c1/",
+    "children": [
+     "c2"
+    ],
+    "order": 0,
+    "orphan": false
+   },
+   "c2": {
+    "id": "c2",
+    "parent_id": "c1",
+    "depth": 1,
+    "author": "op_user",
+    "author_key": "OP",
+    "is_op": true,
+    "score": 10,
+    "score_hidden": false,
+    "created_utc": 1764699000.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "> quoted\n\nreply **bold**",
+    "text": "quoted\n\nreply bold",
+    "quote_spans": [
+     [
+      0,
+      6
+     ]
+    ],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/abc123/comment/c2/",
+    "children": [
+     "c3"
+    ],
+    "order": 1,
+    "orphan": false
+   },
+   "c3": {
+    "id": "c3",
+    "parent_id": "c2",
+    "depth": 2,
+    "author": "carol",
+    "author_key": "AJQTN",
+    "is_op": false,
+    "score": null,
+    "score_hidden": true,
+    "created_utc": null,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "- one\n- two\n\n```\nx = 1\n  y = 2\n```",
+    "text": "- one\n- two\n\n[code block, 2 lines, starting: x = 1]",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": true,
+    "permalink": "/r/test/comments/abc123/comment/c3/",
+    "children": [],
+    "order": 2,
+    "orphan": false
+   },
+   "c4": {
+    "id": "c4",
+    "parent_id": null,
+    "depth": 0,
+    "author": "[deleted]",
+    "author_key": "DEBWY",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": null,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "deleted",
+    "is_bot": false,
+    "body_md": "[deleted]",
+    "text": "",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/abc123/comment/c4/",
+    "children": [],
+    "order": 3,
+    "orphan": false
+   },
+   "c5": {
+    "id": "c5",
+    "parent_id": null,
+    "depth": 0,
+    "author": "mod_user",
+    "author_key": "AC2ZB",
+    "is_op": false,
+    "score": 5,
+    "score_hidden": false,
+    "created_utc": null,
+    "edited": null,
+    "distinguished": "moderator",
+    "stickied": true,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Please be civil.",
+    "text": "Please be civil.",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": null,
+    "children": [],
+    "order": 4,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "c1",
+   "c4",
+   "c5"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c2"
+    ],
+    "total_score": 10,
+    "distinguished": null
+   },
+   "AFPMA": {
+    "key": "AFPMA",
+    "username": "alice",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c1"
+    ],
+    "total_score": 50,
+    "distinguished": null
+   },
+   "AJQTN": {
+    "key": "AJQTN",
+    "username": "carol",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c3"
+    ],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "DEBWY": {
+    "key": "DEBWY",
+    "username": "[deleted]",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": true,
+    "comment_ids": [
+     "c4"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AC2ZB": {
+    "key": "AC2ZB",
+    "username": "mod_user",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c5"
+    ],
+    "total_score": 5,
+    "distinguished": "moderator"
+   }
+  },
+  "captured_at": "2026-12-02T19:30:00Z",
+  "source": "browser_extension",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/abc123/a_test_thread/",
+  "coverage": {
+   "reported": 42,
+   "captured": 5,
+   "with_content": 4,
+   "deleted": 1,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 0,
+   "budget_hit": false,
+   "mode": "visible",
+   "partial": true,
+   "focus_comment_id": null,
+   "requests": 0,
+   "errors": []
+  },
+  "warnings": [
+   "Captured from the visible page only; deeper replies and collapsed comments may be missing."
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "source": "file_import",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_624e96a522fd57a7",
+  "post": {
+   "id": "edge1",
+   "subreddit": "unknown",
+   "title": "Spaces around the title",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you think?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/comments/edge1/",
+   "flair": "",
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": null,
+   "upvote_ratio": 0.95,
+   "num_comments": 7,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "q1": {
+    "id": "q1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_q1",
+    "author_key": "AXO2V",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "x",
+    "text": "x",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/q1/",
+    "children": [],
+    "order": 0,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "q1"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "AXO2V": {
+    "key": "AXO2V",
+    "username": "user_q1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "q1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2026-12-02T19:30:00Z",
+  "source": "browser_extension",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+  "coverage": {
+   "reported": 7,
+   "captured": 1,
+   "with_content": 1,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 0,
+   "budget_hit": false,
+   "mode": "full",
+   "partial": false,
+   "focus_comment_id": null,
+   "requests": 1,
+   "errors": []
+  },
+  "warnings": []
+ }
+}

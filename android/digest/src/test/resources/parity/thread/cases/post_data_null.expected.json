@@ -1,0 +1,5 @@
+{
+ "source": "file_import",
+ "error": "The capture's post_id does not match the post in its first listing.",
+ "error_type": "CaptureError"
+}

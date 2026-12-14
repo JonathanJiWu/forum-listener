@@ -1,0 +1,107 @@
+{
+ "source": "browser_extension",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_1f444173e37433f0",
+  "post": {
+   "id": "abc123",
+   "subreddit": "test",
+   "title": "A test thread",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you think?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/abc123/a_test_thread/",
+   "flair": null,
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": null,
+   "num_comments": 42,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "c1": {
+    "id": "c1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "op_user",
+    "author_key": "OP",
+    "is_op": true,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "OP here &amp; thanks",
+    "text": "OP here & thanks",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/abc123/a_test_thread/c1/",
+    "children": [],
+    "order": 0,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "c1"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "c1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2025-12-02T19:26:40Z",
+  "source": "android_app",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/abc123/a_test_thread/",
+  "coverage": {
+   "reported": 42,
+   "captured": 1,
+   "with_content": 1,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 0,
+   "budget_hit": false,
+   "mode": "full",
+   "partial": false,
+   "focus_comment_id": null,
+   "requests": 1,
+   "errors": []
+  },
+  "warnings": []
+ }
+}

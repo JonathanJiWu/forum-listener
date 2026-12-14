@@ -1,0 +1,982 @@
+[
+ {
+  "json": "null",
+  "type": "NoneType",
+  "truthy": false,
+  "str": "None",
+  "repr": "None",
+  "score": null,
+  "edited": null,
+  "pydantic_float": null
+ },
+ {
+  "json": "true",
+  "type": "bool",
+  "truthy": true,
+  "str": "True",
+  "repr": "True",
+  "score": null,
+  "edited": 1.0,
+  "pydantic_float": 1.0
+ },
+ {
+  "json": "false",
+  "type": "bool",
+  "truthy": false,
+  "str": "False",
+  "repr": "False",
+  "score": null,
+  "edited": null,
+  "pydantic_float": 0.0
+ },
+ {
+  "json": "0",
+  "type": "int",
+  "truthy": false,
+  "str": "0",
+  "repr": "0",
+  "score": 0,
+  "edited": null,
+  "pydantic_float": 0.0
+ },
+ {
+  "json": "1",
+  "type": "int",
+  "truthy": true,
+  "str": "1",
+  "repr": "1",
+  "score": 1,
+  "edited": 1.0,
+  "pydantic_float": 1.0
+ },
+ {
+  "json": "-1",
+  "type": "int",
+  "truthy": true,
+  "str": "-1",
+  "repr": "-1",
+  "score": -1,
+  "edited": -1.0,
+  "pydantic_float": -1.0
+ },
+ {
+  "json": "-0",
+  "type": "int",
+  "truthy": false,
+  "str": "0",
+  "repr": "0",
+  "score": 0,
+  "edited": null,
+  "pydantic_float": 0.0
+ },
+ {
+  "json": "12",
+  "type": "int",
+  "truthy": true,
+  "str": "12",
+  "repr": "12",
+  "score": 12,
+  "edited": 12.0,
+  "pydantic_float": 12.0
+ },
+ {
+  "json": "1e3",
+  "type": "float",
+  "truthy": true,
+  "str": "1000.0",
+  "repr": "1000.0",
+  "score": 1000,
+  "edited": 1000.0,
+  "pydantic_float": 1000.0
+ },
+ {
+  "json": "12.7",
+  "type": "float",
+  "truthy": true,
+  "str": "12.7",
+  "repr": "12.7",
+  "score": 12,
+  "edited": 12.7,
+  "pydantic_float": 12.7
+ },
+ {
+  "json": "-12.7",
+  "type": "float",
+  "truthy": true,
+  "str": "-12.7",
+  "repr": "-12.7",
+  "score": -12,
+  "edited": -12.7,
+  "pydantic_float": -12.7
+ },
+ {
+  "json": "0.0",
+  "type": "float",
+  "truthy": false,
+  "str": "0.0",
+  "repr": "0.0",
+  "score": 0,
+  "edited": null,
+  "pydantic_float": 0.0
+ },
+ {
+  "json": "-0.0",
+  "type": "float",
+  "truthy": false,
+  "str": "-0.0",
+  "repr": "-0.0",
+  "score": 0,
+  "edited": null,
+  "pydantic_float": -0.0
+ },
+ {
+  "json": "1e400",
+  "type": "float",
+  "truthy": true,
+  "str": "inf",
+  "repr": "inf",
+  "score": {
+   "error": "OverflowError"
+  },
+  "edited": "inf",
+  "pydantic_float": "inf"
+ },
+ {
+  "json": "-1e400",
+  "type": "float",
+  "truthy": true,
+  "str": "-inf",
+  "repr": "-inf",
+  "score": {
+   "error": "OverflowError"
+  },
+  "edited": "-inf",
+  "pydantic_float": "-inf"
+ },
+ {
+  "json": "NaN",
+  "type": "float",
+  "truthy": true,
+  "str": "nan",
+  "repr": "nan",
+  "score": null,
+  "edited": "nan",
+  "pydantic_float": "nan"
+ },
+ {
+  "json": "Infinity",
+  "type": "float",
+  "truthy": true,
+  "str": "inf",
+  "repr": "inf",
+  "score": {
+   "error": "OverflowError"
+  },
+  "edited": "inf",
+  "pydantic_float": "inf"
+ },
+ {
+  "json": "-Infinity",
+  "type": "float",
+  "truthy": true,
+  "str": "-inf",
+  "repr": "-inf",
+  "score": {
+   "error": "OverflowError"
+  },
+  "edited": "-inf",
+  "pydantic_float": "-inf"
+ },
+ {
+  "json": "123456789012345678901234567890",
+  "type": "int",
+  "truthy": true,
+  "str": "123456789012345678901234567890",
+  "repr": "123456789012345678901234567890",
+  "score": 123456789012345678901234567890,
+  "edited": 1.2345678901234568e+29,
+  "pydantic_float": 1.2345678901234568e+29
+ },
+ {
+  "json": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "type": "int",
+  "truthy": true,
+  "str": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "repr": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "score": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+  "edited": {
+   "error": "OverflowError"
+  },
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "1.5e300",
+  "type": "float",
+  "truthy": true,
+  "str": "1.5e+300",
+  "repr": "1.5e+300",
+  "score": 1500000000000000078757140382806630373056702871662238732373781173267703686983362293679557062620671796065556665749325817265413784853040645863467188277180060474272580801389863705606745350692182135089053429852456199917621678558451461320111979114170213741868888183230085264257173504208294580298189100810240,
+  "edited": 1.5e+300,
+  "pydantic_float": 1.5e+300
+ },
+ {
+  "json": "2147483647",
+  "type": "int",
+  "truthy": true,
+  "str": "2147483647",
+  "repr": "2147483647",
+  "score": 2147483647,
+  "edited": 2147483647.0,
+  "pydantic_float": 2147483647.0
+ },
+ {
+  "json": "2147483648",
+  "type": "int",
+  "truthy": true,
+  "str": "2147483648",
+  "repr": "2147483648",
+  "score": 2147483648,
+  "edited": 2147483648.0,
+  "pydantic_float": 2147483648.0
+ },
+ {
+  "json": "-2147483648",
+  "type": "int",
+  "truthy": true,
+  "str": "-2147483648",
+  "repr": "-2147483648",
+  "score": -2147483648,
+  "edited": -2147483648.0,
+  "pydantic_float": -2147483648.0
+ },
+ {
+  "json": "1E5",
+  "type": "float",
+  "truthy": true,
+  "str": "100000.0",
+  "repr": "100000.0",
+  "score": 100000,
+  "edited": 100000.0,
+  "pydantic_float": 100000.0
+ },
+ {
+  "json": "1e-7",
+  "type": "float",
+  "truthy": true,
+  "str": "1e-07",
+  "repr": "1e-07",
+  "score": 0,
+  "edited": 1e-07,
+  "pydantic_float": 1e-07
+ },
+ {
+  "json": "1.0",
+  "type": "float",
+  "truthy": true,
+  "str": "1.0",
+  "repr": "1.0",
+  "score": 1,
+  "edited": 1.0,
+  "pydantic_float": 1.0
+ },
+ {
+  "json": "100.0",
+  "type": "float",
+  "truthy": true,
+  "str": "100.0",
+  "repr": "100.0",
+  "score": 100,
+  "edited": 100.0,
+  "pydantic_float": 100.0
+ },
+ {
+  "json": "1e16",
+  "type": "float",
+  "truthy": true,
+  "str": "1e+16",
+  "repr": "1e+16",
+  "score": 10000000000000000,
+  "edited": 1e+16,
+  "pydantic_float": 1e+16
+ },
+ {
+  "json": "1e15",
+  "type": "float",
+  "truthy": true,
+  "str": "1000000000000000.0",
+  "repr": "1000000000000000.0",
+  "score": 1000000000000000,
+  "edited": 1000000000000000.0,
+  "pydantic_float": 1000000000000000.0
+ },
+ {
+  "json": "0.1",
+  "type": "float",
+  "truthy": true,
+  "str": "0.1",
+  "repr": "0.1",
+  "score": 0,
+  "edited": 0.1,
+  "pydantic_float": 0.1
+ },
+ {
+  "json": "1e22",
+  "type": "float",
+  "truthy": true,
+  "str": "1e+22",
+  "repr": "1e+22",
+  "score": 10000000000000000000000,
+  "edited": 1e+22,
+  "pydantic_float": 1e+22
+ },
+ {
+  "json": "123456789.123456789",
+  "type": "float",
+  "truthy": true,
+  "str": "123456789.12345679",
+  "repr": "123456789.12345679",
+  "score": 123456789,
+  "edited": 123456789.12345679,
+  "pydantic_float": 123456789.12345679
+ },
+ {
+  "json": "\"\"",
+  "type": "str",
+  "truthy": false,
+  "str": "",
+  "repr": "''",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\" \"",
+  "type": "str",
+  "truthy": true,
+  "str": " ",
+  "repr": "' '",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"0\"",
+  "type": "str",
+  "truthy": true,
+  "str": "0",
+  "repr": "'0'",
+  "score": 0,
+  "edited": 0.0,
+  "pydantic_float": 0.0
+ },
+ {
+  "json": "\"12\"",
+  "type": "str",
+  "truthy": true,
+  "str": "12",
+  "repr": "'12'",
+  "score": 12,
+  "edited": 12.0,
+  "pydantic_float": 12.0
+ },
+ {
+  "json": "\" 7 \"",
+  "type": "str",
+  "truthy": true,
+  "str": " 7 ",
+  "repr": "' 7 '",
+  "score": 7,
+  "edited": 7.0,
+  "pydantic_float": 7.0
+ },
+ {
+  "json": "\"\\u00a07\\u3000\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u00a07\u3000",
+  "repr": "'\\xa07\\u3000'",
+  "score": 7,
+  "edited": 7.0,
+  "pydantic_float": 7.0
+ },
+ {
+  "json": "\"\\u001c7\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u001c7",
+  "repr": "'\\x1c7'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"7\\u001f\"",
+  "type": "str",
+  "truthy": true,
+  "str": "7\u001f",
+  "repr": "'7\\x1f'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\t7\\n\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\t7\n",
+  "repr": "'\\t7\\n'",
+  "score": 7,
+  "edited": 7.0,
+  "pydantic_float": 7.0
+ },
+ {
+  "json": "\"+5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "+5",
+  "repr": "'+5'",
+  "score": 5,
+  "edited": 5.0,
+  "pydantic_float": 5.0
+ },
+ {
+  "json": "\"-5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "-5",
+  "repr": "'-5'",
+  "score": -5,
+  "edited": -5.0,
+  "pydantic_float": -5.0
+ },
+ {
+  "json": "\"1_000\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1_000",
+  "repr": "'1_000'",
+  "score": 1000,
+  "edited": 1000.0,
+  "pydantic_float": 1000.0
+ },
+ {
+  "json": "\"1__0\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1__0",
+  "repr": "'1__0'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"_1\"",
+  "type": "str",
+  "truthy": true,
+  "str": "_1",
+  "repr": "'_1'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"1_\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1_",
+  "repr": "'1_'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"12.5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "12.5",
+  "repr": "'12.5'",
+  "score": null,
+  "edited": 12.5,
+  "pydantic_float": 12.5
+ },
+ {
+  "json": "\"1e3\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1e3",
+  "repr": "'1e3'",
+  "score": null,
+  "edited": 1000.0,
+  "pydantic_float": 1000.0
+ },
+ {
+  "json": "\"abc\"",
+  "type": "str",
+  "truthy": true,
+  "str": "abc",
+  "repr": "'abc'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\u0661\\u0662\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u0661\u0662",
+  "repr": "'\u0661\u0662'",
+  "score": 12,
+  "edited": 12.0,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\uff11\\uff12\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\uff11\uff12",
+  "repr": "'\uff11\uff12'",
+  "score": 12,
+  "edited": 12.0,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"inf\"",
+  "type": "str",
+  "truthy": true,
+  "str": "inf",
+  "repr": "'inf'",
+  "score": null,
+  "edited": "inf",
+  "pydantic_float": "inf"
+ },
+ {
+  "json": "\"-Infinity\"",
+  "type": "str",
+  "truthy": true,
+  "str": "-Infinity",
+  "repr": "'-Infinity'",
+  "score": null,
+  "edited": "-inf",
+  "pydantic_float": "-inf"
+ },
+ {
+  "json": "\"nan\"",
+  "type": "str",
+  "truthy": true,
+  "str": "nan",
+  "repr": "'nan'",
+  "score": null,
+  "edited": "nan",
+  "pydantic_float": "nan"
+ },
+ {
+  "json": "\"NaN\"",
+  "type": "str",
+  "truthy": true,
+  "str": "NaN",
+  "repr": "'NaN'",
+  "score": null,
+  "edited": "nan",
+  "pydantic_float": "nan"
+ },
+ {
+  "json": "\"1_0.5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1_0.5",
+  "repr": "'1_0.5'",
+  "score": null,
+  "edited": 10.5,
+  "pydantic_float": 10.5
+ },
+ {
+  "json": "\"1_e5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1_e5",
+  "repr": "'1_e5'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": 100000.0
+ },
+ {
+  "json": "\"1._5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1._5",
+  "repr": "'1._5'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": 1.5
+ },
+ {
+  "json": "\" 1_0 \"",
+  "type": "str",
+  "truthy": true,
+  "str": " 1_0 ",
+  "repr": "' 1_0 '",
+  "score": 10,
+  "edited": 10.0,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\".5\"",
+  "type": "str",
+  "truthy": true,
+  "str": ".5",
+  "repr": "'.5'",
+  "score": null,
+  "edited": 0.5,
+  "pydantic_float": 0.5
+ },
+ {
+  "json": "\"5.\"",
+  "type": "str",
+  "truthy": true,
+  "str": "5.",
+  "repr": "'5.'",
+  "score": null,
+  "edited": 5.0,
+  "pydantic_float": 5.0
+ },
+ {
+  "json": "\".\"",
+  "type": "str",
+  "truthy": true,
+  "str": ".",
+  "repr": "'.'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"0x10\"",
+  "type": "str",
+  "truthy": true,
+  "str": "0x10",
+  "repr": "'0x10'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"007\"",
+  "type": "str",
+  "truthy": true,
+  "str": "007",
+  "repr": "'007'",
+  "score": 7,
+  "edited": 7.0,
+  "pydantic_float": 7.0
+ },
+ {
+  "json": "\"9999999999999999999999\"",
+  "type": "str",
+  "truthy": true,
+  "str": "9999999999999999999999",
+  "repr": "'9999999999999999999999'",
+  "score": 9999999999999999999999,
+  "edited": 1e+22,
+  "pydantic_float": 1e+22
+ },
+ {
+  "json": "\"1e400\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1e400",
+  "repr": "'1e400'",
+  "score": null,
+  "edited": "inf",
+  "pydantic_float": "inf"
+ },
+ {
+  "json": "\"+.5e-3\"",
+  "type": "str",
+  "truthy": true,
+  "str": "+.5e-3",
+  "repr": "'+.5e-3'",
+  "score": null,
+  "edited": 0.0005,
+  "pydantic_float": 0.0005
+ },
+ {
+  "json": "\"- 5\"",
+  "type": "str",
+  "truthy": true,
+  "str": "- 5",
+  "repr": "'- 5'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"1 2\"",
+  "type": "str",
+  "truthy": true,
+  "str": "1 2",
+  "repr": "'1 2'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\u0661_\\u0662\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u0661_\u0662",
+  "repr": "'\u0661_\u0662'",
+  "score": 12,
+  "edited": 12.0,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "[]",
+  "type": "list",
+  "truthy": false,
+  "str": "[]",
+  "repr": "[]",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "[1]",
+  "type": "list",
+  "truthy": true,
+  "str": "[1]",
+  "repr": "[1]",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "{}",
+  "type": "dict",
+  "truthy": false,
+  "str": "{}",
+  "repr": "{}",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "{\"a\":1}",
+  "type": "dict",
+  "truthy": true,
+  "str": "{'a': 1}",
+  "repr": "{'a': 1}",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"[deleted]\"",
+  "type": "str",
+  "truthy": true,
+  "str": "[deleted]",
+  "repr": "'[deleted]'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"it's\"",
+  "type": "str",
+  "truthy": true,
+  "str": "it's",
+  "repr": "\"it's\"",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"say \\\"hi\\\"\"",
+  "type": "str",
+  "truthy": true,
+  "str": "say \"hi\"",
+  "repr": "'say \"hi\"'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"both ' and \\\"\"",
+  "type": "str",
+  "truthy": true,
+  "str": "both ' and \"",
+  "repr": "'both \\' and \"'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"tab\\tnew\\nline\\r\"",
+  "type": "str",
+  "truthy": true,
+  "str": "tab\tnew\nline\r",
+  "repr": "'tab\\tnew\\nline\\r'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\u0000\\u007f\\u0085\\u00a0\\u00ad\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u0000\u007f\u0085\u00a0\u00ad",
+  "repr": "'\\x00\\x7f\\x85\\xa0\\xad'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\u00e9\\ud83d\\ude00\\u2028\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u00e9\ud83d\ude00\u2028",
+  "repr": "'\u00e9\ud83d\ude00\\u2028'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\ud800\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\ud800",
+  "repr": "'\\ud800'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"back\\\\slash\"",
+  "type": "str",
+  "truthy": true,
+  "str": "back\\slash",
+  "repr": "'back\\\\slash'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "[1, \"a\", null, true, 1.5, {\"k\": [false]}]",
+  "type": "list",
+  "truthy": true,
+  "str": "[1, 'a', None, True, 1.5, {'k': [False]}]",
+  "repr": "[1, 'a', None, True, 1.5, {'k': [False]}]",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "{\"x\": \"y\", \"n\": null, \"q\": \"it's\"}",
+  "type": "dict",
+  "truthy": true,
+  "str": "{'x': 'y', 'n': None, 'q': \"it's\"}",
+  "repr": "{'x': 'y', 'n': None, 'q': \"it's\"}",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "[[], {}, \"\"]",
+  "type": "list",
+  "truthy": true,
+  "str": "[[], {}, '']",
+  "repr": "[[], {}, '']",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\u0300 \\u200b \\ue000 \\u0378\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\u0300 \u200b \ue000 \u0378",
+  "repr": "'\u0300 \\u200b \\ue000 \\u0378'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ },
+ {
+  "json": "\"\\ud83d\\udc68\\u200d\\ud83d\\udc69\"",
+  "type": "str",
+  "truthy": true,
+  "str": "\ud83d\udc68\u200d\ud83d\udc69",
+  "repr": "'\ud83d\udc68\\u200d\ud83d\udc69'",
+  "score": null,
+  "edited": null,
+  "pydantic_float": {
+   "error": "ValidationError"
+  }
+ }
+]

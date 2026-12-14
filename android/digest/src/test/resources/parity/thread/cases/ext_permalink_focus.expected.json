@@ -1,0 +1,161 @@
+{
+ "source": "browser_extension",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_f3d9d7245f6a265a",
+  "post": {
+   "id": "abc123",
+   "subreddit": "test",
+   "title": "A test thread",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you think?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/abc123/a_test_thread/",
+   "flair": null,
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": null,
+   "num_comments": 42,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "def456": {
+    "id": "def456",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_def456",
+    "author_key": "AMQCL",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Comment def456",
+    "text": "Comment def456",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/abc123/a_test_thread/def456/",
+    "children": [
+     "r1"
+    ],
+    "order": 0,
+    "orphan": true
+   },
+   "r1": {
+    "id": "r1",
+    "parent_id": "def456",
+    "depth": 1,
+    "author": "user_r1",
+    "author_key": "AYJ6B",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Comment r1",
+    "text": "Comment r1",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/abc123/a_test_thread/r1/",
+    "children": [],
+    "order": 1,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "def456"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "AMQCL": {
+    "key": "AMQCL",
+    "username": "user_def456",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "def456"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AYJ6B": {
+    "key": "AYJ6B",
+    "username": "user_r1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "r1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2025-12-02T19:26:40Z",
+  "source": "browser_extension",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/abc123/a_test_thread/",
+  "coverage": {
+   "reported": 42,
+   "captured": 2,
+   "with_content": 2,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 1,
+   "budget_hit": false,
+   "mode": "full",
+   "partial": true,
+   "focus_comment_id": "def456",
+   "requests": 1,
+   "errors": []
+  },
+  "warnings": [
+   "1 comment(s) arrived without their parent and were attached to the top level."
+  ]
+ }
+}

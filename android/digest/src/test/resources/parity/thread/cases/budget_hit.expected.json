@@ -1,0 +1,123 @@
+{
+ "source": "file_import",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_7f87db7f26f97392",
+  "post": {
+   "id": "edge1",
+   "subreddit": "test",
+   "title": "Edge cases",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you think?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/edge1/edge_cases/",
+   "flair": null,
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": 0.93,
+   "num_comments": 12,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "g1": {
+    "id": "g1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_g1",
+    "author_key": "A6YST",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "x",
+    "text": "x",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/g1/",
+    "children": [],
+    "order": 0,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "g1"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "A6YST": {
+    "key": "A6YST",
+    "username": "user_g1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "g1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2026-12-02T19:30:00Z",
+  "source": "file_import",
+  "sort": "top",
+  "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+  "coverage": {
+   "reported": 12,
+   "captured": 1,
+   "with_content": 1,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 0,
+   "budget_hit": true,
+   "mode": "full",
+   "partial": true,
+   "focus_comment_id": null,
+   "requests": 150,
+   "errors": [
+    "morechildren failed for 3 ids: HTTP 500",
+    "42",
+    "None",
+    "{'code': 7}",
+    "['nested', 1.5]"
+   ]
+  },
+  "warnings": []
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "source": "file_import",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_4fd03fe01ca0cd3a",
+  "post": {
+   "id": "edge1",
+   "subreddit": "test",
+   "title": "Unicode \ud83d\ude00 title",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "What do you think?",
+   "text": "What do you think?",
+   "quote_spans": [],
+   "spoiler_spans": [],
+   "update_spans": [],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/edge1/edge_cases/",
+   "flair": null,
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": 0.93,
+   "num_comments": 12,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "u1": {
+    "id": "u1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_u1",
+    "author_key": "AODBM",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Non-BMP \ud834\udd1e and \ud83d\ude00 >!\ud83d\ude00 hidden!<\n\n> \ud83d\ude00 quote",
+    "text": "Non-BMP \ud834\udd1e and \ud83d\ude00 \ud83d\ude00 hidden\n\n\ud83d\ude00 quote",
+    "quote_spans": [
+     [
+      26,
+      33
+     ]
+    ],
+    "spoiler_spans": [
+     [
+      16,
+      24
+     ]
+    ],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/u1/",
+    "children": [],
+    "order": 0,
+    "orphan": false
+   },
+   "u2": {
+    "id": "u2",
+    "parent_id": null,
+    "depth": 0,
+    "author": "\u00fcser_\u00e9",
+    "author_key": "AZKR3",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "\u00e9 combining e\u0301 and \u2028 line separator **a\u2028b**",
+    "text": "\u00e9 combining e\u0301 and \u2028 line separator a\u2028b",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/u2/",
+    "children": [],
+    "order": 1,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "u1",
+   "u2"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "AODBM": {
+    "key": "AODBM",
+    "username": "user_u1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "u1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AZKR3": {
+    "key": "AZKR3",
+    "username": "\u00fcser_\u00e9",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "u2"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2026-12-02T19:30:00Z",
+  "source": "browser_extension",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+  "coverage": {
+   "reported": 12,
+   "captured": 2,
+   "with_content": 2,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 0,
+   "budget_hit": false,
+   "mode": "full",
+   "partial": false,
+   "focus_comment_id": null,
+   "requests": 1,
+   "errors": []
+  },
+  "warnings": []
+ }
+}

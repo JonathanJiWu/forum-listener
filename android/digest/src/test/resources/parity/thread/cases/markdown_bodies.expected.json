@@ -1,0 +1,500 @@
+{
+ "source": "file_import",
+ "snapshot": {
+  "format": "forum-listener.snapshot.v1",
+  "id": "sn_603300d1d4fd0371",
+  "post": {
+   "id": "edge1",
+   "subreddit": "test",
+   "title": "Edge cases",
+   "author": "op_user",
+   "author_key": "OP",
+   "body_md": "Post body\n\n> with a quote\n\nEDIT: and an edit",
+   "text": "Post body\n\nwith a quote\n\nEDIT: and an edit",
+   "quote_spans": [
+    [
+     11,
+     23
+    ]
+   ],
+   "spoiler_spans": [],
+   "update_spans": [
+    [
+     25,
+     42
+    ]
+   ],
+   "links": [],
+   "url": null,
+   "domain": null,
+   "is_self": true,
+   "media": null,
+   "link_summary": null,
+   "permalink": "/r/test/comments/edge1/edge_cases/",
+   "flair": null,
+   "created_utc": 1764700000.0,
+   "edited": null,
+   "score": 1000,
+   "upvote_ratio": 0.93,
+   "num_comments": 12,
+   "nsfw": false,
+   "spoiler": false,
+   "locked": false,
+   "archived": false
+  },
+  "comments": {
+   "k1": {
+    "id": "k1",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k1",
+    "author_key": "AMZCI",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "> quoted line\n>\n> > nested quote\n\nMy reply with >!a spoiler!< and **bold** text.",
+    "text": "quoted line\nnested quote\n\nMy reply with a spoiler and bold text.",
+    "quote_spans": [
+     [
+      0,
+      24
+     ]
+    ],
+    "spoiler_spans": [
+     [
+      40,
+      49
+     ]
+    ],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k1/",
+    "children": [],
+    "order": 0,
+    "orphan": false
+   },
+   "k2": {
+    "id": "k2",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k2",
+    "author_key": "A7DN7",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Text with emoji \ud83d\ude00 before a quote:\n\n> quoted \ud83c\udfa7 words\n\nAnd >!secret \ud83e\udd2b!< after.",
+    "text": "Text with emoji \ud83d\ude00 before a quote:\n\nquoted \ud83c\udfa7 words\n\nAnd secret \ud83e\udd2b after.",
+    "quote_spans": [
+     [
+      35,
+      49
+     ]
+    ],
+    "spoiler_spans": [
+     [
+      55,
+      63
+     ]
+    ],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k2/",
+    "children": [],
+    "order": 1,
+    "orphan": false
+   },
+   "k3": {
+    "id": "k3",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k3",
+    "author_key": "AKKYH",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "```python\nprint('hi')\nx = 1\n```\n\nAfter the code.\n\n    indented code\n    more code",
+    "text": "[code block, 2 lines, starting: print('hi')]\n\nAfter the code.\n\n[code block, 2 lines, starting: indented code]",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": true,
+    "permalink": "/r/test/comments/edge1/edge_cases/k3/",
+    "children": [],
+    "order": 2,
+    "orphan": false
+   },
+   "k4": {
+    "id": "k4",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k4",
+    "author_key": "ASOCP",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "| Name | Score |\n|---|:-:|\n| a | 1 |\n| b | 2 |\n\nAfter the table.",
+    "text": "| Name | Score | |---|:-:| | a | 1 | | b | 2 |\n\nAfter the table.",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k4/",
+    "children": [],
+    "order": 3,
+    "orphan": false
+   },
+   "k5": {
+    "id": "k5",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k5",
+    "author_key": "A4C4S",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "First paragraph.\n\nEDIT: thanks everyone!\n\n**UPDATE 2:** it worked.",
+    "text": "First paragraph.\n\nEDIT: thanks everyone!\n\nUPDATE 2: it worked.",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [
+     [
+      18,
+      40
+     ],
+     [
+      42,
+      62
+     ]
+    ],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k5/",
+    "children": [],
+    "order": 4,
+    "orphan": false
+   },
+   "k6": {
+    "id": "k6",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k6",
+    "author_key": "AVEYP",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Ceci est un texte fran\u00e7ais avec des accents : \u00e9t\u00e9, \u00e0 bient\u00f4t.\n\n\u65e5\u672c\u8a9e\u306e**\u5f37\u8abf**\u30c6\u30ad\u30b9\u30c8",
+    "text": "Ceci est un texte fran\u00e7ais avec des accents : \u00e9t\u00e9, \u00e0 bient\u00f4t.\n\n\u65e5\u672c\u8a9e\u306e\u5f37\u8abf\u30c6\u30ad\u30b9\u30c8",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k6/",
+    "children": [],
+    "order": 5,
+    "orphan": false
+   },
+   "k7": {
+    "id": "k7",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k7",
+    "author_key": "AP3RM",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "\u041f\u0440\u0438\u0432\u0435\u0442, _\u043c\u0438\u0440_! \u0645\u0631\u062d\u0628\u0627 >!\u0633\u0631!<",
+    "text": "\u041f\u0440\u0438\u0432\u0435\u0442, \u043c\u0438\u0440! \u0645\u0631\u062d\u0628\u0627 \u0633\u0631",
+    "quote_spans": [],
+    "spoiler_spans": [
+     [
+      19,
+      21
+     ]
+    ],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k7/",
+    "children": [],
+    "order": 6,
+    "orphan": false
+   },
+   "k8": {
+    "id": "k8",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k8",
+    "author_key": "A5FQE",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Link [docs](https://docs.example.com/x) and https://bare.example.org/path. Image ![x](https://i.redd.it/a.png)",
+    "text": "Link docs [link: docs.example.com] and [link: bare.example.org]. Image [image]",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [
+     {
+      "url": "https://docs.example.com/x",
+      "domain": "docs.example.com",
+      "text": "docs"
+     },
+     {
+      "url": "https://bare.example.org/path",
+      "domain": "bare.example.org",
+      "text": null
+     }
+    ],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k8/",
+    "children": [],
+    "order": 7,
+    "orphan": false
+   },
+   "k9": {
+    "id": "k9",
+    "parent_id": null,
+    "depth": 0,
+    "author": "user_k9",
+    "author_key": "AUOGQ",
+    "is_op": false,
+    "score": 1,
+    "score_hidden": false,
+    "created_utc": 1764700060.0,
+    "edited": null,
+    "distinguished": null,
+    "stickied": false,
+    "collapsed": false,
+    "state": "ok",
+    "is_bot": false,
+    "body_md": "Family: \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 zero\u200bwidth\ufeff &amp; entities &lt;3",
+    "text": "Family: \ud83d\udc68\ud83d\udc69\ud83d\udc67 zerowidth & entities <3",
+    "quote_spans": [],
+    "spoiler_spans": [],
+    "update_spans": [],
+    "links": [],
+    "has_code": false,
+    "permalink": "/r/test/comments/edge1/edge_cases/k9/",
+    "children": [],
+    "order": 8,
+    "orphan": false
+   }
+  },
+  "roots": [
+   "k1",
+   "k2",
+   "k3",
+   "k4",
+   "k5",
+   "k6",
+   "k7",
+   "k8",
+   "k9"
+  ],
+  "stubs": [],
+  "authors": {
+   "OP": {
+    "key": "OP",
+    "username": "op_user",
+    "is_op": true,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [],
+    "total_score": 0,
+    "distinguished": null
+   },
+   "AMZCI": {
+    "key": "AMZCI",
+    "username": "user_k1",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k1"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "A7DN7": {
+    "key": "A7DN7",
+    "username": "user_k2",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k2"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AKKYH": {
+    "key": "AKKYH",
+    "username": "user_k3",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k3"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "ASOCP": {
+    "key": "ASOCP",
+    "username": "user_k4",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k4"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "A4C4S": {
+    "key": "A4C4S",
+    "username": "user_k5",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k5"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AVEYP": {
+    "key": "AVEYP",
+    "username": "user_k6",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k6"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AP3RM": {
+    "key": "AP3RM",
+    "username": "user_k7",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k7"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "A5FQE": {
+    "key": "A5FQE",
+    "username": "user_k8",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k8"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   },
+   "AUOGQ": {
+    "key": "AUOGQ",
+    "username": "user_k9",
+    "is_op": false,
+    "is_bot": false,
+    "deleted": false,
+    "comment_ids": [
+     "k9"
+    ],
+    "total_score": 1,
+    "distinguished": null
+   }
+  },
+  "captured_at": "2026-12-02T19:30:00Z",
+  "source": "browser_extension",
+  "sort": "confidence",
+  "url": "https://www.reddit.com/r/test/comments/edge1/edge_cases/",
+  "coverage": {
+   "reported": 12,
+   "captured": 9,
+   "with_content": 9,
+   "deleted": 0,
+   "removed": 0,
+   "bots": 0,
+   "unexpanded_stubs": 0,
+   "unexpanded_comments": 0,
+   "continue_threads": 0,
+   "orphans": 0,
+   "budget_hit": false,
+   "mode": "full",
+   "partial": false,
+   "focus_comment_id": null,
+   "requests": 1,
+   "errors": []
+  },
+  "warnings": []
+ }
+}

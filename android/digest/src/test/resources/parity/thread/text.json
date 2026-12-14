@@ -1,0 +1,452 @@
+{
+ "domains": [
+  {
+   "url": "https://www.example.com/a",
+   "domain": "example.com"
+  },
+  {
+   "url": "example.com",
+   "domain": "example.com"
+  },
+  {
+   "url": "http://EXAMPLE.com",
+   "domain": "example.com"
+  },
+  {
+   "url": "https://www.",
+   "domain": ""
+  },
+  {
+   "url": "www.x.com",
+   "domain": "x.com"
+  },
+  {
+   "url": "https://",
+   "domain": "link"
+  },
+  {
+   "url": "",
+   "domain": "link"
+  },
+  {
+   "url": "ftp://files.example.org/x",
+   "domain": "files.example.org"
+  },
+  {
+   "url": "https://user@host.example.com:80/",
+   "domain": "host.example.com"
+  },
+  {
+   "url": "https://[::1]:8080/",
+   "domain": "::1"
+  },
+  {
+   "url": "https://[nothex]/",
+   "domain": "link"
+  },
+  {
+   "url": "https://[::1/",
+   "domain": "link"
+  },
+  {
+   "url": "https://a]b/",
+   "domain": "link"
+  },
+  {
+   "url": "https://ex\u2100ample.com/",
+   "domain": "link"
+  },
+  {
+   "url": "https://\u4f8b\u3048.jp/",
+   "domain": "\u4f8b\u3048.jp"
+  },
+  {
+   "url": "https://EXAMPLE.\uff23\uff2f\uff2d/",
+   "domain": "example.\uff43\uff4f\uff4d"
+  },
+  {
+   "url": "http://host.example.com:notaport/",
+   "domain": "host.example.com"
+  },
+  {
+   "url": "https://www.\u0130stanbul.com",
+   "domain": "i\u0307stanbul.com"
+  },
+  {
+   "url": "\u0000https://x.example.com",
+   "domain": "x.example.com"
+  },
+  {
+   "url": "https://x.exa\tmple.com\t/",
+   "domain": "x.example.com"
+  },
+  {
+   "url": "  https://y.example.com",
+   "domain": "y.example.com"
+  },
+  {
+   "url": "HTTPS://X.EXAMPLE.COM",
+   "domain": "x.example.com"
+  },
+  {
+   "url": "https://x.example.com?q#f",
+   "domain": "x.example.com"
+  },
+  {
+   "url": "https://x.example.com#frag/",
+   "domain": "x.example.com"
+  },
+  {
+   "url": "https:x.example.com",
+   "domain": "https"
+  },
+  {
+   "url": "javascript:alert(1)",
+   "domain": "javascript"
+  },
+  {
+   "url": "1http://x.example.com",
+   "domain": "link"
+  },
+  {
+   "url": "mailto:a@b.example.com",
+   "domain": "b.example.com"
+  },
+  {
+   "url": "#top",
+   "domain": "link"
+  },
+  {
+   "url": "//cdn.example.com/a",
+   "domain": "link"
+  },
+  {
+   "url": "https://@/",
+   "domain": "link"
+  },
+  {
+   "url": "https://a@b@c.example.com/",
+   "domain": "c.example.com"
+  },
+  {
+   "url": "https://WWW.EXAMPLE.COM.",
+   "domain": "example.com."
+  },
+  {
+   "url": "https://www.www.example.com",
+   "domain": "www.example.com"
+  },
+  {
+   "url": "http://192.168.0.1/",
+   "domain": "192.168.0.1"
+  },
+  {
+   "url": "https://xn--bcher-kva.example/",
+   "domain": "xn--bcher-kva.example"
+  },
+  {
+   "url": "https://exa%41mple.com/",
+   "domain": "exa%41mple.com"
+  },
+  {
+   "url": "https://\u00c9X.com/",
+   "domain": "\u00e9x.com"
+  },
+  {
+   "url": "https:// space.com/",
+   "domain": " space.com"
+  },
+  {
+   "url": "https://host.com:",
+   "domain": "host.com"
+  },
+  {
+   "url": "https://[::ffff:1.2.3.4]/",
+   "domain": "::ffff:1.2.3.4"
+  },
+  {
+   "url": "https://[1.2.3.4]/",
+   "domain": "link"
+  },
+  {
+   "url": "https://x[y]/",
+   "domain": "link"
+  }
+ ],
+ "unescape": [
+  {
+   "source": "see https://example.com/a. and http://b.example.org/x?y=1&z=2, done",
+   "result": "see https://example.com/a. and http://b.example.org/x?y=1&z=2, done"
+  },
+  {
+   "source": "&amp; &lt; &gt; &quot; &#39; &#x27; &nbsp;x &copy &amp &ampx &notit; &notin; &unknown; &; & alone",
+   "result": "& < > \" ' ' \u00a0x \u00a9 & &x \u00acit; \u2209 &unknown; &; & alone"
+  },
+  {
+   "source": "&#128512; &#x1F600; &#0; &#13; &#x80; &#x9F; &#xD800; &#1114112; &#xFFFE; &#99999999999999999999; &#x;",
+   "result": "\ud83d\ude00 \ud83d\ude00 \ufffd \r \u20ac \u0178 \ufffd \ufffd  \ufffd &#x;"
+  },
+  {
+   "source": "&AMP; &Amp; &LT &GT; &eacute &Eacute; &frac12; &NewLine;x &Tab;y &bne; &nGt;",
+   "result": "& &Amp; < > \u00e9 \u00c9 \u00bd \nx \ty =\u20e5 \u226b\u20d2"
+  },
+  {
+   "source": "zero\u200bwidth\u200cjoin\u200dnon\ufeffbom &#x200B; &amp;#x200B; &#8203;",
+   "result": "zero\u200bwidth\u200cjoin\u200dnon\ufeffbom \u200b &#x200B; \u200b"
+  },
+  {
+   "source": "&lt;b&gt;not bold&lt;/b&gt; &gt; quote? &gt;!spoiler!&lt;",
+   "result": "<b>not bold</b> > quote? >!spoiler!<"
+  },
+  {
+   "source": "&gt; entity quote\n\nafter",
+   "result": "> entity quote\n\nafter"
+  },
+  {
+   "source": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb;",
+   "result": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb;"
+  },
+  {
+   "source": "no entities",
+   "result": "no entities"
+  },
+  {
+   "source": "&",
+   "result": "&"
+  },
+  {
+   "source": "&&",
+   "result": "&&"
+  },
+  {
+   "source": "&#",
+   "result": "&#"
+  },
+  {
+   "source": "&#x",
+   "result": "&#x"
+  },
+  {
+   "source": "&#;",
+   "result": "&#;"
+  },
+  {
+   "source": "&#65",
+   "result": "A"
+  },
+  {
+   "source": "&#x41",
+   "result": "A"
+  },
+  {
+   "source": "&#X41;",
+   "result": "A"
+  },
+  {
+   "source": "&amp;amp;",
+   "result": "&amp;"
+  },
+  {
+   "source": "&ampamp;",
+   "result": "&amp;"
+  },
+  {
+   "source": "&lt&gt",
+   "result": "<>"
+  },
+  {
+   "source": "&notindot;",
+   "result": "\u22f5\u0338"
+  },
+  {
+   "source": "&notinvc;x",
+   "result": "\u22f6x"
+  },
+  {
+   "source": "&nbsp\u00e9",
+   "result": "\u00a0\u00e9"
+  },
+  {
+   "source": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;",
+   "result": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+  },
+  {
+   "source": "&\ud83d\ude00;",
+   "result": "&\ud83d\ude00;"
+  },
+  {
+   "source": "&am\ud83d\ude00p;",
+   "result": "&am\ud83d\ude00p;"
+  },
+  {
+   "source": "&ccedil\ud83d\ude00",
+   "result": "\u00e7\ud83d\ude00"
+  },
+  {
+   "source": "&#x10FFFF; &#x110000; &#xDFFF; &#x0D; &#127; &#128; &#xFDD0; &#x1FFFE;",
+   "result": " \ufffd \ufffd \r  \u20ac  "
+  }
+ ],
+ "html5_entities": {
+  "count": 2231,
+  "hash": "3a6845aaa6451eae1246b6feb5ccddc8bcc783e1a9be36eaf8f9093b0d797d5c"
+ },
+ "lower": [
+  {
+   "text": "ABC xyz",
+   "lower": "abc xyz"
+  },
+  {
+   "text": "\u0130stanbul",
+   "lower": "i\u0307stanbul"
+  },
+  {
+   "text": "\u0391\u03a3",
+   "lower": "\u03b1\u03c2"
+  },
+  {
+   "text": "\u0391\u03a3\u0391",
+   "lower": "\u03b1\u03c3\u03b1"
+  },
+  {
+   "text": "\u03a3",
+   "lower": "\u03c3"
+  },
+  {
+   "text": "\u0391\u03a31",
+   "lower": "\u03b1\u03c21"
+  },
+  {
+   "text": "\u0391\u03a3.\u0391",
+   "lower": "\u03b1\u03c3.\u03b1"
+  },
+  {
+   "text": "\u0391\u03a3 \u0391",
+   "lower": "\u03b1\u03c2 \u03b1"
+  },
+  {
+   "text": "\u212a\u2126\u1e9e\u01c5",
+   "lower": "k\u03c9\u00df\u01c6"
+  },
+  {
+   "text": "\u13a0\u13f5",
+   "lower": "\uab70\u13fd"
+  },
+  {
+   "text": "\ud801\udc00\ud801\udc27",
+   "lower": "\ud801\udc28\ud801\udc4f"
+  },
+  {
+   "text": "\u0531\u10a0\u1c90",
+   "lower": "\u0561\u2d00\u10d0"
+  },
+  {
+   "text": "I\u0130\u0131i",
+   "lower": "ii\u0307\u0131i"
+  },
+  {
+   "text": "\u00c0\u00c9\u00ce\u00d5\u00dc",
+   "lower": "\u00e0\u00e9\u00ee\u00f5\u00fc"
+  },
+  {
+   "text": "\u0410\u0411\u0412",
+   "lower": "\u0430\u0431\u0432"
+  },
+  {
+   "text": "\u2160\u24b6\uff21",
+   "lower": "\u2170\u24d0\uff41"
+  },
+  {
+   "text": "\ud83a\udd00",
+   "lower": "\ud83a\udd22"
+  },
+  {
+   "text": "SNAKE_CASE_123",
+   "lower": "snake_case_123"
+  },
+  {
+   "text": "\u0391\u0301\u03a3\u0301",
+   "lower": "\u03b1\u0301\u03c2\u0301"
+  },
+  {
+   "text": "A\u03a3\u0345",
+   "lower": "a\u03c2\u0345"
+  },
+  {
+   "text": "\u1f88\u1fbc",
+   "lower": "\u1f80\u1fb3"
+  },
+  {
+   "text": "\u0391\u03a31\u0391",
+   "lower": "\u03b1\u03c21\u03b1"
+  },
+  {
+   "text": "\u0391\u03a3_\u0391",
+   "lower": "\u03b1\u03c2_\u03b1"
+  },
+  {
+   "text": "\u0391\u03a3'\u0391",
+   "lower": "\u03b1\u03c3'\u03b1"
+  },
+  {
+   "text": "\u0345\u03a3",
+   "lower": "\u0345\u03c3"
+  },
+  {
+   "text": "\u02b0\u03a3",
+   "lower": "\u02b0\u03c3"
+  },
+  {
+   "text": "\u0391\u03a3\u200d\u0391",
+   "lower": "\u03b1\u03c3\u200d\u03b1"
+  },
+  {
+   "text": "\u0391\u03a3\u00ad",
+   "lower": "\u03b1\u03c2\u00ad"
+  },
+  {
+   "text": "\u0391\u00ad\u03a3",
+   "lower": "\u03b1\u00ad\u03c2"
+  },
+  {
+   "text": "\u0391\u03a3\ud835\udc00",
+   "lower": "\u03b1\u03c3\ud835\udc00"
+  },
+  {
+   "text": "\u0391\u03a3\u0345\u0391",
+   "lower": "\u03b1\u03c3\u0345\u03b1"
+  },
+  {
+   "text": "\u01c5\u03a3",
+   "lower": "\u01c6\u03c2"
+  },
+  {
+   "text": "\u2160\u03a3",
+   "lower": "\u2170\u03c2"
+  },
+  {
+   "text": "\u03a3\u03a3\u03a3",
+   "lower": "\u03c3\u03c3\u03c2"
+  },
+  {
+   "text": "x\u03a3:",
+   "lower": "x\u03c2:"
+  },
+  {
+   "text": "x\u03a3:y",
+   "lower": "x\u03c3:y"
+  },
+  {
+   "text": "\ud835\udc00\u03a3",
+   "lower": "\ud835\udc00\u03c2"
+  },
+  {
+   "text": "\ud800\u03a3",
+   "lower": "\ud800\u03c3"
+  },
+  {
+   "text": "x\u03a3\udc00",
+   "lower": "x\u03c2\udc00"
+  }
+ ]
+}
