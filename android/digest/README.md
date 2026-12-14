@@ -30,6 +30,7 @@ when a script needs to be run again after a change to the Python code:
 
 ```sh
 python tools/parity_types.py      # the models and hashes
+python tools/parity_thread.py     # captures: loading, normalizing, Markdown cleaning
 ```
 
 When you change the Python pipeline, change the Kotlin port the same way, run the script, and run both test
