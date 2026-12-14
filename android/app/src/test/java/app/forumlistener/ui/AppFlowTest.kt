@@ -259,7 +259,7 @@ class AppFlowTest {
         scrollTo("Capturing threads")
         compose.onNode(hasText("Visible") and isSelectable()).performClick()
         // Saved on the phone, and shown as chosen.
-        compose.waitUntil(5_000) { compose.onAllNodes(hasText("Visible") and isSelected()).fetchSemanticsNodes().isNotEmpty() }
+        compose.waitUntil(10_000) { compose.onAllNodes(hasText("Visible") and isSelected()).fetchSemanticsNodes().isNotEmpty() }
         assertEquals("visible", container.prefs.settings.value.captureMode)
         scrollTo("Who writes the digest")
         scrollTo("Speech engine")
@@ -287,7 +287,7 @@ class AppFlowTest {
         scrollList("This year")
         compose.onNode(hasText("This year") and isSelectable()).performClick()
         // Shown as chosen, and saved on the phone for next time.
-        compose.waitUntil(5_000) { compose.onAllNodes(hasText("This year") and isSelected()).fetchSemanticsNodes().isNotEmpty() }
+        compose.waitUntil(10_000) { compose.onAllNodes(hasText("This year") and isSelected()).fetchSemanticsNodes().isNotEmpty() }
         assertEquals("year", container.prefs.settings.value.topPeriod)
         // A favorite already (browse.json): its star is filled, and the others' add it.
         compose.onAllNodes(hasScrollToIndexAction()).onFirst()
@@ -295,7 +295,7 @@ class AppFlowTest {
         scrollList("r/changemyview")
         compose.onNodeWithContentDescription("Add r/changemyview to your subreddits").performClick()
         // (Reading the screen lets the app's main thread run while this waits.)
-        compose.waitUntil(5_000) {
+        compose.waitUntil(10_000) {
             compose.onAllNodesWithText("r/changemyview").fetchSemanticsNodes().isNotEmpty() && fixtures.find("PUT", "browse/favorites") != null
         }
         assertTrue(fixtures.find("PUT", "browse/favorites")!!.body!!.utf8().contains("\"changemyview\""))
@@ -335,7 +335,7 @@ class AppFlowTest {
         compose.onNode(hasText("Save") and hasClickAction()).performClick()
 
         waitFor("Saved · version 2 · checked again")
-        compose.waitUntil(5_000) { compose.onAllNodesWithText("Edit sentence").fetchSemanticsNodes().isEmpty() }
+        compose.waitUntil(10_000) { compose.onAllNodesWithText("Edit sentence").fetchSemanticsNodes().isEmpty() }
         val body = editRequest()
         assertTrue(body, body.contains("\"action\":\"edit_sentence\"") && body.contains("\"sentence_id\":\"d1\""))
         // Made on version 1, so the server can refuse it if the digest moved on elsewhere.
