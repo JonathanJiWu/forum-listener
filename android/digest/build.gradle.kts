@@ -27,6 +27,7 @@ dependencies {
     implementation(libs.anthropic.java)
 
     testImplementation(libs.junit)
+    testImplementation(libs.okhttp.mockwebserver)
 }
 
 tasks.test {

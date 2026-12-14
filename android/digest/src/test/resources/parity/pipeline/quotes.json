@@ -1,0 +1,274 @@
+{
+ "find_quote": [
+  [
+   "I paid $5,000 for the repairs myself.",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "I paid $5,000 for the repairs myself."
+  ],
+  [
+   "i paid $5,000 for the REPAIRS myself",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "I paid $5,000 for the repairs myself"
+  ],
+  [
+   "I don't think it's fair",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "I don’t think it’s fair"
+  ],
+  [
+   "\"I don’t think it’s fair that he won’t chip in\"",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "I don’t think it’s fair that he won’t chip in"
+  ],
+  [
+   "I paid ... he won’t chip in — he drove it every day",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "he won’t chip in — he drove it every day"
+  ],
+  [
+   "…he drove it every day!",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "he drove it every day!"
+  ],
+  [
+   "I paid... for",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   null
+  ],
+  [
+   "you should pay",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   [
+    [
+     151,
+     167
+    ]
+   ],
+   true,
+   null
+  ],
+  [
+   "you should pay",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "you should pay"
+  ],
+  [
+   "No, I shouldnt.",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   [
+    [
+     151,
+     167
+    ]
+   ],
+   true,
+   "No, I shouldn't."
+  ],
+  [
+   "Honestly I dont think its fair that he wont chip in he drove it every day",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   "Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day!"
+  ],
+  [
+   "Honestly I dont think its fair that he wont chip in he drove it every day",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   false,
+   null
+  ],
+  [
+   "Anyway we will see what happens",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   null
+  ],
+  [
+   "love music",
+   "Café owners 🎧 love music. İstanbul is big. The ﬁnal answer is 42!",
+   null,
+   true,
+   "love music"
+  ],
+  [
+   "Owners 🎧 love music.",
+   "Café owners 🎧 love music. İstanbul is big. The ﬁnal answer is 42!",
+   null,
+   true,
+   "owners 🎧 love music."
+  ],
+  [
+   "istanbul is big",
+   "Café owners 🎧 love music. İstanbul is big. The ﬁnal answer is 42!",
+   null,
+   true,
+   "İstanbul is big."
+  ],
+  [
+   "The final answer is 42",
+   "Café owners 🎧 love music. İstanbul is big. The ﬁnal answer is 42!",
+   null,
+   true,
+   null
+  ],
+  [
+   "word3 word4 word5",
+   "word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34 word35 word36 word37 word38 word39 word40 word41 word42 word43 word44 word45 word46 word47 word48 word49 word50 word51 word52 word53 word54 word55 word56 word57 word58 word59.",
+   null,
+   true,
+   "word3 word4 word5"
+  ],
+  [
+   "word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34 word35 word36 word37 word38 word39 word40 word41 word42 word43 word44 word45 word46 word47 word48 word49 word50 word51 word52 word53 word54 word55 word56 word57 word58 word59.",
+   "word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34 word35 word36 word37 word38 word39 word40 word41 word42 word43 word44 word45 word46 word47 word48 word49 word50 word51 word52 word53 word54 word55 word56 word57 word58 word59.",
+   null,
+   true,
+   "word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24"
+  ],
+  [
+   "word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34 word35 word36 word37 word38 word39",
+   "word0 word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34 word35 word36 word37 word38 word39 word40 word41 word42 word43 word44 word45 word46 word47 word48 word49 word50 word51 word52 word53 word54 word55 word56 word57 word58 word59.",
+   null,
+   true,
+   "word10 word11 word12 word13 word14 word15 word16 word17 word18 word19 word20 word21 word22 word23 word24 word25 word26 word27 word28 word29 word30 word31 word32 word33 word34"
+  ],
+  [
+   "the quick brown fox jumps over the lazy dog near the river bank today",
+   "aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa the quick brown fox jumps over the lazy dog near the riverbank today.",
+   null,
+   true,
+   null
+  ],
+  [
+   "‹b› tag",
+   "a <b> tag here",
+   null,
+   true,
+   "<b> tag"
+  ],
+  [
+   "",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   null
+  ],
+  [
+   "   \"  \"  ",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   null,
+   true,
+   null
+  ],
+  [
+   "anything",
+   "",
+   null,
+   true,
+   null
+  ],
+  [
+   "I paid $5,000",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   [
+    [
+     0,
+     6
+    ]
+   ],
+   true,
+   null
+  ],
+  [
+   "for the repairs",
+   "I paid $5,000 for the repairs myself. Honestly, I don’t think it’s fair that he won’t chip in — he drove it every day! Anyway… we’ll see what happens.\n> you should pay\nNo, I shouldn't.",
+   [
+    [
+     -5,
+     3
+    ],
+    [
+     50,
+     10
+    ]
+   ],
+   true,
+   "for the repairs"
+  ]
+ ],
+ "ratio": [
+  [
+   "abcd",
+   "bcde",
+   0.75
+  ],
+  [
+   "",
+   "",
+   1.0
+  ],
+  [
+   "a",
+   "",
+   0.0
+  ],
+  [
+   "the cat sat",
+   "the cat sat on the mat",
+   0.6666666666666666
+  ],
+  [
+   "honestly i dont think its fair",
+   "honestly, i don't think it's fair that he won't",
+   0.7792207792207793
+  ],
+  [
+   "xxxxxxxxxx",
+   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   0.07692307692307693
+  ],
+  [
+   "abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc ",
+   "abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd abd ",
+   0.007142857142857143
+  ],
+  [
+   "aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa the quick brown fox jumps over the lazy dog near the riverbank today.",
+   ".yadot knabrevir eht raen god yzal eht revo spmuj xof nworb kciuq eht aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa",
+   0.01084010840108401
+  ],
+  [
+   "aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa fox",
+   "aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa aaaa the fox",
+   0.9035714285714286
+  ],
+  [
+   "🎧é",
+   "é🎧",
+   0.5
+  ],
+  [
+   "private",
+   "pirate",
+   0.7692307692307693
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "model": "claude-test-model",
+ "versions": {
+  "extract": "76448fa90c83",
+  "consolidate": "ac177b44d028",
+  "merge": "6288ae2cb3c5",
+  "write": "02dfb5fd3efd",
+  "section": "02dfb5fd3efd",
+  "script": "10b050afca74",
+  "judge": "f781bd6a44ab",
+  "revise": "4137ae9a43bd"
+ }
+}
