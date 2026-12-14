@@ -12,7 +12,7 @@ import org.junit.Test
 /** The pipeline speaks usernames with the speech package's rules, as the server does. */
 class SpeakableTest {
     @Test
-    fun `usernames are spoken as the server speaks them`() {
+    fun usernamesAreSpokenAsTheServerSpeaksThem() {
         // Every username in the pipeline cases, with the spoken form Python's speakable_username gave.
         val recorded = Parity.json("pipeline/speakable.json").jsonObject["speakable"]!!.jsonObject
         assertTrue(recorded.size > 50)
@@ -22,12 +22,11 @@ class SpeakableTest {
     }
 
     @Test
-    fun `the speech package's rules are the default`() {
+    fun aFailingRuleFallsBackToTheSimpleOne() {
         val saved = Speakable.username
         try {
-            // A fresh default (other tests replace it with a recorded table).
-            Speakable.username = ::speakableUsername
-            assertEquals(speakableUsername("garlic_bread_gwen"), speakable("garlic_bread_gwen"))
+            Speakable.username = { throw IllegalStateException("broken rule") }
+            assertEquals("Garlic Bread Gwen", speakable("garlic_bread_gwen"))
         } finally {
             Speakable.username = saved
         }
