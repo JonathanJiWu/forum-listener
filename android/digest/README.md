@@ -17,7 +17,8 @@ cd android && ./gradlew :digest:test
 | `…digest.schema` | `schemas.py` | analysis and digest models |
 | `…digest.pipeline` | `pipeline/` | triage → extract → consolidate → write → script → verify |
 | `…digest.llm` | `llm/base.py`, `prompts.py`, `claude.py`, `pricing.py`, `text.py` | the engine interface and the Claude engine |
-| `…digest.speech` | `tts/speech.py`, `episode.py` | the script as sentences for a voice to read, chapters, episode text |
+| `…digest.speech` | `tts/speech.py` | text as a voice should read it: numbers, links, names, the pronunciation lexicon |
+| `…digest.audio` | `audio/` (without ffmpeg) | an episode spec → a WAV file, sentence timings, WebVTT and chapters JSON |
 
 ## Keeping it the same as the Python code
 
@@ -31,6 +32,8 @@ when a script needs to be run again after a change to the Python code:
 ```sh
 python tools/parity_types.py      # the models and hashes
 python tools/parity_thread.py     # captures: loading, normalizing, Markdown cleaning
+python tools/parity_speech.py     # speech text rules, transcripts, chimes, WAV, the episode timeline
+python tools/parity_episode.py    # the app's episode text (its port of episode.py)
 ```
 
 When you change the Python pipeline, change the Kotlin port the same way, run the script, and run both test

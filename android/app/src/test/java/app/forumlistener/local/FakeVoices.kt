@@ -11,6 +11,9 @@ import kotlin.math.sin
 internal class FakeVoices(private val names: List<String> = listOf("en-us-x-iol-local", "en-us-x-iom-local")) : PhoneVoices {
     @Volatile var spoken = 0
 
+    /** Called after each piece is spoken, with the count so far (to cancel a job part-way, say). */
+    @Volatile var onSpeak: ((Int) -> Unit)? = null
+
     override val name = "android"
     override val sampleRate = 16_000
 
@@ -22,6 +25,7 @@ internal class FakeVoices(private val names: List<String> = listOf("en-us-x-iol-
     /** About 60 ms per word, at a pitch that depends on the voice. */
     override fun synthesize(text: String, voice: String, speed: Double): FloatArray {
         spoken += 1
+        onSpeak?.invoke(spoken)
         val words = text.split(' ').count { it.isNotBlank() }.coerceAtLeast(1)
         val n = (sampleRate * 0.06 * words / speed).toInt()
         val pitch = if (voice == names.firstOrNull()) 220.0 else 330.0
