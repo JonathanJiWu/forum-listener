@@ -24,7 +24,7 @@ def test_help_and_version(cli, capsys):
     assert "digest" in capsys.readouterr().out
     with pytest.raises(SystemExit):
         main(["--version"])
-    assert "0.1.0" in capsys.readouterr().out
+    assert "0.2.0" in capsys.readouterr().out
 
 
 def test_import_reports_snapshots_and_errors(cli, capsys, tmp_path):

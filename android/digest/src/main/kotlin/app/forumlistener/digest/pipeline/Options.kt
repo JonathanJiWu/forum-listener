@@ -68,8 +68,8 @@ data class DigestOptions(
         put("focus", focus?.let(::JsonPrimitive) ?: JsonNull)
     }
 
-    private companion object {
-        fun oneOf(field: String, value: String, allowed: Set<String>) {
+    companion object {
+        private fun oneOf(field: String, value: String, allowed: Set<String>) {
             if (value !in allowed) throw InvalidOptions("$field must be one of ${allowed.joinToString(", ")}.")
         }
     }

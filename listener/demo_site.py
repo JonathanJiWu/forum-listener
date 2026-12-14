@@ -27,6 +27,9 @@ REPO_URL = "https://github.com/JonathanJiWu/forum-listener"
 # Marks a folder this wrote, so a rebuild may empty it; any other folder with files in it is refused.
 MARKER = ".forum-listener-demo"
 LEGACY_MARKERS = (".reddit-listener-demo",)  # written by builds made before the rename
+# Kept when a rebuild empties the folder: the git checkout, and the Android app's download page and
+# APK, which are published next to the demo on GitHub Pages but not built by it.
+KEEP = (".git", "android")
 
 
 @dataclass(frozen=True)
@@ -256,11 +259,11 @@ def target_path(key: str, is_html: bool) -> str:
 
 # -------------------------------------------------------------------- write
 def _prepare(out_dir: Path) -> None:
-    """Empty a folder an earlier build wrote (keeping a .git checkout); refuse other folders with files."""
+    """Empty a folder an earlier build wrote (keeping [KEEP]); refuse other folders with files."""
     if out_dir.exists():
         if not out_dir.is_dir():
             raise DemoSiteError(f"{out_dir} is a file, not a folder.")
-        entries = [p for p in out_dir.iterdir() if p.name != ".git"]
+        entries = [p for p in out_dir.iterdir() if p.name not in KEEP]
         if entries and not any((out_dir / name).exists() for name in (MARKER, *LEGACY_MARKERS)):
             raise DemoSiteError(f"{out_dir} has files in it. Choose a new folder, or one an earlier demo build wrote.")
         for entry in entries:
@@ -340,15 +343,15 @@ def rewrite_page(text: str, key: str, target: str, targets: dict[str, str], repo
               f'<script src="{prefix}static/demo.js"></script>\n  ')
     marker = "<script " if "<script " in text else "</head>"
     text = text.replace(marker, assets + marker, 1)
-    note = DEMO_NOTE.replace("{repo}", html.escape(repo_url, quote=True))
+    note = DEMO_NOTE.replace("{repo}", html.escape(repo_url, quote=True)).replace("{android}", f"{prefix}android/")
     return re.sub(r"(<main\b[^>]*>)", lambda m: m.group(1) + note, text, count=1)
 
 
 DEMO_NOTE = """
   <div class="notice demo-note" role="note">
     <p><strong>This is a demo</strong> with made-up threads: read the digests and play the episodes. To capture
-      real threads and make your own, run Forum Listener on your computer.
-      <a href="{repo}#quick-start">How to run it</a> · <a href="{repo}/releases/latest">Android app</a></p>
+      real threads and make your own, run Forum Listener on your computer, or use the Android app on its own.
+      <a href="{repo}#quick-start">How to run it</a> · <a href="{android}">Android app</a></p>
   </div>"""
 
 DEMO_CSS = """/* The read-only demo: its note on each page, and the message for what needs the server. */

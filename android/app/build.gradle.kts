@@ -49,8 +49,8 @@ android {
         applicationId = "app.forumlistener"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
     }
 
     signingConfigs {
@@ -94,6 +94,8 @@ android {
             all {
                 // contracts/ holds the API fixtures and URL vectors the server's tests use too.
                 it.systemProperty("contracts.dir", rootProject.file("../contracts").absolutePath)
+                // The digest engine's fixtures from the Python pipeline, for phone-only mode's end-to-end tests.
+                it.systemProperty("parity.dir", rootProject.file("digest/src/test/resources/parity").absolutePath)
                 it.systemProperty("robolectric.logging.enabled", "false")
                 // Robolectric downloads Android SDK jars while testing. Where Maven Central limits
                 // those large downloads, point it at a mirror (e.g. Google's Maven Central mirror).
@@ -109,7 +111,15 @@ android {
     }
 
     packaging {
-        resources.excludes += setOf("/META-INF/{AL2.0,LGPL2.1}", "/META-INF/versions/9/OSGI-INF/MANIFEST.MF")
+        resources.excludes += setOf(
+            "/META-INF/{AL2.0,LGPL2.1}",
+            "/META-INF/versions/9/OSGI-INF/MANIFEST.MF",
+            // The Claude SDK's GraalVM hints and Java module descriptors (unused on Android).
+            "/META-INF/native-image/**",
+            "/META-INF/versions/*/module-info.class",
+            "/META-INF/DEPENDENCIES",
+            "/META-INF/INDEX.LIST",
+        )
     }
 }
 
@@ -120,6 +130,8 @@ androidComponents {
 }
 
 dependencies {
+    // The digest engine (the Python server's pipeline in Kotlin) for phone-only mode.
+    implementation(project(":digest"))
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.tooling.preview)

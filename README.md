@@ -1,6 +1,6 @@
 # Forum Listener
 
-Turn a Reddit thread into an organized digest of who argued what, then listen to it as a podcast-style episode. Use it in the web app or in the Android app: each one does the whole job, on the same server.
+Turn a Reddit thread into an organized digest of who argued what, then listen to it as a podcast-style episode. Use it in the web app or in the Android app: each one does the whole job, on the same server. The Android app also works on its own, with no computer: it writes digests with your Claude API key and reads them aloud with the phone's own voices.
 
 You find a thread in the built-in browser, or paste or share a link. Forum Listener captures the post and its comments in your own browser and extracts each participant's arguments, evidence and experiences. It groups similar points but keeps disagreements and minority views. The result is a linear digest that separates facts from opinions, and every sentence links back to the comments behind it. You can review and edit the digest, then turn it into audio with a free local voice. Episodes go to a player with a synced transcript, and to a private podcast feed for your phone.
 
@@ -10,7 +10,7 @@ It supports Reddit for now; other forums may follow. Until its first release it 
 
 **Try it:**
 - [The demo](https://jonathanjiwu.github.io/forum-listener/) is a read-only copy of the web app with four made-up threads. You can read the digests and play the episodes. Capturing and making digests need your own copy (see the quick start).
-- [The Android app](https://github.com/JonathanJiWu/forum-listener/releases/latest) is on the releases page.
+- The Android app: [download it here](https://jonathanjiwu.github.io/forum-listener/android/), or from the [releases page](https://github.com/JonathanJiWu/forum-listener/releases/latest).
 
 ## How it works
 
@@ -71,6 +71,29 @@ Without the extension, open `https://www.reddit.com/comments/<id>.json` in your 
 
 ## The Android app
 
+**Get it.** Download `forum-listener-0.2.0.apk` from the [download page](https://jonathanjiwu.github.io/forum-listener/android/) or the [latest release](https://github.com/JonathanJiWu/forum-listener/releases/latest) and open it on the phone. The first time, Android asks you to allow installs from your browser or file manager. It needs Android 8.0 or newer. The release notes give the file's SHA-256 checksum and the signing certificate's fingerprint, so you can check what you downloaded.
+
+There are two other ways to get it: build it yourself (below), or download the `forum-listener-debug-apk` artifact from any CI run. The debug build installs as a separate app, next to the release.
+
+When you first open the app, it asks how you want to use it:
+- **On this phone only.** No computer needed. The phone captures threads, writes digests with Claude using your own API key, and reads them aloud with Android's text-to-speech voices. The library stays on the phone.
+- **With your computer.** The app is a remote for your Forum Listener server, with its offline engine and its natural Kokoro voices.
+
+You can switch later in Settings.
+
+### On this phone only
+
+1. Choose **Use on this phone only**.
+2. In **Settings → Digests and voices**, add a Claude API key. **Get a key** opens the Anthropic Console, where you create one. The key is sealed with a key kept in the phone's secure hardware, and it is sent only to Anthropic's API.
+3. Browse to a thread and tap **Digest this thread**. The preflight screen shows the estimate (roughly $0.50 for a 100-comment thread and $1.50–2.00 for 500), and the cost limit in Settings stops a digest that would cost more.
+4. The digest is made in the background. A notification shows the progress, and it keeps going with the screen off. A standard digest takes a few minutes, then the episode is recorded with the phone's voice.
+
+Pick the voice and the speed in Settings. **Text-to-speech settings** opens Android's page, where you can download more voices (most phones use Speech Services by Google).
+
+Not on the phone: the offline engine (digests need Claude), economy mode, the Kokoro voices, the podcast feed and the web app. The library isn't shared with other devices.
+
+### With your computer
+
 The app does everything the web app does, against the same server:
 - browse Reddit in a built-in browser and capture threads there;
 - start digests and follow their progress, with a notification when one is ready;
@@ -78,10 +101,6 @@ The app does everything the web app does, against the same server:
 - listen with the screen off, or offline.
 
 Digests, edits, favorite subreddits and listening positions are shared with the web app, so you can start on one and carry on with the other.
-
-**Get it.** Download `forum-listener-0.1.0.apk` from the [latest release](https://github.com/JonathanJiWu/forum-listener/releases/latest) and open it on the phone. The first time, Android asks you to allow installs from your browser or file manager. It needs Android 8.0 or newer. The release notes give the file's SHA-256 checksum and the signing certificate's fingerprint, so you can check what you downloaded.
-
-There are two other ways to get it: build it yourself (below), or download the `forum-listener-debug-apk` artifact from any CI run. The debug build installs as a separate app, next to the release.
 
 **Pair it with your server:**
 1. Start the server so the phone can reach it, on the same Wi-Fi or over Tailscale. Use your computer's address:
@@ -208,6 +227,8 @@ listener demo-site ../gh-pages --base-path /forum-listener/
 cd ../gh-pages && git add -A && git commit -m "Update the demo" && git push
 ```
 
+The same site has the Android app's download page, in its `android/` folder, which a demo rebuild keeps. For a release, `python tools/android_page.py forum-listener-X.Y.Z.apk --version X.Y.Z --cert-sha256 … --out ../gh-pages/android` puts the signed APK there with its checksum and a page that links to it.
+
 The API is described by example: the server's tests compare its responses with `contracts/api/*.json`, and the Android tests decode the same files. After a deliberate API change, rewrite them with `UPDATE_CONTRACT=1 pytest tests/test_api.py`, then run the Android tests.
 
 | Path | What's there |
@@ -227,7 +248,7 @@ The API is described by example: the server's tests compare its responses with `
 ## Privacy and Reddit content
 
 - Everything stays in `data/`: the database, captured threads, audio and voice models. Nothing is sent anywhere except the Anthropic API, and only when you use the Claude engine.
-- The Android app talks to your server, and to Reddit in its built-in browser. Your Reddit login stays in that browser on the phone; the server never sees it. Links to other sites open in your usual browser, and the pairing QR code is read by Google Play services' on-device scanner.
+- The Android app talks to your server, and to Reddit in its built-in browser. Your Reddit login stays in that browser on the phone; the server never sees it. On this phone only, it sends the threads you digest to the Anthropic API with your key instead, and keeps everything else on the phone. Links to other sites open in your usual browser, and the pairing QR code is read by Google Play services' on-device scanner.
 - Captured threads contain other people's posts, so they're for your own use. Keep them out of git: `data/`, `evals/captured/` and `.env` are ignored.
 - Before you run the app anywhere other than your own machine, read Reddit's terms and §2 of the plan. A public version needs Reddit's permission.
 

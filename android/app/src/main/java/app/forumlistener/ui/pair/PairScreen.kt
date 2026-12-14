@@ -24,6 +24,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -40,12 +41,15 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import app.forumlistener.AppContainer
+import app.forumlistener.BuildConfig
 import app.forumlistener.data.api.ApiException
 import app.forumlistener.data.api.ListenerApi
 import app.forumlistener.data.api.PairRequest
 import app.forumlistener.data.session.Pairing
 import app.forumlistener.data.session.PairingLink
+import app.forumlistener.local.LocalMode
 import app.forumlistener.ui.common.Notice
+import app.forumlistener.ui.common.Panel
 import app.forumlistener.ui.common.Tone
 import app.forumlistener.ui.common.containerViewModel
 import app.forumlistener.ui.common.readingWidth
@@ -137,6 +141,25 @@ class PairViewModel(private val container: AppContainer, prefill: PairingLink?) 
         }
     }
 
+    /** Phone-only mode: no server; the app answers its own API (see [LocalMode]). */
+    fun useOnThisPhone(onPaired: () -> Unit) {
+        if (_form.value.busy) return
+        _form.update { it.copy(busy = true, error = null) }
+        viewModelScope.launch {
+            try {
+                container.session.save(
+                    Pairing(LocalMode.BASE_URL, LocalMode.TOKEN, LocalMode.DEVICE_ID, deviceName(), BuildConfig.VERSION_NAME),
+                )
+                _form.update { it.copy(busy = false) }
+                onPaired()
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _form.update { it.copy(busy = false, error = "This phone couldn't save that choice (${e.message ?: e.javaClass.simpleName}). Try again.") }
+            }
+        }
+    }
+
     fun scanFailed(detail: String?) = _form.update {
         it.copy(error = "The QR scanner didn't start${detail?.let { d -> " ($d)" } ?: ""}. Type the address and code instead.")
     }
@@ -203,13 +226,29 @@ fun PairScreen(
             if (signedOutReason != null && !replacing) {
                 Notice(Tone.Warning) { Text("This phone was unpaired: $signedOutReason") }
             }
+            if (!replacing) {
+                Text("How do you want to use Forum Listener?", style = MaterialTheme.typography.headlineSmall)
+                Panel(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Text("On this phone only", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            "No computer needed. Claude writes each digest with your own Claude API key (you pay Anthropic for what " +
+                                "you use, roughly \$0.50 to \$2 a digest), and this phone reads it aloud with its own voices.",
+                            style = MaterialTheme.typography.bodyMedium,
+                        )
+                        OutlinedButton(onClick = { vm.useOnThisPhone(onPaired) }, enabled = !form.busy, modifier = Modifier.fillMaxWidth()) {
+                            Text("Use on this phone only")
+                        }
+                    }
+                }
+                Text("With your computer", style = MaterialTheme.typography.titleMedium)
+            } else {
+                Text("Pair with another Listener server", style = MaterialTheme.typography.headlineSmall)
+            }
             Text(
-                if (replacing) "Pair with another Listener server" else "Pair this phone with your Listener server",
-                style = MaterialTheme.typography.headlineSmall,
-            )
-            Text(
-                "Forum Listener runs on your computer; this app is its remote. On the computer, open the web app and go to " +
-                    "Settings → Pair a phone. Then scan the QR code shown there.",
+                "Forum Listener runs on your computer and this app is its remote: digests are made there, offline or with " +
+                    "Claude, and read by its natural voices. On the computer, open the web app and go to Settings → Pair a " +
+                    "phone. Then scan the QR code shown there.",
                 style = MaterialTheme.typography.bodyLarge,
             )
             if (replacing) {

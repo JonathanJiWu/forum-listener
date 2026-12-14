@@ -28,7 +28,7 @@ def test_target_paths():
 PAGE = """<!doctype html>
 <html><head><title>A digest</title>
   <link rel="manifest" href="/manifest.webmanifest">
-  <script src="/static/app.js?v=0.1.0" defer></script>
+  <script src="/static/app.js?v=0.2.0" defer></script>
 </head><body>
 <main id="main" class="wide">
   <a href="/library">Library</a> <a href="?view=script#s2">Script</a> <a href="/threads/t1">Thread</a>
@@ -58,6 +58,7 @@ def test_rewrite_page_makes_links_relative_and_turns_off_the_server():
     assert '<link rel="stylesheet" href="../../static/demo.css">' in out
     assert re.search(r'<main id="main" class="wide">\s*<div class="notice demo-note"', out)
     assert 'href="https://example.com/repo#quick-start"' in out
+    assert 'href="../../android/"' in out  # the Android app's download page, next to the demo
 
 
 def test_prepare_empties_only_a_folder_it_wrote(tmp_path):
@@ -80,6 +81,14 @@ def test_prepare_empties_only_a_folder_it_wrote(tmp_path):
     (ours / ".reddit-listener-demo").write_text("")
     demo_site._prepare(ours)
     assert [p.name for p in ours.iterdir()] == [".git"]
+
+    # The Android app's download page, published next to the demo, stays.
+    (ours / "android").mkdir()
+    (ours / "android" / "index.html").write_text("download")
+    (ours / demo_site.MARKER).write_text("")
+    demo_site._prepare(ours)
+    assert sorted(p.name for p in ours.iterdir()) == [".git", "android"]
+    assert (ours / "android" / "index.html").read_text() == "download"
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="needs ffmpeg")
@@ -105,8 +114,11 @@ def test_build_demo_site(tmp_path):
             if not value or value.startswith("#") or re.match(r"^[a-z]+:", value):
                 continue
             assert not value.startswith("/"), (page, value)  # would leave the project's subpath
+            path = unquote(urlsplit(value).path)
+            if path.rstrip("/").split("/")[-1] == "android":
+                continue  # the Android app's download page, which tools/android_page.py publishes next to the demo
             base = out if page.name == "404.html" else page.parent
-            assert (base / unquote(urlsplit(value).path)).exists(), (page, value)
+            assert (base / path).exists(), (page, value)
 
     # Nothing of the build shows: its temporary folder, its tokens, the test client's address.
     for path in out.rglob("*"):

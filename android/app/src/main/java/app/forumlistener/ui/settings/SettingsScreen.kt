@@ -59,6 +59,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.LifecycleResumeEffect
@@ -74,6 +75,8 @@ import app.forumlistener.data.api.Device
 import app.forumlistener.data.api.Job
 import app.forumlistener.data.api.ServerSettings
 import app.forumlistener.data.api.VoiceChoice
+import app.forumlistener.local.ClaudeKeyStore
+import app.forumlistener.local.LocalMode
 import app.forumlistener.ui.common.Badge
 import app.forumlistener.ui.common.ChoiceList
 import app.forumlistener.ui.common.ConfirmDialog
@@ -126,9 +129,15 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
     private val _messages = MutableSharedFlow<String>(extraBufferCapacity = 4)
     val messages: SharedFlow<String> = _messages
     private var preview: MediaPlayer? = null
+    /** Phone-only mode: the settings are this phone's own, and there are no other devices. */
+    val local: Boolean = LocalMode.isLocal(container.session.pairing.value?.serverUrl)
+    private val _hasKey = MutableStateFlow(false)
+    /** Phone-only mode: whether a Claude API key is saved on this phone. */
+    val hasKey: StateFlow<Boolean> = _hasKey.asStateFlow()
 
     init {
         refresh()
+        if (local) viewModelScope.launch { _hasKey.value = withContext(Dispatchers.IO) { container.claudeKey.present } }
     }
 
     fun refresh() {
@@ -136,9 +145,11 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
             val result = load { container.api.settings() }
             if (result is Load.Ready || _server.value !is Load.Ready) _server.value = result
         }
-        viewModelScope.launch {
-            val result = load { container.api.devices().devices }
-            if (result is Load.Ready || _devices.value !is Load.Ready) _devices.value = result
+        if (!local) {
+            viewModelScope.launch {
+                val result = load { container.api.devices().devices }
+                if (result is Load.Ready || _devices.value !is Load.Ready) _devices.value = result
+            }
         }
         refreshStorage()
     }
@@ -157,13 +168,49 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
             try {
                 val body = JsonObject(values.mapValues { (_, v) -> if (v is Number) JsonPrimitive(v) else JsonPrimitive(v.toString()) })
                 _server.value = Load.Ready(container.api.updateSettings(body))
-                _messages.tryEmit("Saved on the server")
+                _messages.tryEmit(if (local) "Saved" else "Saved on the server")
             } catch (e: ApiException) {
                 _messages.tryEmit(e.friendly())
             } finally {
                 _saving.value = false
             }
         }
+    }
+
+    /** Phone-only mode: saves the Claude API key, sealed with a key that never leaves this phone. */
+    fun saveKey(key: String, onSaved: () -> Unit) {
+        val clean = key.trim()
+        if (!ClaudeKeyStore.looksLikeKey(clean)) {
+            _messages.tryEmit("That doesn't look like a Claude API key. They start with sk-ant-.")
+            return
+        }
+        viewModelScope.launch {
+            try {
+                withContext(Dispatchers.IO) { container.claudeKey.set(clean) }
+                _hasKey.value = true
+                onSaved()
+                refresh()
+                _messages.tryEmit("Saved the API key on this phone")
+            } catch (e: Exception) {
+                _messages.tryEmit("Couldn't save the key: ${e.message ?: e.javaClass.simpleName}")
+            }
+        }
+    }
+
+    fun removeKey() {
+        viewModelScope.launch {
+            withContext(Dispatchers.IO) { container.claudeKey.clear() }
+            _hasKey.value = false
+            refresh()
+            _messages.tryEmit("Removed the API key from this phone")
+        }
+    }
+
+    /** Phone-only mode: back to the first screen, to pair with a computer. The library stays on this phone. */
+    fun leaveLocalMode() {
+        stopPreview()
+        container.player.stop()
+        viewModelScope.launch { container.session.clear(null) }
     }
 
     fun update(change: (AppSettings) -> AppSettings) {
@@ -288,8 +335,11 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
     val storage by vm.storage.collectAsStateWithLifecycle()
     val previewing by vm.previewing.collectAsStateWithLifecycle()
     val unpairOffline by vm.unpairOffline.collectAsStateWithLifecycle()
+    val hasKey by vm.hasKey.collectAsStateWithLifecycle()
+    val local = vm.local
     val snackbar = LocalSnackbar.current
     var confirmUnpair by remember { mutableStateOf(false) }
+    var confirmLeaveLocal by remember { mutableStateOf(false) }
     var confirmDeleteDownloads by remember { mutableStateOf(false) }
     var removing by remember { mutableStateOf<Device?>(null) }
 
@@ -305,7 +355,12 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
             item {
                 SectionTitle("This phone")
                 val p = pairing
-                if (p != null) {
+                if (local) {
+                    Facts(
+                        "Mode" to "On this phone only: digests are written by Claude with your API key and read by this phone's voices",
+                        "App version" to BuildConfig.VERSION_NAME,
+                    )
+                } else if (p != null) {
                     Facts(
                         "Server" to p.serverUrl.trimEnd('/'),
                         "Name on the server" to p.deviceName,
@@ -320,12 +375,16 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
                             Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName),
                         )
                     }) { Text("Notifications") }
-                    TextButton(onClick = { confirmUnpair = true }) { Text("Unpair", color = MaterialTheme.colorScheme.error) }
+                    if (local) {
+                        TextButton(onClick = { confirmLeaveLocal = true }) { Text("Use with a computer instead") }
+                    } else {
+                        TextButton(onClick = { confirmUnpair = true }) { Text("Unpair", color = MaterialTheme.colorScheme.error) }
+                    }
                 }
             }
 
             // ------------------------------------------------------------- devices
-            item {
+            if (!local) item {
                 SectionTitle("Paired devices")
                 when (val d = devices) {
                     Load.Loading -> CircularProgressIndicator(Modifier.padding(8.dp))
@@ -384,7 +443,7 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
             }
 
             // ----------------------------------------------------------- downloads
-            item {
+            if (!local) item {
                 SectionTitle("Downloads")
                 SwitchRow(
                     label = "Download on Wi-Fi only",
@@ -407,8 +466,13 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
             // -------------------------------------------------------------- server
             item {
                 HorizontalDivider(Modifier.padding(top = 24.dp))
-                SectionTitle("On the server")
-                Hint("These settings are shared with the web app and every paired phone.")
+                if (local) {
+                    SectionTitle("Digests and voices")
+                    ClaudeKey(hasKey, onSave = vm::saveKey, onRemove = vm::removeKey)
+                } else {
+                    SectionTitle("On the server")
+                    Hint("These settings are shared with the web app and every paired phone.")
+                }
             }
             when (val s = server) {
                 Load.Loading -> item { CircularProgressIndicator(Modifier.padding(16.dp)) }
@@ -419,10 +483,11 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
                     }
                 }
                 is Load.Ready -> {
-                    item { AnalysisSettings(s.value, saving, onSave = vm::save) }
+                    item { AnalysisSettings(s.value, saving, local, onSave = vm::save) }
                     item {
                         VoiceSettings(
                             s.value,
+                            local = local,
                             saving = saving,
                             previewing = previewing,
                             onSave = vm::save,
@@ -430,8 +495,10 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
                             onStopPreview = vm::stopPreview,
                         )
                     }
-                    item { VoiceModel(s.value, onInstall = { q -> vm.installVoiceModel(q, onJob) }, onFollow = onJob) }
-                    item { Feed(s.value) }
+                    if (!local) {
+                        item { VoiceModel(s.value, onInstall = { q -> vm.installVoiceModel(q, onJob) }, onFollow = onJob) }
+                        item { Feed(s.value) }
+                    }
                     item {
                         SectionTitle("Usage")
                         Facts(
@@ -453,6 +520,16 @@ fun SettingsScreen(onJob: (Job) -> Unit, vm: SettingsViewModel = containerViewMo
             onConfirm = vm::unpair,
             onDismiss = { confirmUnpair = false },
             destructive = true,
+        )
+    }
+    if (confirmLeaveLocal) {
+        ConfirmDialog(
+            title = "Use with a computer?",
+            text = "You'll go back to the first screen to pair with Forum Listener on your computer. Your digests and episodes stay " +
+                "on this phone: choose “Use on this phone only” there to come back to them.",
+            confirm = "Continue",
+            onConfirm = vm::leaveLocalMode,
+            onDismiss = { confirmLeaveLocal = false },
         )
     }
     if (unpairOffline) {
@@ -512,26 +589,42 @@ private fun DeviceRow(device: Device, onRemove: () -> Unit) {
     }
 }
 
+/** Phone-only mode: the Claude API key that pays for this phone's digests. */
 @Composable
-private fun AnalysisSettings(s: ServerSettings, saving: Boolean, onSave: (Map<String, Any>) -> Unit) {
-    SectionTitle("Analysis")
-    Label("Who writes the digest")
-    ChoiceList(
-        listOf(
-            Choice("auto", "Automatic", "Claude when an API key is set, otherwise offline."),
-            Choice("anthropic", "Claude", "Needs ANTHROPIC_API_KEY on the server."),
-            Choice("heuristic", "Offline rules", "Free; quotes commenters instead of summarizing."),
-        ),
-        selected = when (s.llm) {
-            "claude" -> "anthropic"
-            "offline", "none" -> "heuristic"
-            "" -> "auto"
-            else -> s.llm
-        },
-        onSelect = { onSave(mapOf("llm" to it)) },
-        enabled = !saving,
+private fun ClaudeKey(hasKey: Boolean, onSave: (String, () -> Unit) -> Unit, onRemove: () -> Unit) {
+    val context = LocalContext.current
+    var key by rememberSaveable { mutableStateOf("") }
+    Label("Claude API key")
+    Text(
+        if (hasKey) "Saved on this phone. Digests are billed to it by Anthropic."
+        else "Needed to make digests: Claude reads the thread and writes the digest. Roughly \$0.50 to \$2 a digest, billed by Anthropic; you see the estimate first.",
+        style = MaterialTheme.typography.bodyMedium,
     )
-    Hint("Now using: ${if (s.llmEngine == "anthropic") "Claude" else "offline rules"}. API key: ${if (s.hasApiKey) "set" else "not set"}.")
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        OutlinedTextField(
+            value = key,
+            onValueChange = { key = it.trim().take(400) },
+            singleLine = true,
+            placeholder = { Text(if (hasKey) "Replace the key" else "sk-ant-…") },
+            visualTransformation = PasswordVisualTransformation(),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, imeAction = ImeAction.Done, autoCorrectEnabled = false),
+            keyboardActions = KeyboardActions(onDone = { if (key.isNotEmpty()) onSave(key) { key = "" } }),
+            modifier = Modifier.weight(1f).semantics { contentDescription = "Claude API key" },
+        )
+        Spacer(Modifier.width(12.dp))
+        Button(onClick = { onSave(key) { key = "" } }, enabled = key.isNotEmpty()) { Text("Save") }
+    }
+    Row {
+        TextButton(onClick = { openExternal(context, "https://console.anthropic.com/settings/keys") }) { Text("Get a key") }
+        if (hasKey) TextButton(onClick = onRemove) { Text("Remove the key", color = MaterialTheme.colorScheme.error) }
+    }
+    Hint("The key is sealed with a key kept in this phone's secure hardware, and is sent only to Anthropic's API.")
+}
+
+@Composable
+private fun AnalysisSettings(s: ServerSettings, saving: Boolean, local: Boolean, onSave: (Map<String, Any>) -> Unit) {
+    SectionTitle("Analysis")
+    if (!local) AnalysisEngine(s, saving, onSave)
     Label("Cost limit per digest (US$)")
     var text by rememberSaveable(s.maxCostUsd) { mutableStateOf(trimNumber(s.maxCostUsd)) }
     val value = text.toDoubleOrNull()
@@ -554,27 +647,57 @@ private fun AnalysisSettings(s: ServerSettings, saving: Boolean, onSave: (Map<St
 }
 
 @Composable
+private fun AnalysisEngine(s: ServerSettings, saving: Boolean, onSave: (Map<String, Any>) -> Unit) {
+    Label("Who writes the digest")
+    ChoiceList(
+        listOf(
+            Choice("auto", "Automatic", "Claude when an API key is set, otherwise offline."),
+            Choice("anthropic", "Claude", "Needs ANTHROPIC_API_KEY on the server."),
+            Choice("heuristic", "Offline rules", "Free; quotes commenters instead of summarizing."),
+        ),
+        selected = when (s.llm) {
+            "claude" -> "anthropic"
+            "offline", "none" -> "heuristic"
+            "" -> "auto"
+            else -> s.llm
+        },
+        onSelect = { onSave(mapOf("llm" to it)) },
+        enabled = !saving,
+    )
+    Hint("Now using: ${if (s.llmEngine == "anthropic") "Claude" else "offline rules"}. API key: ${if (s.hasApiKey) "set" else "not set"}.")
+}
+
+@Composable
 private fun VoiceSettings(
     s: ServerSettings,
+    local: Boolean,
     saving: Boolean,
     previewing: String?,
     onSave: (Map<String, Any>) -> Unit,
     onPreview: (String) -> Unit,
     onStopPreview: () -> Unit,
 ) {
+    val context = LocalContext.current
     SectionTitle("Voices")
-    Label("Speech engine")
-    val engineLabels = mapOf("kokoro" to "Kokoro (natural, local)", "espeak" to "eSpeak NG (robotic, tiny)", "tone" to "Test tones (no speech)")
-    ChoiceList(
-        listOf(Choice("auto", "Best available", "Now: ${engineLabels[s.ttsEngine] ?: s.ttsEngine}")) +
-            s.engines.map { e -> Choice(e.name, engineLabels[e.name] ?: e.name, listOfNotNull(e.detail.ifBlank { null }, if (e.auto) "in use" else null).joinToString(" · ")) },
-        selected = s.tts,
-        onSelect = { onSave(mapOf("tts" to it)) },
-        enabled = !saving,
-        disabled = s.engines.filterNot { it.available }.mapTo(HashSet()) { it.name },
-    )
+    if (!local) {
+        Label("Speech engine")
+        val engineLabels = mapOf("kokoro" to "Kokoro (natural, local)", "espeak" to "eSpeak NG (robotic, tiny)", "tone" to "Test tones (no speech)")
+        ChoiceList(
+            listOf(Choice("auto", "Best available", "Now: ${engineLabels[s.ttsEngine] ?: s.ttsEngine}")) +
+                s.engines.map { e -> Choice(e.name, engineLabels[e.name] ?: e.name, listOfNotNull(e.detail.ifBlank { null }, if (e.auto) "in use" else null).joinToString(" · ")) },
+            selected = s.tts,
+            onSelect = { onSave(mapOf("tts" to it)) },
+            enabled = !saving,
+            disabled = s.engines.filterNot { it.available }.mapTo(HashSet()) { it.name },
+        )
+    } else {
+        Hint("Episodes are read by this phone's text-to-speech voices. More voices (and better ones) can be downloaded in Android's settings.")
+        TextButton(onClick = {
+            runCatching { context.startActivity(Intent("com.android.settings.TTS_SETTINGS").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+        }) { Text("Text-to-speech settings") }
+    }
     if (s.voices.isEmpty()) {
-        Hint("Voices appear here once a speech engine is installed.")
+        Hint(if (local) "No English voice is installed. Add one in Android's text-to-speech settings." else "Voices appear here once a speech engine is installed.")
     } else {
         VoicePicker("Narrator / first host", s.voice, s.voices, previewing, enabled = !saving, onPick = { onSave(mapOf("voice" to it)) }, onPreview, onStopPreview)
         VoicePicker("Second host", s.voiceB, s.voices, previewing, enabled = !saving, onPick = { onSave(mapOf("voice_b" to it)) }, onPreview, onStopPreview)

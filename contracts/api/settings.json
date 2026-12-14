@@ -34,7 +34,7 @@
   "speed": 1.0,
   "tts": "tone",
   "tts_engine": "tone",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "voice": "af_heart",
   "voice_b": "am_michael",
   "voice_model": {

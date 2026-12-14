@@ -109,6 +109,7 @@ class PlayerConnection(private val context: Context, private val container: AppC
         }
         val start = resumePosition(local, server, episode.durationS)
         val file = container.downloads.audioFile(episode.id).takeIf { container.downloads.isDownloaded(episode.id) }
+            ?: container.localAudioFile(episode.id)
         val uri = file?.let { Uri.fromFile(it) } ?: Uri.parse(container.api.audioUrl(episode.id).toString())
         val metadata = MediaMetadata.Builder()
             .setTitle(episode.title)

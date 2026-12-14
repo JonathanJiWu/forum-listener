@@ -56,6 +56,7 @@ import app.forumlistener.ui.common.readingWidth
 import app.forumlistener.ui.home.costLabel
 import app.forumlistener.ui.home.jobLabel
 import app.forumlistener.ui.theme.LocalTones
+import app.forumlistener.ui.common.LocalContainer
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job as CoroutineJob
 import kotlinx.coroutines.delay
@@ -235,7 +236,11 @@ fun JobScreen(
                         }
                         if (!j.finished) {
                             Text(
-                                "You can leave this screen: the server keeps working, and the app tells you when it's done.",
+                                if (LocalContainer.current.isLocal) {
+                                    "You can leave this screen or turn the screen off: the phone keeps working (see the notification), and the app tells you when it's done."
+                                } else {
+                                    "You can leave this screen: the server keeps working, and the app tells you when it's done."
+                                },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )

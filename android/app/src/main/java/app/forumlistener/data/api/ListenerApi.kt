@@ -1,5 +1,6 @@
 package app.forumlistener.data.api
 
+import app.forumlistener.local.LocalMode
 import java.io.File
 import java.io.IOException
 import java.net.ConnectException
@@ -183,8 +184,8 @@ class ListenerApi(
         return executeBytes(Request.Builder().url(url).build(), base = creds.baseUrl)
     }
 
-    /** A page of the web app on the paired server, e.g. a digest's `web_path`. */
-    fun webUrl(path: String): String? = credentials()?.baseUrl?.resolve(path)?.toString()
+    /** A page of the web app on the paired server, e.g. a digest's `web_path` (none in phone-only mode). */
+    fun webUrl(path: String): String? = credentials()?.baseUrl?.takeUnless { LocalMode.isLocal(it) }?.resolve(path)?.toString()
 
     // ------------------------------------------------------------------- plumbing
     private suspend inline fun <reified T> get(path: String, vararg query: Pair<String, String>): T {

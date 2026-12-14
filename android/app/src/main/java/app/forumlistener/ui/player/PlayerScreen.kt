@@ -197,7 +197,10 @@ fun PlayerScreen(
                 title = { Text("Listen") },
                 navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
                 actions = {
-                    DownloadButton(download, onDownload = vm::download, onCancel = vm::cancelDownload, onDelete = vm::deleteDownload)
+                    // Phone-only episodes are already on the phone.
+                    if (!container.isLocal) {
+                        DownloadButton(download, onDownload = vm::download, onCancel = vm::cancelDownload, onDelete = vm::deleteDownload)
+                    }
                     val ep = state.valueOrNull
                     if (ep != null) {
                         var open by remember { mutableStateOf(false) }

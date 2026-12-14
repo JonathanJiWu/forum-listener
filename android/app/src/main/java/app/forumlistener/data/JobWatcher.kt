@@ -33,9 +33,10 @@ import kotlinx.coroutines.delay
  * WorkManager job follows the server job and posts a notification when it ends. Nothing is
  * posted while the app is on screen, since the job screen already shows it.
  */
-class JobWatcher(private val context: Context) {
+class JobWatcher(private val context: Context, private val isLocal: () -> Boolean = { false }) {
     fun watch(job: Job) {
-        if (job.finished) return
+        // Phone-only jobs run in this app's own foreground service, which posts the notification itself.
+        if (job.finished || isLocal()) return
         val request = OneTimeWorkRequestBuilder<JobWatchWorker>()
             .setInputData(workDataOf(JobWatchWorker.JOB_ID to job.id))
             .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
@@ -78,7 +79,7 @@ class JobWatchWorker(context: Context, params: WorkerParameters) : CoroutineWork
                 return Result.retry()
             }
             if (job.finished) {
-                if (!app.inForeground) notify(job)
+                if (!app.inForeground) JobNotifications.finished(applicationContext, job)
                 return Result.success()
             }
             delay(POLL_MS)
@@ -86,8 +87,16 @@ class JobWatchWorker(context: Context, params: WorkerParameters) : CoroutineWork
         return Result.retry() // WorkManager runs it again shortly; workers are limited to 10 minutes
     }
 
-    private fun notify(job: Job) {
-        val context = applicationContext
+    companion object {
+        const val JOB_ID = "job_id"
+        private const val POLL_MS = 4000L
+        private const val RUN_FOR_MS = 8 * 60 * 1000L
+    }
+}
+
+/** The notification for a job that ended: "Digest ready", "Episode ready" or "Couldn't finish". */
+object JobNotifications {
+    fun finished(context: Context, job: Job) {
         if (!JobWatcher.canNotify(context)) return
         val target = job.target
         val (title, text) = when {
@@ -122,11 +131,5 @@ class JobWatchWorker(context: Context, params: WorkerParameters) : CoroutineWork
         } catch (_: SecurityException) {
             // The permission was revoked between the check and here.
         }
-    }
-
-    companion object {
-        const val JOB_ID = "job_id"
-        private const val POLL_MS = 4000L
-        private const val RUN_FOR_MS = 8 * 60 * 1000L
     }
 }

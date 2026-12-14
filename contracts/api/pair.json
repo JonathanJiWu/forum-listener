@@ -10,7 +10,7 @@
   "server": {
     "api": 1,
     "url": "http://testserver",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "token": "Z2d3iOc3pReqjnQs1SZGK-yeHZDM1syQqK8WXqMbvCs"
 }

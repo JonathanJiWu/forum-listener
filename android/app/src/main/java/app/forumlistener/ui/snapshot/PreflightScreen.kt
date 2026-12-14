@@ -310,7 +310,8 @@ private fun Options(snap: Snapshot, options: DigestOptions, update: ((DigestOpti
         Group("Before the audio") {
             ChoiceList(choices("review_gate"), options.reviewGate, { v -> update { it.copy(reviewGate = v) } })
             SwitchRow("Make an audio episode", options.makeAudio, onChange = { on -> update { it.copy(makeAudio = on) } })
-            if (snap.engine != "heuristic") {
+            // Economy uses the Batch API, which can take an hour: only for a computer that stays on.
+            if (snap.engine != "heuristic" && !LocalContainer.current.isLocal) {
                 SwitchRow(
                     "Economy",
                     options.economy,
@@ -354,6 +355,12 @@ private fun EstimateCard(estimate: Estimate?, estimating: Boolean, snap: Snapsho
                 return@Column
             }
             Text(costText(estimate), style = MaterialTheme.typography.headlineMedium)
+            val container = LocalContainer.current
+            if (container.isLocal && !container.claudeKey.present) {
+                Notice(Tone.Warning) {
+                    Text("Add your Claude API key in Settings first: this phone writes digests with Claude, billed to your key.")
+                }
+            }
             if (estimate.engine == "heuristic") {
                 Hint("Offline mode: no AI model, so the digest quotes commenters instead of summarizing them.")
             } else {

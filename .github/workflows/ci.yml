@@ -95,6 +95,9 @@ jobs:
         with:
           path: ~/.m2/repository/org/robolectric
           key: robolectric-${{ hashFiles('android/gradle/libs.versions.toml') }}
+      - name: Digest engine tests (the Kotlin port, checked against the Python pipeline's fixtures)
+        working-directory: android
+        run: ./gradlew --no-daemon :digest:test
       - name: Unit and flow tests
         working-directory: android
         run: ./gradlew --no-daemon testDebugUnitTest
@@ -106,7 +109,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: android-test-report
-          path: android/app/build/reports/tests/
+          path: |
+            android/app/build/reports/tests/
+            android/digest/build/reports/tests/
           if-no-files-found: ignore
       - name: Keep the APK
         uses: actions/upload-artifact@v4

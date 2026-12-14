@@ -83,7 +83,7 @@ The device token is shown on the app's **Settings** page. The extension stores i
 
 | Method & path | Auth | Purpose |
 |---|---|---|
-| `GET /api/ping` | none | `{"app": "forum-listener", "version": "0.1.0"}`. Used to check that the backend URL is right. |
+| `GET /api/ping` | none | `{"app": "forum-listener", "version": "0.2.0"}`. Used to check that the backend URL is right. |
 | `GET /api/whoami` | `Authorization: Bearer <device token>` | `200 {"ok": true}` or `401`. Used to check the token. |
 | `POST /api/captures` | `Authorization: Bearer <device token>`, `Content-Type: application/json` | The body is a capture bundle (up to 64 MB). Returns `201 {"snapshot_id", "thread_id", "title", "comment_count", "preflight_url"}`. `preflight_url` is absolute. |
 

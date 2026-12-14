@@ -85,6 +85,7 @@ import app.forumlistener.ui.common.shareText
 import app.forumlistener.ui.home.jobLabel
 import app.forumlistener.ui.theme.LocalTones
 import app.forumlistener.ui.theme.ReadingStyle
+import app.forumlistener.ui.common.LocalContainer
 import kotlinx.coroutines.delay
 
 private val TABS = listOf("Digest", "Script", "Sources", "History")
@@ -213,7 +214,8 @@ fun DigestScreen(
     if (confirmDelete && digest != null) {
         ConfirmDialog(
             title = "Delete this digest?",
-            text = "The digest, its versions and its audio are deleted from the server. The capture of the thread is kept.",
+            text = if (LocalContainer.current.isLocal) "The digest, its versions and its audio are deleted from this phone. The capture of the thread is kept."
+            else "The digest, its versions and its audio are deleted from the server. The capture of the thread is kept.",
             confirm = "Delete",
             destructive = true,
             onConfirm = { vm.delete(nav.deleted) },

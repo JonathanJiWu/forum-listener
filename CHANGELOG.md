@@ -1,6 +1,25 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (December 2026)
+
+### The Android app: on this phone only
+
+- **The app works without a computer.** When you first open it, choose **Use on this phone only**. The phone then captures threads, writes digests with Claude using your own API key, and reads them aloud with Android's text-to-speech voices. The library stays on the phone.
+- Add the key in **Settings → Digests and voices**. It is sealed with a key kept in the phone's secure hardware (the Android Keystore) and sent only to Anthropic's API.
+- The digest is the server's: the same pipeline, prompts, checks and listening script, ported to Kotlin. Its tests compare it with the Python pipeline on the same inputs.
+- Digests run in the background with a progress notification, and keep going with the screen off. A job that was running when the app was stopped starts again.
+- Episodes have chapters and a synced transcript, as on the server. Pick the voice and the speed in Settings; **Text-to-speech settings** opens Android's page for more voices.
+- Episodes are saved as AAC (.m4a), about 0.5 MB a minute, with the phone's own encoder. A phone that can't encode AAC keeps the recording as WAV, about ten times the size.
+- Review and editing, section rewrites, versions, the library and the player work as with a server. **Use with a computer instead** in Settings switches to pairing; the phone's library is kept.
+- Not on the phone: the offline engine, economy mode (the Batch API can take an hour), the Kokoro voices, the podcast feed, the web app and downloads (episodes are already on the phone).
+
+Known limits of this alpha:
+
+- It hasn't been tested on a physical phone yet. Its tests run on the JVM: the phone's API, storage, jobs and screens, and the ported pipeline against the Python one.
+- A phone-made digest hasn't been run against the live Claude API yet; the tests use canned replies instead. The cost estimate is the server's.
+- How the episodes sound depends on the phone's voices. Some phones have no English voice until you download one in Android's text-to-speech settings.
+
+### Web and Android
 
 - **Deep answers on the Browse page** (web and Android): 18 subreddits where people ask a real question and others take the time to answer it properly, grouped by topic. Among them are r/AskHistorians, r/changemyview, r/askscience and r/NoStupidQuestions. Each one links to its top posts of the week, month, year or all time, and a star adds it to your subreddits. The period you choose is remembered. The API's `GET /api/v1/browse` sends the picks as `deep_answers`; `suggestions` stays, with the same names, for the 0.1.0 app.
 

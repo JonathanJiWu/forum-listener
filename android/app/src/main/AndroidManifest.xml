@@ -8,7 +8,16 @@
     <!-- Background playback. -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <!-- Phone-only mode: keeps a digest going (Claude calls, then recording) with the screen off. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- Phone-only mode reads episodes with the phone's text-to-speech engine. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
 
     <!--
       usesCleartextTraffic: the Listener server usually runs on a computer at home and is reached
@@ -51,6 +60,12 @@
                 <data android:scheme="forumlistener" android:host="pair" />
             </intent-filter>
         </activity>
+
+        <!-- Phone-only mode: runs digests and recordings in the foreground. -->
+        <service
+            android:name=".local.LocalJobService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
 
         <service
             android:name=".playback.PlaybackService"
