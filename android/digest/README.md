@@ -27,11 +27,14 @@ nulls written). A snapshot or digest made on the phone reads on the server, and 
 
 The tests compare the port with fixtures that the Python code writes. Each `tools/parity_*.py` script writes
 the fixtures for one part under `src/test/resources/parity/<part>/`; `tests/test_parity_fixtures.py` fails
-when a script needs to be run again after a change to the Python code:
+when a script needs to be run again after a change to the Python code. Run them with Python 3.13: other
+versions give some different values (float sums before 3.12, and each version's Unicode database), so the
+check only runs on 3.13.
 
 ```sh
 python tools/parity_types.py      # the models and hashes
 python tools/parity_thread.py     # captures: loading, normalizing, Markdown cleaning
+python tools/parity_pipeline.py   # the pipeline with a recording engine, prompts, pricing; generated Kotlin
 python tools/parity_speech.py     # speech text rules, transcripts, chimes, WAV, the episode timeline
 python tools/parity_episode.py    # the app's episode text (its port of episode.py)
 ```

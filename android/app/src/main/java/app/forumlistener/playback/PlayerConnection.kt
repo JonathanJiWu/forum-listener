@@ -140,7 +140,7 @@ class PlayerConnection(private val context: Context, private val container: AppC
 
     fun setSpeed(speed: Float) {
         withController { it.setPlaybackSpeed(speed) }
-        container.scope.launch { container.prefs.update { s -> s.copy(playbackSpeed = speed) } }
+        container.prefs.update { s -> s.copy(playbackSpeed = speed) }
     }
 
     /** [minutes] > 0 pauses after that long; [endOfChapter] pauses when the chapter ends; neither turns it off. */

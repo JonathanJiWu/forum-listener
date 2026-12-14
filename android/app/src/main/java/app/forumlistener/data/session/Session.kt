@@ -5,9 +5,10 @@ import android.security.keystore.KeyProperties
 import android.util.Base64
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
-import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import app.forumlistener.data.api.Credentials
+import app.forumlistener.data.editOnIo
+import app.forumlistener.data.readOnIo
 import java.security.KeyStore
 import javax.crypto.Cipher
 import javax.crypto.KeyGenerator
@@ -16,7 +17,6 @@ import javax.crypto.spec.GCMParameterSpec
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.first
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 
 /** Seals small secrets (the device token) so they are unreadable outside this app on this phone. */
@@ -87,7 +87,7 @@ class SessionStore(private val store: DataStore<Preferences>, private val box: S
     fun credentials(): Credentials? = cached
 
     suspend fun load() {
-        val prefs = store.data.first()
+        val prefs = store.readOnIo()
         val sealed = prefs[TOKEN]
         val server = prefs[SERVER]
         val pairing = if (sealed != null && server != null) {
@@ -97,7 +97,7 @@ class SessionStore(private val store: DataStore<Preferences>, private val box: S
             } catch (e: Exception) {
                 // The key is gone (e.g. app data moved to a new phone): the token can't be used.
                 _signedOutReason.value = "This phone's saved pairing can't be read any more. Pair it again."
-                store.edit { it.clear() }
+                store.editOnIo { it.clear() }
                 null
             }
         } else null
@@ -107,7 +107,7 @@ class SessionStore(private val store: DataStore<Preferences>, private val box: S
 
     suspend fun save(pairing: Pairing) {
         val sealed = Base64.encodeToString(box.seal(pairing.token.encodeToByteArray()), Base64.NO_WRAP)
-        store.edit {
+        store.editOnIo {
             it[SERVER] = pairing.serverUrl
             it[TOKEN] = sealed
             it[DEVICE_ID] = pairing.deviceId
@@ -119,7 +119,7 @@ class SessionStore(private val store: DataStore<Preferences>, private val box: S
     }
 
     suspend fun clear(reason: String? = null) {
-        store.edit { it.clear() }
+        store.editOnIo { it.clear() }
         _signedOutReason.value = reason
         set(null)
     }

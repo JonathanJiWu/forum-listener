@@ -213,9 +213,7 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
         viewModelScope.launch { container.session.clear(null) }
     }
 
-    fun update(change: (AppSettings) -> AppSettings) {
-        viewModelScope.launch { container.prefs.update(change) }
-    }
+    fun update(change: (AppSettings) -> AppSettings) = container.prefs.update(change)
 
     fun removeDevice(device: Device) {
         viewModelScope.launch {

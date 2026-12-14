@@ -921,11 +921,24 @@ def build() -> dict[Path, str]:
         os.environ.update(saved)
 
 
+def up_to_date(path: Path, text: str) -> bool:
+    """Whether the file holds text. The log1p values in units.json are the C library's, whose last bit differs
+    between platforms (macOS's libm, glibc with or without FMA), so those may be one ulp from the stored ones."""
+    if not path.is_file():
+        return False
+    stored = path.read_text("utf-8")
+    if stored == text or path.name != "units.json":
+        return stored == text
+    old, new = json.loads(stored), json.loads(text)
+    old_log1p, new_log1p = old.pop("log1p", []), new.pop("log1p", [])
+    return old == new and len(old_log1p) == len(new_log1p) and all(
+        n == m and abs(float(a) - float(b)) <= math.ulp(float(a)) for (n, a), (m, b) in zip(old_log1p, new_log1p))
+
+
 def main(argv: list[str]) -> int:
     files = build()
     if "--check" in argv:
-        stale = [str(p.relative_to(ROOT)) for p, text in files.items()
-                 if not p.is_file() or p.read_text("utf-8") != text]
+        stale = [str(p.relative_to(ROOT)) for p, text in files.items() if not up_to_date(p, text)]
         if stale:
             print("Out of date (run python tools/parity_pipeline.py):", ", ".join(stale))
             return 1

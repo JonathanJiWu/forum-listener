@@ -284,6 +284,7 @@ class AppFlowTest {
         waitFor(title)
         tab("Browse")
         waitFor("Your subreddits")
+        waitFor("r/books") // one of your subreddits (browse.json): the page has loaded
         scrollList("This year")
         compose.onNode(hasText("This year") and isSelectable()).performClick()
         // Shown as chosen, and saved on the phone for next time.

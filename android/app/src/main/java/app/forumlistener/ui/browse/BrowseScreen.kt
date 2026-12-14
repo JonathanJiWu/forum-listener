@@ -116,7 +116,7 @@ class BrowseViewModel(private val container: AppContainer) : ViewModel() {
     val settings: StateFlow<AppSettings> = container.prefs.settings
 
     fun setTopPeriod(period: String) {
-        viewModelScope.launch { container.prefs.update { it.copy(topPeriod = period) } }
+        container.prefs.update { it.copy(topPeriod = period) }
     }
 
     fun favorites(): List<String> = _start.value.valueOrNull?.favorites.orEmpty()

@@ -3,7 +3,6 @@ package app.forumlistener.data
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
-import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.work.BackoffPolicy
 import androidx.work.Constraints
@@ -19,7 +18,6 @@ import app.forumlistener.data.api.ListenerApi
 import app.forumlistener.data.api.Progress
 import java.time.Instant
 import java.util.concurrent.TimeUnit
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 
@@ -60,25 +58,25 @@ fun resumePosition(local: LocalPosition?, server: Progress?, durationS: Double):
 class PositionStore(private val store: DataStore<Preferences>) {
     private fun key(episodeId: String) = stringPreferencesKey("pos:$episodeId")
 
-    suspend fun get(episodeId: String): LocalPosition? = store.data.first()[key(episodeId)]?.let(LocalPosition::decode)
+    suspend fun get(episodeId: String): LocalPosition? = store.readOnIo()[key(episodeId)]?.let(LocalPosition::decode)
 
     suspend fun put(episodeId: String, positionS: Double, finished: Boolean, nowMs: Long = System.currentTimeMillis()) {
-        store.edit { it[key(episodeId)] = LocalPosition(positionS, nowMs, finished, dirty = true).encode() }
+        store.editOnIo { it[key(episodeId)] = LocalPosition(positionS, nowMs, finished, dirty = true).encode() }
     }
 
     /** Clears [LocalPosition.dirty] unless a newer position was saved meanwhile. */
     suspend fun markSynced(episodeId: String, savedAtMs: Long) {
-        store.edit { prefs ->
-            val current = prefs[key(episodeId)]?.let(LocalPosition::decode) ?: return@edit
+        store.editOnIo { prefs ->
+            val current = prefs[key(episodeId)]?.let(LocalPosition::decode) ?: return@editOnIo
             if (current.updatedAtMs == savedAtMs) prefs[key(episodeId)] = current.copy(dirty = false).encode()
         }
     }
 
     suspend fun remove(episodeId: String) {
-        store.edit { it.remove(key(episodeId)) }
+        store.editOnIo { it.remove(key(episodeId)) }
     }
 
-    suspend fun dirty(): List<Pair<String, LocalPosition>> = store.data.first().asMap().mapNotNull { (k, v) ->
+    suspend fun dirty(): List<Pair<String, LocalPosition>> = store.readOnIo().asMap().mapNotNull { (k, v) ->
         val id = k.name.removePrefix("pos:").takeIf { k.name.startsWith("pos:") } ?: return@mapNotNull null
         LocalPosition.decode(v as? String ?: return@mapNotNull null)?.takeIf { it.dirty }?.let { id to it }
     }

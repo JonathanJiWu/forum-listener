@@ -172,7 +172,7 @@ fun PreflightScreen(
     val notifications = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
     val start = {
         if (Build.VERSION.SDK_INT >= 33 && !container.prefs.settings.value.notificationsAsked) {
-            scope.launch { container.prefs.update { it.copy(notificationsAsked = true) } }
+            container.prefs.update { it.copy(notificationsAsked = true) }
             notifications.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
         vm.start(onStarted) { message -> scope.launch { snackbar.showSnackbar(message) } }
