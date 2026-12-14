@@ -1,0 +1,212 @@
+{
+ "spec": {
+  "title": "Short",
+  "description": "",
+  "speed": 2.0,
+  "chime": false,
+  "voices": {
+   "narrator": "tone-low"
+  },
+  "lexicon": {
+   "NTA": "not the A-hole at all, my friend"
+  },
+  "chapters": [
+   {
+    "id": "c1",
+    "title": "Only chapter",
+    "segments": [
+     {
+      "id": "g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "a",
+        "text": "One two three four.",
+        "speak": "One two three four."
+       },
+       {
+        "id": "b",
+        "text": "Five six seven.",
+        "speak": "Five six seven."
+       }
+      ]
+     },
+     {
+      "id": "g2",
+      "speaker": "host_b",
+      "sentences": [
+       {
+        "id": "c",
+        "text": "NTA, obviously.",
+        "speak": "NTA, obviously."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "result": {
+  "sentences": [
+   {
+    "id": "a",
+    "chapter_id": "c1",
+    "segment_id": "g1",
+    "speaker": "narrator",
+    "start": 0.3,
+    "end": 1.0432083333333333,
+    "text": "One two three four."
+   },
+   {
+    "id": "b",
+    "chapter_id": "c1",
+    "segment_id": "g1",
+    "speaker": "narrator",
+    "start": 1.1682083333333333,
+    "end": 1.7205416666666666,
+    "text": "Five six seven."
+   },
+   {
+    "id": "c",
+    "chapter_id": "c1",
+    "segment_id": "g2",
+    "speaker": "host_b",
+    "start": 2.0205416666666665,
+    "end": 3.802958333333333,
+    "text": "NTA, obviously."
+   }
+  ],
+  "chapters": [
+   {
+    "id": "c1",
+    "title": "Only chapter",
+    "start": 0.0,
+    "end": 4.402958333333333
+   }
+  ],
+  "duration_s": 4.402958333333333,
+  "length": 105671,
+  "engine": "tone",
+  "voices": {
+   "narrator": "tone-low",
+   "host_b": "tone-low"
+  },
+  "synth_calls": 3,
+  "progress": [
+   [
+    1,
+    3,
+    "Voicing sentence 1 of 3: One two three four."
+   ],
+   [
+    2,
+    3,
+    "Voicing sentence 2 of 3: Five six seven."
+   ],
+   [
+    3,
+    3,
+    "Voicing sentence 3 of 3: Not the A-hole at all, my friend, obviously."
+   ]
+  ],
+  "vtt": "WEBVTT\n\na\n00:00:00.300 --> 00:00:01.043\n<v Narrator>One two three four.\n\nb\n00:00:01.168 --> 00:00:01.721\n<v Narrator>Five six seven.\n\nc\n00:00:02.021 --> 00:00:03.803\n<v Host B>NTA, obviously.\n",
+  "chapters_json": "{\n  \"version\": \"1.2.0\",\n  \"author\": \"Forum Listener\",\n  \"title\": \"Short\",\n  \"podcastName\": \"Forum Listener\",\n  \"fileName\": \"episode.mp3\",\n  \"chapters\": [\n    {\n      \"startTime\": 0.0,\n      \"endTime\": 4.403,\n      \"title\": \"Only chapter\"\n    }\n  ]\n}\n",
+  "rms": 0.18066177617216228,
+  "gain": 0.5535205183895937,
+  "pcm_sha256": "313727a743b0027f1ae4de353dd15c21029833c853a30decf2e5c894f6863b2b",
+  "block_sums": [
+   0,
+   0,
+   0,
+   -154680,
+   144132,
+   -6756,
+   -8149,
+   -2565,
+   -7962,
+   -30813,
+   21018,
+   97337,
+   -105974,
+   49305,
+   -60641,
+   12312,
+   -8491,
+   -15104,
+   0,
+   0,
+   78347,
+   -90109,
+   134874,
+   -139992,
+   -164576,
+   163118,
+   142407,
+   -147903,
+   104306,
+   -110760,
+   -157768,
+   141742,
+   131664,
+   -139352,
+   -161819,
+   152881,
+   -277209,
+   268109,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "block_abs_sums": [
+   0,
+   0,
+   0,
+   7175134,
+   546492,
+   7253068,
+   476071,
+   6808291,
+   1973620,
+   7179859,
+   1124150,
+   1568131,
+   6729196,
+   1633249,
+   6096035,
+   1990476,
+   6757083,
+   38420,
+   0,
+   0,
+   5754833,
+   1969133,
+   5705014,
+   2021830,
+   5703682,
+   868170,
+   5645097,
+   2657691,
+   5771870,
+   1378636,
+   5699328,
+   2029430,
+   5701130,
+   1448538,
+   5236521,
+   4129971,
+   5227325,
+   5644305,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}

@@ -1,0 +1,660 @@
+{
+ "char_map": {
+  "9": " ",
+  "96": "`",
+  "160": " ",
+  "169": null,
+  "171": "\"",
+  "173": null,
+  "174": null,
+  "177": " plus or minus ",
+  "183": ", ",
+  "187": "\"",
+  "247": " divided by ",
+  "700": "'",
+  "8199": " ",
+  "8201": " ",
+  "8202": " ",
+  "8203": null,
+  "8204": null,
+  "8205": null,
+  "8208": "-",
+  "8209": "-",
+  "8210": "-",
+  "8213": "—",
+  "8216": "'",
+  "8217": "'",
+  "8218": "'",
+  "8219": "'",
+  "8220": "\"",
+  "8221": "\"",
+  "8222": "\"",
+  "8223": "\"",
+  "8226": "\n",
+  "8227": "\n",
+  "8232": "\n",
+  "8233": "\n",
+  "8239": " ",
+  "8242": "'",
+  "8243": "\"",
+  "8249": "'",
+  "8250": "'",
+  "8288": null,
+  "8470": " number ",
+  "8480": null,
+  "8482": null,
+  "8592": " from ",
+  "8594": " to ",
+  "8658": " to ",
+  "8722": "-",
+  "8734": " infinity ",
+  "8776": " about ",
+  "8800": " is not ",
+  "8804": " at most ",
+  "8805": " at least ",
+  "9702": "\n",
+  "10132": " to ",
+  "10140": " to ",
+  "10230": " to ",
+  "11834": "—",
+  "11835": "—",
+  "12288": " ",
+  "65123": "-",
+  "65279": null,
+  "65293": "-"
+ },
+ "fractions": {
+  "½": [
+   "a half",
+   "one half"
+  ],
+  "⅓": [
+   "a third",
+   "one third"
+  ],
+  "⅔": [
+   "two thirds",
+   "two thirds"
+  ],
+  "¼": [
+   "a quarter",
+   "one quarter"
+  ],
+  "¾": [
+   "three quarters",
+   "three quarters"
+  ],
+  "⅛": [
+   "an eighth",
+   "one eighth"
+  ]
+ },
+ "latin_special": {
+  "ø": "o",
+  "Ø": "O",
+  "đ": "d",
+  "Đ": "D",
+  "ł": "l",
+  "Ł": "L",
+  "ı": "i",
+  "ß": "ss",
+  "ƒ": "f",
+  "ǝ": "e",
+  "ə": "e",
+  "ɛ": "e",
+  "ɔ": "o"
+ },
+ "domain_names": {
+  "youtube.com": "YouTube",
+  "youtu.be": "YouTube",
+  "reddit.com": "Reddit",
+  "redd.it": "Reddit",
+  "wikipedia.org": "Wikipedia",
+  "imgur.com": "Imgur",
+  "github.com": "GitHub",
+  "twitter.com": "Twitter",
+  "x.com": "X",
+  "google.com": "Google",
+  "amazon.com": "Amazon",
+  "nytimes.com": "the New York Times",
+  "bbc.co.uk": "the BBC",
+  "bbc.com": "the BBC",
+  "archive.org": "the Internet Archive",
+  "instagram.com": "Instagram",
+  "facebook.com": "Facebook",
+  "tiktok.com": "TikTok",
+  "stackoverflow.com": "Stack Overflow",
+  "theguardian.com": "the Guardian",
+  "washingtonpost.com": "the Washington Post"
+ },
+ "strip_subdomains": [
+  "amp",
+  "en",
+  "i",
+  "m",
+  "mobile",
+  "new",
+  "np",
+  "old",
+  "v",
+  "www"
+ ],
+ "url_trailing": ".,;:!?'\"”’",
+ "tlds": "com|org|net|edu|gov|mil|io|co|uk|ca|au|de|fr|nl|eu|info|tv|ai|app|dev|gg|ly|xyz|it|es|ru|jp|in",
+ "vowels": [
+  "a",
+  "e",
+  "i",
+  "o",
+  "u",
+  "y"
+ ],
+ "digraphs": [
+  "tch",
+  "th",
+  "sh",
+  "ch",
+  "ph",
+  "gh",
+  "ck",
+  "ng",
+  "wh",
+  "qu",
+  "sch"
+ ],
+ "no_vowel_words": [
+  "bbq",
+  "brr",
+  "dj",
+  "dr",
+  "grr",
+  "hmm",
+  "jr",
+  "mc",
+  "mr",
+  "mrs",
+  "ms",
+  "nth",
+  "nyc",
+  "pc",
+  "pfft",
+  "psst",
+  "shh",
+  "sr",
+  "st",
+  "tsk",
+  "tv"
+ ],
+ "impossible_bigrams": [
+  "bx",
+  "cj",
+  "cv",
+  "cx",
+  "dx",
+  "fq",
+  "fx",
+  "gq",
+  "gx",
+  "hx",
+  "jc",
+  "jf",
+  "jg",
+  "jq",
+  "js",
+  "jv",
+  "jw",
+  "jx",
+  "jz",
+  "kq",
+  "kx",
+  "mx",
+  "px",
+  "pz",
+  "qb",
+  "qc",
+  "qd",
+  "qf",
+  "qg",
+  "qh",
+  "qj",
+  "qk",
+  "ql",
+  "qm",
+  "qn",
+  "qp",
+  "qs",
+  "qt",
+  "qv",
+  "qw",
+  "qx",
+  "qy",
+  "qz",
+  "sx",
+  "vb",
+  "vf",
+  "vh",
+  "vj",
+  "vm",
+  "vp",
+  "vq",
+  "vt",
+  "vw",
+  "vx",
+  "wx",
+  "xj",
+  "xx",
+  "zj",
+  "zq",
+  "zx"
+ ],
+ "month_abbreviations": {
+  "Jan": "January",
+  "Feb": "February",
+  "Mar": "March",
+  "Apr": "April",
+  "Jun": "June",
+  "Jul": "July",
+  "Aug": "August",
+  "Sep": "September",
+  "Sept": "September",
+  "Oct": "October",
+  "Nov": "November",
+  "Dec": "December"
+ },
+ "ones": [
+  "zero",
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten",
+  "eleven",
+  "twelve",
+  "thirteen",
+  "fourteen",
+  "fifteen",
+  "sixteen",
+  "seventeen",
+  "eighteen",
+  "nineteen"
+ ],
+ "tens": [
+  "",
+  "",
+  "twenty",
+  "thirty",
+  "forty",
+  "fifty",
+  "sixty",
+  "seventy",
+  "eighty",
+  "ninety"
+ ],
+ "decade_plural": [
+  "hundreds",
+  "tens",
+  "twenties",
+  "thirties",
+  "forties",
+  "fifties",
+  "sixties",
+  "seventies",
+  "eighties",
+  "nineties"
+ ],
+ "months": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ],
+ "genders": {
+  "m": "male",
+  "f": "female",
+  "nb": "nonbinary"
+ },
+ "currencies": {
+  "$": [
+   "dollar",
+   "dollars",
+   "cent",
+   "cents"
+  ],
+  "€": [
+   "euro",
+   "euros",
+   "cent",
+   "cents"
+  ],
+  "£": [
+   "pound",
+   "pounds",
+   "penny",
+   "pence"
+  ],
+  "¥": [
+   "yen",
+   "yen",
+   null,
+   null
+  ],
+  "₹": [
+   "rupee",
+   "rupees",
+   null,
+   null
+  ],
+  "₩": [
+   "won",
+   "won",
+   null,
+   null
+  ]
+ },
+ "currency_prefixes": {
+  "US": "US ",
+  "CA": "Canadian ",
+  "C": "Canadian ",
+  "AU": "Australian ",
+  "A": "Australian ",
+  "NZ": "New Zealand ",
+  "HK": "Hong Kong ",
+  "S": "Singapore "
+ },
+ "magnitudes": {
+  "k": "thousand",
+  "K": "thousand",
+  "thousand": "thousand",
+  "m": "million",
+  "M": "million",
+  "MM": "million",
+  "mm": "million",
+  "mil": "million",
+  "mn": "million",
+  "million": "million",
+  "b": "billion",
+  "B": "billion",
+  "bn": "billion",
+  "billion": "billion",
+  "t": "trillion",
+  "T": "trillion",
+  "tn": "trillion",
+  "trillion": "trillion"
+ },
+ "iso_codes": {
+  "USD": "US dollars",
+  "EUR": "euros",
+  "GBP": "pounds",
+  "CAD": "Canadian dollars",
+  "AUD": "Australian dollars"
+ },
+ "units": {
+  "km": [
+   "kilometer",
+   "kilometers"
+  ],
+  "kms": [
+   "kilometer",
+   "kilometers"
+  ],
+  "kg": [
+   "kilogram",
+   "kilograms"
+  ],
+  "kgs": [
+   "kilogram",
+   "kilograms"
+  ],
+  "lb": [
+   "pound",
+   "pounds"
+  ],
+  "lbs": [
+   "pound",
+   "pounds"
+  ],
+  "oz": [
+   "ounce",
+   "ounces"
+  ],
+  "mph": [
+   "mile per hour",
+   "miles per hour"
+  ],
+  "kph": [
+   "kilometer per hour",
+   "kilometers per hour"
+  ],
+  "km/h": [
+   "kilometer per hour",
+   "kilometers per hour"
+  ],
+  "mpg": [
+   "mile per gallon",
+   "miles per gallon"
+  ],
+  "cm": [
+   "centimeter",
+   "centimeters"
+  ],
+  "mm": [
+   "millimeter",
+   "millimeters"
+  ],
+  "mg": [
+   "milligram",
+   "milligrams"
+  ],
+  "ml": [
+   "milliliter",
+   "milliliters"
+  ],
+  "mL": [
+   "milliliter",
+   "milliliters"
+  ],
+  "ft": [
+   "foot",
+   "feet"
+  ],
+  "sqft": [
+   "square foot",
+   "square feet"
+  ],
+  "sq ft": [
+   "square foot",
+   "square feet"
+  ],
+  "GB": [
+   "gigabyte",
+   "gigabytes"
+  ],
+  "MB": [
+   "megabyte",
+   "megabytes"
+  ],
+  "TB": [
+   "terabyte",
+   "terabytes"
+  ],
+  "kWh": [
+   "kilowatt hour",
+   "kilowatt hours"
+  ],
+  "hr": [
+   "hour",
+   "hours"
+  ],
+  "hrs": [
+   "hour",
+   "hours"
+  ],
+  "min": [
+   "minute",
+   "minutes"
+  ],
+  "mins": [
+   "minute",
+   "minutes"
+  ],
+  "sec": [
+   "second",
+   "seconds"
+  ],
+  "secs": [
+   "second",
+   "seconds"
+  ],
+  "yr": [
+   "year",
+   "years"
+  ],
+  "yrs": [
+   "year",
+   "years"
+  ],
+  "wk": [
+   "week",
+   "weeks"
+  ],
+  "wks": [
+   "week",
+   "weeks"
+  ],
+  "yo": [
+   "year old",
+   "year old"
+  ],
+  "y/o": [
+   "year old",
+   "year old"
+  ],
+  "fps": [
+   "frame per second",
+   "frames per second"
+  ]
+ },
+ "per_words": {
+  "mo": "month",
+  "yr": "year",
+  "wk": "week",
+  "hr": "hour"
+ },
+ "fraction_words": {
+  "2": [
+   "half",
+   "halves"
+  ],
+  "3": [
+   "third",
+   "thirds"
+  ],
+  "4": [
+   "quarter",
+   "quarters"
+  ],
+  "5": [
+   "fifth",
+   "fifths"
+  ],
+  "6": [
+   "sixth",
+   "sixths"
+  ],
+  "8": [
+   "eighth",
+   "eighths"
+  ],
+  "10": [
+   "tenth",
+   "tenths"
+  ],
+  "16": [
+   "sixteenth",
+   "sixteenths"
+  ]
+ },
+ "not_a_noun": [
+  "a",
+  "an",
+  "and",
+  "apiece",
+  "are",
+  "as",
+  "at",
+  "back",
+  "be",
+  "been",
+  "but",
+  "by",
+  "day",
+  "days",
+  "down",
+  "each",
+  "extra",
+  "for",
+  "from",
+  "hour",
+  "hours",
+  "if",
+  "in",
+  "into",
+  "is",
+  "ish",
+  "less",
+  "max",
+  "min",
+  "minus",
+  "month",
+  "months",
+  "more",
+  "night",
+  "now",
+  "of",
+  "off",
+  "on",
+  "or",
+  "per",
+  "plus",
+  "so",
+  "than",
+  "that",
+  "the",
+  "then",
+  "to",
+  "too",
+  "tops",
+  "total",
+  "up",
+  "was",
+  "week",
+  "weeks",
+  "were",
+  "when",
+  "which",
+  "with",
+  "worth",
+  "year",
+  "years"
+ ],
+ "allowed_punct": "!\"'()+,-.:;=?—…",
+ "split_pauses": [
+  0.25,
+  0.15,
+  0.12,
+  0.05
+ ]
+}

@@ -1,0 +1,6478 @@
+{
+ "usernames": [
+  [
+   "Some_User123",
+   "Some User"
+  ],
+  [
+   "u/Some_User123",
+   "Some User"
+  ],
+  [
+   "/u/Some_User123",
+   "Some User"
+  ],
+  [
+   "U/Some_User123",
+   "Some User"
+  ],
+  [
+   "/U/x_y",
+   "x y"
+  ],
+  [
+   "Agent47",
+   "Agent 47"
+  ],
+  [
+   "throwaway83726",
+   "throwaway"
+  ],
+  [
+   "Ok-Seaweed-5678",
+   "Ok Seaweed"
+  ],
+  [
+   "Embarrassed_Ad5387",
+   "Embarrassed Ad"
+  ],
+  [
+   "TheRealDJ",
+   "The Real DJ"
+  ],
+  [
+   "DJ_Khaled",
+   "DJ Khaled"
+  ],
+  [
+   "MrBean",
+   "Mr Bean"
+  ],
+  [
+   "AutoModerator",
+   "Auto Moderator"
+  ],
+  [
+   "poem_for_your_sprog",
+   "poem for your sprog"
+  ],
+  [
+   "xkq7vzp",
+   null
+  ],
+  [
+   "jfkdlsa",
+   null
+  ],
+  [
+   "Zxq_Kjfh",
+   null
+  ],
+  [
+   "asdfghjkl",
+   null
+  ],
+  [
+   "xXx_Gamer_xXx",
+   null
+  ],
+  [
+   "a_b_c",
+   null
+  ],
+  [
+   "Sn1per",
+   null
+  ],
+  [
+   "l33t",
+   null
+  ],
+  [
+   "[deleted]",
+   null
+  ],
+  [
+   "",
+   null
+  ],
+  [
+   "12345",
+   null
+  ],
+  [
+   "bcdfgh_lol",
+   null
+  ],
+  [
+   "u/",
+   null
+  ],
+  [
+   "name with spaces",
+   null
+  ],
+  [
+   "a",
+   null
+  ],
+  [
+   "ab",
+   "ab"
+  ],
+  [
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  [
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   null
+  ],
+  [
+   "ABCDE",
+   "ABCDE"
+  ],
+  [
+   "ABCDEF",
+   "ABCDEF"
+  ],
+  [
+   "NASA_fan",
+   "NASA fan"
+  ],
+  [
+   "hmm_ok",
+   "hmm ok"
+  ],
+  [
+   "Mr_Mrs_Ms",
+   "Mr Mrs Ms"
+  ],
+  [
+   "nyc_bbq",
+   "nyc bbq"
+  ],
+  [
+   "tsk_tsk",
+   "tsk tsk"
+  ],
+  [
+   "strength",
+   "strength"
+  ],
+  [
+   "rhythm",
+   "rhythm"
+  ],
+  [
+   "psst",
+   "psst"
+  ],
+  [
+   "sch",
+   null
+  ],
+  [
+   "schmidt",
+   "schmidt"
+  ],
+  [
+   "tchotchke",
+   "tchotchke"
+  ],
+  [
+   "angsts",
+   "angsts"
+  ],
+  [
+   "mx_pz",
+   null
+  ],
+  [
+   "Agent_007",
+   "Agent"
+  ],
+  [
+   "Agent_0071",
+   "Agent"
+  ],
+  [
+   "Agent_00712",
+   "Agent"
+  ],
+  [
+   "r2d2",
+   null
+  ],
+  [
+   "R2D2_fan",
+   null
+  ],
+  [
+   "user_1234",
+   "user"
+  ],
+  [
+   "user_12345",
+   "user"
+  ],
+  [
+   "word_12_word",
+   "word 12 word"
+  ],
+  [
+   "word12word",
+   "word 12 word"
+  ],
+  [
+   "wo12rd",
+   null
+  ],
+  [
+   "a1",
+   "a 1"
+  ],
+  [
+   "1a",
+   "1 a"
+  ],
+  [
+   "_",
+   null
+  ],
+  [
+   "__",
+   null
+  ],
+  [
+   "-",
+   null
+  ],
+  [
+   "--x--",
+   "x"
+  ],
+  [
+   "x--",
+   "x"
+  ],
+  [
+   "Abc_",
+   "Abc"
+  ],
+  [
+   "_Abc",
+   "Abc"
+  ],
+  [
+   "ÉmileZ",
+   null
+  ],
+  [
+   "Zoë_x",
+   null
+  ],
+  [
+   "über_user",
+   null
+  ],
+  [
+   "日本",
+   null
+  ],
+  [
+   "a.b",
+   null
+  ],
+  [
+   "a b",
+   null
+  ],
+  [
+   " padded ",
+   "padded"
+  ],
+  [
+   "\tTab",
+   "Tab"
+  ],
+  [
+   "xx",
+   null
+  ],
+  [
+   "QQ",
+   "QQ"
+  ],
+  [
+   "qq",
+   null
+  ],
+  [
+   "Qq",
+   null
+  ],
+  [
+   "yY",
+   "y Y"
+  ],
+  [
+   "ok_ok_ok",
+   "ok ok ok"
+  ],
+  [
+   "I_I_I",
+   null
+  ],
+  [
+   "A_b_C_d",
+   null
+  ],
+  [
+   "x_y",
+   "x y"
+  ],
+  [
+   "OK_Y_Z",
+   null
+  ],
+  [
+   "abc_d_e",
+   null
+  ],
+  [
+   "camelCaseName",
+   "camel Case Name"
+  ],
+  [
+   "PascalCaseName",
+   "Pascal Case Name"
+  ],
+  [
+   "HTTPServer",
+   "HTTP Server"
+  ],
+  [
+   "getHTTPResponse",
+   "get HTTP Response"
+  ],
+  [
+   "iPhoneUser",
+   "i Phone User"
+  ],
+  [
+   "eBayer",
+   "e Bayer"
+  ],
+  [
+   "McDonald",
+   "Mc Donald"
+  ],
+  [
+   "IAmA_bot",
+   null
+  ],
+  [
+   "BotFather9000",
+   "Bot Father"
+  ],
+  [
+   "B0b",
+   null
+  ],
+  [
+   "Bob0",
+   "Bob 0"
+  ],
+  [
+   "Bob_0",
+   "Bob 0"
+  ],
+  [
+   "Bob1",
+   "Bob 1"
+  ],
+  [
+   "Bob12",
+   "Bob 12"
+  ],
+  [
+   "Bob123",
+   "Bob"
+  ],
+  [
+   "Bob1234",
+   "Bob"
+  ],
+  [
+   "Bob12345",
+   "Bob"
+  ],
+  [
+   "1234_Bob",
+   "1234 Bob"
+  ],
+  [
+   "Bob_1234_Smith",
+   "Bob 1234 Smith"
+  ],
+  [
+   "Speech normalization: deterministic rules for what the TTS front end should read.",
+   null
+  ],
+  [
+   "[\\w\\s.,!?;:'\\\"()—…+=-]*",
+   null
+  ],
+  [
+   "¯\\_(ツ)_/¯ whatever",
+   null
+  ],
+  [
+   "a < b > c",
+   null
+  ],
+  [
+   "5 * 3 = 15",
+   null
+  ],
+  [
+   "foo|bar|baz",
+   null
+  ],
+  [
+   "user_name_here",
+   "user name here"
+  ],
+  [
+   "\\*not italic\\*",
+   null
+  ],
+  [
+   "H&M and P&G",
+   null
+  ],
+  [
+   "12/25/2026",
+   null
+  ],
+  [
+   "555-123-4567",
+   null
+  ],
+  [
+   "→ next ← back",
+   null
+  ],
+  [
+   "x² + y² ≈ z",
+   null
+  ],
+  [
+   "Price: $$$ ~~~",
+   null
+  ],
+  [
+   "#hashtag #CamelCase",
+   null
+  ],
+  [
+   "50/50 and/or 3/4",
+   null
+  ],
+  [
+   "™®© © 2026",
+   null
+  ],
+  [
+   "Ελλάδα και αβγ",
+   null
+  ],
+  [
+   "مرحبا שלום नमस्ते 你好",
+   null
+  ],
+  [
+   "1️⃣ 🇺🇸 👍🏽 👨‍👩‍👧",
+   null
+  ],
+  [
+   "`code` ```block```",
+   null
+  ],
+  [
+   "https://x.com/a_b?c=d&e=f#frag",
+   null
+  ],
+  [
+   "<br/> <b>bold</b>",
+   null
+  ],
+  [
+   "A | B | C",
+   null
+  ],
+  [
+   "r/ u/ /s",
+   null
+  ],
+  [
+   "text",
+   "text"
+  ],
+  [
+   "slˈæʃ",
+   null
+  ],
+  [
+   "dˈæʃ",
+   null
+  ],
+  [
+   "ˈæstɚɹˌɪsk",
+   null
+  ],
+  [
+   "hˈæʃ",
+   null
+  ],
+  [
+   "tˈɪldə",
+   null
+  ],
+  [
+   "bˈækslæʃ",
+   null
+  ],
+  [
+   "ʌndɚskˈoʊɹ",
+   null
+  ],
+  [
+   "ˈæɹoʊ",
+   null
+  ],
+  [
+   "kˈɑːpɪɹˌaɪt",
+   null
+  ],
+  [
+   "slash",
+   "slash"
+  ],
+  [
+   "dash",
+   "dash"
+  ],
+  [
+   "asterisk",
+   "asterisk"
+  ],
+  [
+   "hash",
+   "hash"
+  ],
+  [
+   "tilde",
+   "tilde"
+  ],
+  [
+   "backslash",
+   "backslash"
+  ],
+  [
+   "underscore",
+   "underscore"
+  ],
+  [
+   "arrow",
+   "arrow"
+  ],
+  [
+   "copyright",
+   "copyright"
+  ],
+  [
+   "lˌɛɾɚ",
+   null
+  ],
+  [
+   "fˈeɪs wɪð",
+   null
+  ],
+  [
+   "(en",
+   null
+  ],
+  [
+   "(hi",
+   null
+  ],
+  [
+   "(zh",
+   null
+  ],
+  [
+   "letter",
+   "letter"
+  ],
+  [
+   "emoji name",
+   null
+  ],
+  [
+   "language switch",
+   null
+  ],
+  [
+   "Sanity check of the test above: unnormalized text does trip the detector.",
+   null
+  ],
+  [
+   "name",
+   "name"
+  ],
+  [
+   "r/AskHistorians is great.",
+   null
+  ],
+  [
+   "The Ask Historians subreddit is great.",
+   null
+  ],
+  [
+   "Over on r/AskHistorians, people said no.",
+   null
+  ],
+  [
+   "Over on the Ask Historians subreddit, people said no.",
+   null
+  ],
+  [
+   "the r/AskHistorians subreddit has rules",
+   null
+  ],
+  [
+   "The Ask Historians subreddit has rules",
+   null
+  ],
+  [
+   "an r/AskHistorians moderator",
+   null
+  ],
+  [
+   "an Ask Historians moderator",
+   null
+  ],
+  [
+   "a r/Fitness post",
+   null
+  ],
+  [
+   "a Fitness post",
+   null
+  ],
+  [
+   "r/AmItheAsshole's rules",
+   null
+  ],
+  [
+   "The Am I the A-hole subreddit's rules",
+   null
+  ],
+  [
+   "I asked on /r/AskHistorians and r/history.",
+   null
+  ],
+  [
+   "I asked on the Ask Historians subreddit and the history subreddit.",
+   null
+  ],
+  [
+   "u/Some_User123 said so.",
+   null
+  ],
+  [
+   "Some User said so.",
+   null
+  ],
+  [
+   "u/xkq7vzp disagreed.",
+   null
+  ],
+  [
+   "A commenter disagreed.",
+   null
+  ],
+  [
+   "According to u/jfkdlsa, it's fine.",
+   null
+  ],
+  [
+   "According to a commenter, it's fine.",
+   null
+  ],
+  [
+   "u/Some_User123's comment, /u/xkq7vzp's reply",
+   null
+  ],
+  [
+   "Some User's comment, a commenter's reply",
+   null
+  ],
+  [
+   "See https://example.com/path?a=1.",
+   null
+  ],
+  [
+   "See a link to example dot com.",
+   null
+  ],
+  [
+   "Check out https://en.wikipedia.org/wiki/Foo_(bar), it's great.",
+   null
+  ],
+  [
+   "Check out a link to Wikipedia, it's great.",
+   null
+  ],
+  [
+   "Source: [the study](https://www.nature.com/articles/x) shows",
+   null
+  ],
+  [
+   "Source: the study shows",
+   null
+  ],
+  [
+   "[link: nytimes.com]",
+   null
+  ],
+  [
+   "a link to the New York Times",
+   null
+  ],
+  [
+   "More at www.example.org/page",
+   null
+  ],
+  [
+   "More at a link to example dot org",
+   null
+  ],
+  [
+   "It's on Amazon.com now",
+   null
+  ],
+  [
+   "It's on Amazon now",
+   null
+  ],
+  [
+   "email foo.bar@example.co.uk now",
+   null
+  ],
+  [
+   "email an email address now",
+   null
+  ],
+  [
+   "Great point 😂👍 really ❤️",
+   null
+  ],
+  [
+   "Great point really",
+   null
+  ],
+  [
+   "**Bold** and *italic* and _under_ and ~~strike~~ and `code` and >!spoiler!<",
+   null
+  ],
+  [
+   "Bold and italic and under and strike and code and spoiler",
+   null
+  ],
+  [
+   "- first item\n- second item",
+   null
+  ],
+  [
+   "first item. second item",
+   null
+  ],
+  [
+   "# Heading\nBody text",
+   null
+  ],
+  [
+   "Heading. Body text",
+   null
+  ],
+  [
+   "> quoted text\nreply",
+   null
+  ],
+  [
+   "quoted text. reply",
+   null
+  ],
+  [
+   "Here's my code:\n```python\nprint(1)\n```\nIt fails.",
+   null
+  ],
+  [
+   "Here's my code: a code snippet. It fails.",
+   null
+  ],
+  [
+   "an unclosed ``` fence keeps the rest",
+   null
+  ],
+  [
+   "an unclosed fence keeps the rest",
+   null
+  ],
+  [
+   "Hello :) world :D <3",
+   null
+  ],
+  [
+   "Hello world",
+   null
+  ],
+  [
+   "&lt;tag&gt; &amp; stuff",
+   null
+  ],
+  [
+   "tag and stuff",
+   null
+  ],
+  [
+   "😂😂",
+   null
+  ],
+  [
+   "50% of people",
+   null
+  ],
+  [
+   "50 percent of people",
+   null
+  ],
+  [
+   "R&D",
+   null
+  ],
+  [
+   "R and D",
+   null
+  ],
+  [
+   "~5 people",
+   null
+  ],
+  [
+   "about 5 people",
+   null
+  ],
+  [
+   "C++ rocks",
+   null
+  ],
+  [
+   "C plus plus rocks",
+   null
+  ],
+  [
+   "#1 rule",
+   null
+  ],
+  [
+   "number 1 rule",
+   null
+  ],
+  [
+   "20°C outside",
+   null
+  ],
+  [
+   "20 degrees Celsius outside",
+   null
+  ],
+  [
+   "1½ hours",
+   null
+  ],
+  [
+   "1 and a half hours",
+   null
+  ],
+  [
+   "$12",
+   null
+  ],
+  [
+   "12 dollars",
+   null
+  ],
+  [
+   "$1",
+   null
+  ],
+  [
+   "1 dollar",
+   null
+  ],
+  [
+   "$1.5M",
+   null
+  ],
+  [
+   "1.5 million dollars",
+   null
+  ],
+  [
+   "$10k",
+   null
+  ],
+  [
+   "10 thousand dollars",
+   null
+  ],
+  [
+   "$0.50",
+   null
+  ],
+  [
+   "50 cents",
+   null
+  ],
+  [
+   "$12.50",
+   null
+  ],
+  [
+   "12 dollars and 50 cents",
+   null
+  ],
+  [
+   "£5",
+   null
+  ],
+  [
+   "5 pounds",
+   null
+  ],
+  [
+   "$5-10",
+   null
+  ],
+  [
+   "5 to 10 dollars",
+   null
+  ],
+  [
+   "$1,200 a month",
+   null
+  ],
+  [
+   "1200 dollars a month",
+   null
+  ],
+  [
+   "It costs $5.99/mo",
+   null
+  ],
+  [
+   "It costs 5 dollars and 99 cents per month",
+   null
+  ],
+  [
+   "invest a $10k bonus instead",
+   null
+  ],
+  [
+   "invest a 10 thousand dollar bonus instead",
+   null
+  ],
+  [
+   "a $20 bill and an $80 dinner",
+   null
+  ],
+  [
+   "a 20 dollar bill and an 80 dollar dinner",
+   null
+  ],
+  [
+   "about a $100 a month",
+   null
+  ],
+  [
+   "about a 100 dollars a month",
+   null
+  ],
+  [
+   "the $10k is gone",
+   null
+  ],
+  [
+   "the 10 thousand dollars is gone",
+   null
+  ],
+  [
+   "10k upvotes",
+   null
+  ],
+  [
+   "10 thousand upvotes",
+   null
+  ],
+  [
+   "2x faster",
+   null
+  ],
+  [
+   "2 times faster",
+   null
+  ],
+  [
+   "1.5x",
+   null
+  ],
+  [
+   "1.5 times",
+   null
+  ],
+  [
+   "3-5 years",
+   null
+  ],
+  [
+   "3 to 5 years",
+   null
+  ],
+  [
+   "3 – 5 years",
+   null
+  ],
+  [
+   "Around 3-5% of 10k users",
+   null
+  ],
+  [
+   "Around 3 to 5 percent of 10 thousand users",
+   null
+  ],
+  [
+   "1,234 comments",
+   null
+  ],
+  [
+   "1234 comments",
+   null
+  ],
+  [
+   "1,234,567",
+   null
+  ],
+  [
+   "1234567",
+   null
+  ],
+  [
+   "5km run",
+   null
+  ],
+  [
+   "5 kilometers run",
+   null
+  ],
+  [
+   "a 16yo",
+   null
+  ],
+  [
+   "a 16 year old",
+   null
+  ],
+  [
+   "I (28F) and him (30M)",
+   null
+  ],
+  [
+   "I (28, female) and him (30, male)",
+   null
+  ],
+  [
+   "10/10 would recommend",
+   null
+  ],
+  [
+   "10 out of 10 would recommend",
+   null
+  ],
+  [
+   "1/2 cup",
+   null
+  ],
+  [
+   "one half cup",
+   null
+  ],
+  [
+   "24/7",
+   null
+  ],
+  [
+   "24 7",
+   null
+  ],
+  [
+   "he/she",
+   null
+  ],
+  [
+   "he or she",
+   null
+  ],
+  [
+   "in 1984",
+   null
+  ],
+  [
+   "in 19 84",
+   null
+  ],
+  [
+   "the 1990s",
+   null
+  ],
+  [
+   "the nineteen nineties",
+   null
+  ],
+  [
+   "the '90s",
+   null
+  ],
+  [
+   "the nineties",
+   null
+  ],
+  [
+   "in my 20s",
+   null
+  ],
+  [
+   "in my twenties",
+   null
+  ],
+  [
+   "from 1939-1945",
+   null
+  ],
+  [
+   "from 19 39 to 19 45",
+   null
+  ],
+  [
+   "2026-12-02",
+   null
+  ],
+  [
+   "December 2nd, 2026",
+   null
+  ],
+  [
+   "on 12/25/2026",
+   null
+  ],
+  [
+   "on December 25th, 2026",
+   null
+  ],
+  [
+   "on 25/12/2026",
+   null
+  ],
+  [
+   "on 25th December 2026",
+   null
+  ],
+  [
+   "in 1066 AD",
+   null
+  ],
+  [
+   "in 10 66 A D",
+   null
+  ],
+  [
+   "AD 79",
+   null
+  ],
+  [
+   "A D 79",
+   null
+  ],
+  [
+   "at 10:30",
+   null
+  ],
+  [
+   "at 10 30",
+   null
+  ],
+  [
+   "at 3 p.m. Then",
+   null
+  ],
+  [
+   "at 3 PM. Then",
+   null
+  ],
+  [
+   "call 555-123-4567",
+   null
+  ],
+  [
+   "call 5 5 5, 1 2 3, 4 5 6 7",
+   null
+  ],
+  [
+   "a 4K TV but 4K upvotes",
+   null
+  ],
+  [
+   "a 4 K TV but 4 thousand upvotes",
+   null
+  ],
+  [
+   "Up 15% YoY",
+   null
+  ],
+  [
+   "Up 15 percent year over year",
+   null
+  ],
+  [
+   "e.g. this",
+   null
+  ],
+  [
+   "for example this",
+   null
+  ],
+  [
+   "e.g., this",
+   null
+  ],
+  [
+   "for example, this",
+   null
+  ],
+  [
+   "i.e. that",
+   null
+  ],
+  [
+   "that is that",
+   null
+  ],
+  [
+   "apples, pears, etc.",
+   null
+  ],
+  [
+   "apples, pears, et cetera.",
+   null
+  ],
+  [
+   "apples, etc. are fine",
+   null
+  ],
+  [
+   "apples, et cetera are fine",
+   null
+  ],
+  [
+   "Apple vs. Google",
+   null
+  ],
+  [
+   "Apple versus Google",
+   null
+  ],
+  [
+   "w/ friends",
+   null
+  ],
+  [
+   "with friends",
+   null
+  ],
+  [
+   "w/o sugar",
+   null
+  ],
+  [
+   "without sugar",
+   null
+  ],
+  [
+   "Dr. Smith and Mr. Jones",
+   null
+  ],
+  [
+   "Doctor Smith and Mister Jones",
+   null
+  ],
+  [
+   "the U.S. is big",
+   null
+  ],
+  [
+   "the US is big",
+   null
+  ],
+  [
+   "in the U.S.",
+   null
+  ],
+  [
+   "in the US.",
+   null
+  ],
+  [
+   "It was great /s",
+   null
+  ],
+  [
+   "It was great",
+   null
+  ],
+  [
+   "\"Great idea /s\" he said",
+   null
+  ],
+  [
+   "\"Great idea\" he said",
+   null
+  ],
+  [
+   "NTA. Your car, your rules.",
+   null
+  ],
+  [
+   "Not the A-hole. Your car, your rules.",
+   null
+  ],
+  [
+   "Honestly YTA, ESH or NAH?",
+   null
+  ],
+  [
+   "Honestly you're the A-hole, everyone sucks here or no A-holes here?",
+   null
+  ],
+  [
+   "INFO: did you ask?",
+   null
+  ],
+  [
+   "Not enough info: did you ask?",
+   null
+  ],
+  [
+   "**TL;DR:** invest instead.",
+   null
+  ],
+  [
+   "Too long, didn't read: invest instead.",
+   null
+  ],
+  [
+   "TIL that ELI5 works",
+   null
+  ],
+  [
+   "Today I learned that explain like I'm five works",
+   null
+  ],
+  [
+   "IMO, IIRC, AFAIK",
+   null
+  ],
+  [
+   "In my opinion, if I remember correctly, as far as I know",
+   null
+  ],
+  [
+   "FWIW, IANAL, YMMV",
+   null
+  ],
+  [
+   "For what it's worth, I am not a lawyer, your mileage may vary",
+   null
+  ],
+  [
+   "ETA: she apologized",
+   null
+  ],
+  [
+   "Edited to add: she apologized",
+   null
+  ],
+  [
+   "my MIL, FIL, SIL and BIL",
+   null
+  ],
+  [
+   "my mother-in-law, father-in-law, sister-in-law and brother-in-law",
+   null
+  ],
+  [
+   "the OP's update",
+   null
+  ],
+  [
+   "the O P's update",
+   null
+  ],
+  [
+   "CMV: PSA, DM me",
+   null
+  ],
+  [
+   "Change my view: public service announcement, direct message me",
+   null
+  ],
+  [
+   "Wait... really?!",
+   null
+  ],
+  [
+   "Wait… really?",
+   null
+  ],
+  [
+   "No!!!",
+   null
+  ],
+  [
+   "No!",
+   null
+  ],
+  [
+   "word - word",
+   null
+  ],
+  [
+   "word — word",
+   null
+  ],
+  [
+   "Привет мир hello",
+   null
+  ],
+  [
+   "hello",
+   "hello"
+  ],
+  [
+   "Nguyễn said",
+   null
+  ],
+  [
+   "Nguyen said",
+   null
+  ],
+  [
+   "café naïve",
+   null
+  ],
+  [
+   "   ",
+   null
+  ],
+  [
+   "expected",
+   "expected"
+  ],
+  [
+   "_expected",
+   "expected"
+  ],
+  [
+   "AITA",
+   "AITA"
+  ],
+  [
+   "NTA",
+   "NTA"
+  ],
+  [
+   "YTA",
+   "YTA"
+  ],
+  [
+   "ESH",
+   "ESH"
+  ],
+  [
+   "NAH",
+   "NAH"
+  ],
+  [
+   "INFO",
+   "INFO"
+  ],
+  [
+   "TIL",
+   "TIL"
+  ],
+  [
+   "ELI5",
+   "ELI 5"
+  ],
+  [
+   "IMO",
+   "IMO"
+  ],
+  [
+   "IMHO",
+   "IMHO"
+  ],
+  [
+   "IIRC",
+   "IIRC"
+  ],
+  [
+   "AFAIK",
+   "AFAIK"
+  ],
+  [
+   "TL;DR",
+   null
+  ],
+  [
+   "CMV",
+   "CMV"
+  ],
+  [
+   "PSA",
+   "PSA"
+  ],
+  [
+   "FWIW",
+   "FWIW"
+  ],
+  [
+   "IANAL",
+   "IANAL"
+  ],
+  [
+   "YMMV",
+   "YMMV"
+  ],
+  [
+   "ETA",
+   "ETA"
+  ],
+  [
+   "DM",
+   "DM"
+  ],
+  [
+   "MIL",
+   "MIL"
+  ],
+  [
+   "FIL",
+   "FIL"
+  ],
+  [
+   "SIL",
+   "SIL"
+  ],
+  [
+   "BIL",
+   "BIL"
+  ],
+  [
+   "Kubernetes",
+   "Kubernetes"
+  ],
+  [
+   "cat",
+   "cat"
+  ],
+  [
+   "koo ber net ease",
+   null
+  ],
+  [
+   "dog",
+   "dog"
+  ],
+  [
+   "We run koo ber net ease.",
+   null
+  ],
+  [
+   "we run kubernetes.",
+   null
+  ],
+  [
+   "concatenate the dog",
+   null
+  ],
+  [
+   "We ran everyone sucks here-style",
+   null
+  ],
+  [
+   "Verdict: not the A-hole.",
+   null
+  ],
+  [
+   "Verdict: not the jerk.",
+   null
+  ],
+  [
+   "Verdict: N T A.",
+   null
+  ],
+  [
+   "on the Life Pro Tips subreddit",
+   null
+  ],
+  [
+   "The Am I the A-hole subreddit",
+   null
+  ],
+  [
+   "the nurse said",
+   null
+  ],
+  [
+   "the G P U (500 dollars)",
+   null
+  ],
+  [
+   "Ask Historians",
+   null
+  ],
+  [
+   "Relationship Advice",
+   null
+  ],
+  [
+   "Two X Chromosomes",
+   null
+  ],
+  [
+   "Explain Like I'm Five",
+   null
+  ],
+  [
+   "example dot com",
+   null
+  ],
+  [
+   "docs dot python dot org",
+   null
+  ],
+  [
+   "YouTube",
+   "You Tube"
+  ],
+  [
+   "Wikipedia",
+   "Wikipedia"
+  ],
+  [
+   "Reddit",
+   "Reddit"
+  ],
+  [
+   "The first camp argued, at considerable length and with many examples, that paying off the loan early is a guaranteed return; the second camp, which was larger, said that index funds have historically done better over long periods, although several people stressed that past returns are not a promise. ",
+   null
+  ],
+  [
+   "u/Some_User123 said that 3-5% of $10k is about $300-500, e.g. a lot, see https://example.com/x 😂. ",
+   null
+  ],
+  [
+   "  ",
+   null
+  ],
+  [
+   " -> ",
+   null
+  ],
+  [
+   " says ",
+   "says"
+  ],
+  [
+   "We run Kubernetes.",
+   null
+  ],
+  [
+   "concatenate the cat",
+   null
+  ],
+  [
+   "We ran ESH-style",
+   null
+  ],
+  [
+   "Verdict: NTA.",
+   null
+  ],
+  [
+   "on r/LPT",
+   null
+  ],
+  [
+   "r/amitheasshole",
+   null
+  ],
+  [
+   "u/xkq7vzp said",
+   null
+  ],
+  [
+   "the GPU",
+   null
+  ],
+  [
+   "Some User",
+   null
+  ],
+  [
+   "Agent 47",
+   null
+  ],
+  [
+   "throwaway",
+   "throwaway"
+  ],
+  [
+   "Ok Seaweed",
+   null
+  ],
+  [
+   "Embarrassed Ad",
+   null
+  ],
+  [
+   "The Real DJ",
+   null
+  ],
+  [
+   "DJ Khaled",
+   null
+  ],
+  [
+   "Mr Bean",
+   null
+  ],
+  [
+   "Auto Moderator",
+   null
+  ],
+  [
+   "poem for your sprog",
+   null
+  ],
+  [
+   "[A-Za-z0-9 ]+",
+   null
+  ],
+  [
+   "AskHistorians",
+   "Ask Historians"
+  ],
+  [
+   "r/relationship_advice",
+   null
+  ],
+  [
+   "TwoXChromosomes",
+   "Two X Chromosomes"
+  ],
+  [
+   "explainlikeimfive",
+   "explainlikeimfive"
+  ],
+  [
+   "www.example.com",
+   null
+  ],
+  [
+   "docs.python.org",
+   null
+  ],
+  [
+   "m.youtube.com",
+   null
+  ],
+  [
+   "en.wikipedia.org",
+   null
+  ],
+  [
+   "old.reddit.com",
+   null
+  ],
+  [
+   "x",
+   null
+  ],
+  [
+   "short",
+   "short"
+  ],
+  [
+   "Some User said that 3 to 5 percent of 10 thousand dollars",
+   null
+  ],
+  [
+   "r/AskHistorians",
+   null
+  ],
+  [
+   "3-5 people",
+   null
+  ],
+  [
+   "great 😂",
+   null
+  ],
+  [
+   "the #hashtag",
+   null
+  ],
+  [
+   "a hashtag",
+   null
+  ],
+  [
+   "not the jerk",
+   null
+  ],
+  [
+   "N T A",
+   null
+  ],
+  [
+   "r/LPT",
+   null
+  ],
+  [
+   "Life Pro Tips",
+   null
+  ],
+  [
+   "u/xkq7vzp",
+   null
+  ],
+  [
+   "the nurse",
+   null
+  ],
+  [
+   "GPU",
+   "GPU"
+  ],
+  [
+   "G P U ($500)",
+   null
+  ],
+  [
+   "espeak-ng phonemizer unavailable: ",
+   null
+  ],
+  [
+   " ",
+   null
+  ],
+  [
+   "throwaway_hatchback27",
+   "throwaway hatchback 27"
+  ],
+  [
+   "marigold_and_rust",
+   "marigold and rust"
+  ],
+  [
+   "quietcartographer",
+   "quietcartographer"
+  ],
+  [
+   "soupdumpling_supreme",
+   "soupdumpling supreme"
+  ],
+  [
+   "pragmatic_pigeon",
+   "pragmatic pigeon"
+  ],
+  [
+   "Kestrel_Ninefold",
+   "Kestrel Ninefold"
+  ],
+  [
+   "lemon_curd_enjoyer",
+   "lemon curd enjoyer"
+  ],
+  [
+   "notalawyer_justdivorced",
+   "notalawyer justdivorced"
+  ],
+  [
+   "toastedwaffleiron",
+   "toastedwaffleiron"
+  ],
+  [
+   "Mx_Thistlewood",
+   null
+  ],
+  [
+   "OrangeJuliusScissors",
+   "Orange Julius Scissors"
+  ],
+  [
+   "fennel_and_fog",
+   "fennel and fog"
+  ],
+  [
+   "sardonic_sunflower",
+   "sardonic sunflower"
+  ],
+  [
+   "grumpy_gnocchi",
+   "grumpy gnocchi"
+  ],
+  [
+   "basil_and_ham",
+   "basil and ham"
+  ],
+  [
+   "just_a_civil_engineer",
+   "just a civil engineer"
+  ],
+  [
+   "hollyhock_hustle",
+   "hollyhock hustle"
+  ],
+  [
+   "tangerine_dreamboat",
+   "tangerine dreamboat"
+  ],
+  [
+   "owl_in_a_raincoat",
+   "owl in a raincoat"
+  ],
+  [
+   "gremlin_accountant",
+   "gremlin accountant"
+  ],
+  [
+   "nosy_neighbor_42",
+   "nosy neighbor 42"
+  ],
+  [
+   "never_lend_a_car",
+   "never lend a car"
+  ],
+  [
+   "pickled_tink",
+   "pickled tink"
+  ],
+  [
+   "bramble_and_brine",
+   "bramble and brine"
+  ],
+  [
+   "marzipan_mechanic",
+   "marzipan mechanic"
+  ],
+  [
+   "weatherbeaten_wren",
+   "weatherbeaten wren"
+  ],
+  [
+   "mustard_seed_mike",
+   "mustard seed mike"
+  ],
+  [
+   "dovetail_joinery",
+   "dovetail joinery"
+  ],
+  [
+   "coastal_cartwheel",
+   "coastal cartwheel"
+  ],
+  [
+   "kombucha_klaxon",
+   "kombucha klaxon"
+  ],
+  [
+   "ferret_logistics",
+   "ferret logistics"
+  ],
+  [
+   "starfruit_static",
+   "starfruit static"
+  ],
+  [
+   "lantern_jaw_larry",
+   "lantern jaw larry"
+  ],
+  [
+   "spicy_pretzel_queen",
+   "spicy pretzel queen"
+  ],
+  [
+   "parsnip_parade",
+   "parsnip parade"
+  ],
+  [
+   "ok_but_why_tho",
+   "ok but why tho"
+  ],
+  [
+   "velvet_thunderclap",
+   "velvet thunderclap"
+  ],
+  [
+   "wintergreen_wombat",
+   "wintergreen wombat"
+  ],
+  [
+   "rhubarb_rumble",
+   "rhubarb rumble"
+  ],
+  [
+   "cinnamon_crossbow",
+   "cinnamon crossbow"
+  ],
+  [
+   "drizzle_and_dash",
+   "drizzle and dash"
+  ],
+  [
+   "keeper_of_hollin_skerry",
+   "keeper of hollin skerry"
+  ],
+  [
+   "salt_and_static",
+   "salt and static"
+  ],
+  [
+   "logbook_larissa",
+   "logbook larissa"
+  ],
+  [
+   "snore_police",
+   "snore police"
+  ],
+  [
+   "history_is_written",
+   "history is written"
+  ],
+  [
+   "lonely_lighthouse_q",
+   "lonely lighthouse q"
+  ],
+  [
+   "my_dad_was_at_sea",
+   "my dad was at sea"
+  ],
+  [
+   "chess_by_radio",
+   "chess by radio"
+  ],
+  [
+   "wave_watcher_wes",
+   "wave watcher wes"
+  ],
+  [
+   "skeptical_seaman",
+   "skeptical seaman"
+  ],
+  [
+   "rescue_curious",
+   "rescue curious"
+  ],
+  [
+   "medevac_maddie",
+   "medevac maddie"
+  ],
+  [
+   "hungry_harbor",
+   "hungry harbor"
+  ],
+  [
+   "garden_guess_gus",
+   "garden guess gus"
+  ],
+  [
+   "automation_feelings",
+   "automation feelings"
+  ],
+  [
+   "old_ways_olwen",
+   "old ways olwen"
+  ],
+  [
+   "career_switch_cas",
+   "career switch cas"
+  ],
+  [
+   "ghost_hunter_gia",
+   "ghost hunter gia"
+  ],
+  [
+   "owl_appreciator",
+   "owl appreciator"
+  ],
+  [
+   "mercury_madness_q",
+   "mercury madness q"
+  ],
+  [
+   "carrier_joke_fan",
+   "carrier joke fan"
+  ],
+  [
+   "grandpa_keeper_story",
+   "grandpa keeper story"
+  ],
+  [
+   "pun_lord_pierce",
+   "pun lord pierce"
+  ],
+  [
+   "seal_fan_sophie",
+   "seal fan sophie"
+  ],
+  [
+   "late_to_the_party_lu",
+   "late to the party lu"
+  ],
+  [
+   "bassline_bea",
+   "bassline bea"
+  ],
+  [
+   "warm_tilt_walt",
+   "warm tilt walt"
+  ],
+  [
+   "glasses_and_gain",
+   "glasses and gain"
+  ],
+  [
+   "impedance_ida",
+   "impedance ida"
+  ],
+  [
+   "PriceWatchBot",
+   "Price Watch Bot"
+  ],
+  [
+   "footstep_fiend",
+   "footstep fiend"
+  ],
+  [
+   "sub_bass_sully",
+   "sub bass sully"
+  ],
+  [
+   "open_back_ophelia",
+   "open back ophelia"
+  ],
+  [
+   "cs_and_tea",
+   null
+  ],
+  [
+   "comfy_crown_cass",
+   "comfy crown cass"
+  ],
+  [
+   "meh_mid_marcus",
+   "meh mid marcus"
+  ],
+  [
+   "long_sessions_lin",
+   "long sessions lin"
+  ],
+  [
+   "contrarian_carmen",
+   "contrarian carmen"
+  ],
+  [
+   "over_ear_owen",
+   "over ear owen"
+  ],
+  [
+   "iem_ian",
+   "iem ian"
+  ],
+  [
+   "dongle_dmitri",
+   "dongle dmitri"
+  ],
+  [
+   "hiss_hunter_hank",
+   "hiss hunter hank"
+  ],
+  [
+   "decision_tree_dev",
+   "decision tree dev"
+  ],
+  [
+   "durability_dot",
+   "durability dot"
+  ],
+  [
+   "bass_head_bonnie",
+   "bass head bonnie"
+  ],
+  [
+   "kestrel_deals_kev",
+   "kestrel deals kev"
+  ],
+  [
+   "poor_college_kid",
+   "poor college kid"
+  ],
+  [
+   "brightside_bram",
+   "brightside bram"
+  ],
+  [
+   "anchor_days_anya",
+   "anchor days anya"
+  ],
+  [
+   "DeltaTallyBot",
+   "Delta Tally Bot"
+  ],
+  [
+   "zoomfatigue_zed",
+   "zoomfatigue zed"
+  ],
+  [
+   "new_grad_nadia",
+   "new grad nadia"
+  ],
+  [
+   "rent_is_too_high_ria",
+   "rent is too high ria"
+  ],
+  [
+   "devils_advocado",
+   "devils advocado"
+  ],
+  [
+   "wheelchair_dev_wren",
+   "wheelchair dev wren"
+  ],
+  [
+   "ProductivityPaulo",
+   "Productivity Paulo"
+  ],
+  [
+   "methodology_maven",
+   "methodology maven"
+  ],
+  [
+   "remote_since_2015",
+   "remote since"
+  ],
+  [
+   "old_school_ops",
+   "old school ops"
+  ],
+  [
+   "cynical_cyril",
+   "cynical cyril"
+  ],
+  [
+   "hr_hannah_writes",
+   null
+  ],
+  [
+   "cmv_mod_ferris",
+   null
+  ],
+  [
+   "commute_math_cam",
+   "commute math cam"
+  ],
+  [
+   "lowkey_lurker_lou",
+   "lowkey lurker lou"
+  ],
+  [
+   "seven_year_tenant",
+   "seven year tenant"
+  ],
+  [
+   "renters_mod_quill",
+   "renters mod quill"
+  ],
+  [
+   "depreciation_dee",
+   "depreciation dee"
+  ],
+  [
+   "popcorn_pundit",
+   "popcorn pundit"
+  ],
+  [
+   "carpet_installer_kyle",
+   "carpet installer kyle"
+  ],
+  [
+   "calm_down_carla",
+   "calm down carla"
+  ],
+  [
+   "lease_reader_lou",
+   "lease reader lou"
+  ],
+  [
+   "itemize_it_ivy",
+   "itemize it ivy"
+  ],
+  [
+   "tenant_union_tobi",
+   "tenant union tobi"
+  ],
+  [
+   "dont_do_crimes_dan",
+   "dont do crimes dan"
+  ],
+  [
+   "fair_share_fiona",
+   "fair share fiona"
+  ],
+  [
+   "spam_spotter_sue",
+   "spam spotter sue"
+  ],
+  [
+   "photo_proof_pat",
+   "photo proof pat"
+  ],
+  [
+   "tired_of_landlords_tom",
+   "tired of landlords tom"
+  ],
+  [
+   "me_too_mo",
+   "me too mo"
+  ],
+  [
+   "curious_quill_77",
+   "curious quill 77"
+  ],
+  [
+   "history_buff_hal",
+   "history buff hal"
+  ],
+  [
+   "medieval_marginalia",
+   "medieval marginalia"
+  ],
+  [
+   "sardine_sommelier",
+   "sardine sommelier"
+  ],
+  [
+   "galileo_fan_gary",
+   "galileo fan gary"
+  ],
+  [
+   "parchment_and_pixels",
+   "parchment and pixels"
+  ],
+  [
+   "skeptic_sam_83",
+   "skeptic sam 83"
+  ],
+  [
+   "latin_nerd_lenny",
+   "latin nerd lenny"
+  ],
+  [
+   "lurker_with_a_library",
+   "lurker with a library"
+  ],
+  [
+   "norse_and_nonsense",
+   "norse and nonsense"
+  ],
+  [
+   "flat_out_fiona",
+   "flat out fiona"
+  ],
+  [
+   "pun_dit_paula",
+   "pun dit paula"
+  ],
+  [
+   "quiet_historian_ines",
+   "quiet historian ines"
+  ],
+  [
+   "trust_me_bro_history",
+   "trust me bro history"
+  ],
+  [
+   "tomato_tears_44",
+   "tomato tears 44"
+  ],
+  [
+   "cage_match_carol",
+   "cage match carol"
+  ],
+  [
+   "zip_tie_zeke",
+   "zip tie zeke"
+  ],
+  [
+   "netting_nadia",
+   "netting nadia"
+  ],
+  [
+   "thirsty_squirrel_theory",
+   "thirsty squirrel theory"
+  ],
+  [
+   "skeptic_sam_grows",
+   "skeptic sam grows"
+  ],
+  [
+   "drought_year_dora",
+   "drought year dora"
+  ],
+  [
+   "first_blush_fern",
+   "first blush fern"
+  ],
+  [
+   "flavor_snob_felix",
+   "flavor snob felix"
+  ],
+  [
+   "counter_ripener",
+   "counter ripener"
+  ],
+  [
+   "throwaway_88124577",
+   "throwaway"
+  ],
+  [
+   "what_is_happening_w",
+   "what is happening w"
+  ],
+  [
+   "bot_or_not_bea",
+   "bot or not bea"
+  ],
+  [
+   "report_button_rhea",
+   "report button rhea"
+  ],
+  [
+   "spicy_solution_sid",
+   "spicy solution sid"
+  ],
+  [
+   "rain_ruins_it_rae",
+   "rain ruins it rae"
+  ],
+  [
+   "burned_eyes_bo",
+   "burned eyes bo"
+  ],
+  [
+   "pepper_pal_pia",
+   "pepper pal pia"
+  ],
+  [
+   "mixed_results_mo",
+   "mixed results mo"
+  ],
+  [
+   "garden_gadget_guru",
+   "garden gadget guru"
+  ],
+  [
+   "ultrasonic_skeptic",
+   "ultrasonic skeptic"
+  ],
+  [
+   "account_age_andy",
+   "account age andy"
+  ],
+  [
+   "owl_decoy_owen",
+   "owl decoy owen"
+  ],
+  [
+   "shiny_cd_sheila",
+   null
+  ],
+  [
+   "terrier_terry",
+   "terrier terry"
+  ],
+  [
+   "cat_person_cleo",
+   "cat person cleo"
+  ],
+  [
+   "zone6_zinnia",
+   "zone 6 zinnia"
+  ],
+  [
+   "molar_misery_32",
+   "molar misery 32"
+  ],
+  [
+   "er_nurse_night_shift",
+   "er nurse night shift"
+  ],
+  [
+   "night_owl_nico",
+   "night owl nico"
+  ],
+  [
+   "label_is_a_suggestion",
+   "label is a suggestion"
+  ],
+  [
+   "pharm_d_dana",
+   "pharm d dana"
+  ],
+  [
+   "my_cousin_the_dentist",
+   "my cousin the dentist"
+  ],
+  [
+   "diy_doc_dan",
+   "diy doc dan"
+  ],
+  [
+   "resistance_is_real",
+   "resistance is real"
+  ],
+  [
+   "aspirin_on_the_gum",
+   "aspirin on the gum"
+  ],
+  [
+   "burned_it_once",
+   "burned it once"
+  ],
+  [
+   "clove_oil_cleo",
+   "clove oil cleo"
+  ],
+  [
+   "not_that_simple_sam",
+   "not that simple sam"
+  ],
+  [
+   "salt_water_sally",
+   "salt water sally"
+  ],
+  [
+   "cold_pack_cal",
+   "cold pack cal"
+  ],
+  [
+   "pirate_remedy_pete",
+   "pirate remedy pete"
+  ],
+  [
+   "doom_scroller_dee",
+   "doom scroller dee"
+  ],
+  [
+   "calm_but_careful",
+   "calm but careful"
+  ],
+  [
+   "urgent_care_uma",
+   "urgent care uma"
+  ],
+  [
+   "toothache_veteran",
+   "toothache veteran"
+  ],
+  [
+   "same_boat_ben",
+   "same boat ben"
+  ],
+  [
+   "tidewater_tess",
+   "tidewater tess"
+  ],
+  [
+   "SummarizerBot_PE",
+   "Summarizer Bot PE"
+  ],
+  [
+   "cyclist_cora",
+   "cyclist cora"
+  ],
+  [
+   "parking_patrol_pete",
+   "parking patrol pete"
+  ],
+  [
+   "data_dan_pe",
+   "data dan pe"
+  ],
+  [
+   "mainstreet_maggie",
+   "mainstreet maggie"
+  ],
+  [
+   "cafe_cass_pe",
+   "cafe cass pe"
+  ],
+  [
+   "they_took_our_spots",
+   "they took our spots"
+  ],
+  [
+   "actually_read_it_ari",
+   "actually read it ari"
+  ],
+  [
+   "wheels_and_walkers",
+   "wheels and walkers"
+  ],
+  [
+   "fiscal_hawk_fran",
+   "fiscal hawk fran"
+  ],
+  [
+   "grant_writer_gwen",
+   "grant writer gwen"
+  ],
+  [
+   "january_jake",
+   "january jake"
+  ],
+  [
+   "year_round_rider",
+   "year round rider"
+  ],
+  [
+   "construction_chaos_cleo",
+   "construction chaos cleo"
+  ],
+  [
+   "elm_street_advocate",
+   "elm street advocate"
+  ],
+  [
+   "council_watcher_cw",
+   null
+  ],
+  [
+   "pothole_pam",
+   "pothole pam"
+  ],
+  [
+   "pothole_survivor",
+   "pothole survivor"
+  ],
+  [
+   "nimby_nate",
+   "nimby nate"
+  ],
+  [
+   "road_tax_myth_buster",
+   "road tax myth buster"
+  ],
+  [
+   "harbor_ave_resident",
+   "harbor ave resident"
+  ],
+  [
+   "sincebollista_convencida",
+   "sincebollista convencida"
+  ],
+  [
+   "cebollista_de_bien",
+   "cebollista de bien"
+  ],
+  [
+   "paciencia_en_la_sarten",
+   "paciencia en la sarten"
+  ],
+  [
+   "receta_de_la_yaya",
+   "receta de la yaya"
+  ],
+  [
+   "cebolla_o_muerte",
+   "cebolla o muerte"
+  ],
+  [
+   "sin_cebolla_forever",
+   "sin cebolla forever"
+  ],
+  [
+   "betanceira_orgullosa",
+   "betanceira orgullosa"
+  ],
+  [
+   "cuajadita_please",
+   "cuajadita please"
+  ],
+  [
+   "punto_justo_pilar",
+   "punto justo pilar"
+  ],
+  [
+   "dato_mata_relato",
+   "dato mata relato"
+  ],
+  [
+   "lupa_en_mano",
+   "lupa en mano"
+  ],
+  [
+   "esceptico_del_sofa",
+   "esceptico del sofa"
+  ],
+  [
+   "las_dos_valen",
+   "las dos valen"
+  ],
+  [
+   "equidistante_total",
+   "equidistante total"
+  ],
+  [
+   "chorizo_sin_complejos",
+   "chorizo sin complejos"
+  ],
+  [
+   "policia_de_la_tortilla",
+   "policia de la tortilla"
+  ],
+  [
+   "ironia_valenciana",
+   "ironia valenciana"
+  ],
+  [
+   "el_novio_de_la_op",
+   "el novio de la op"
+  ],
+  [
+   "cocinero_de_barra",
+   "cocinero de barra"
+  ],
+  [
+   "solo_aceite_de_oliva",
+   "solo aceite de oliva"
+  ],
+  [
+   "girasol_y_que",
+   "girasol y que"
+  ],
+  [
+   "debate_eterno",
+   "debate eterno"
+  ],
+  [
+   "otro_que_lee",
+   "otro que lee"
+  ],
+  [
+   "frostbitten_homeowner",
+   "frostbitten homeowner"
+  ],
+  [
+   "hvac_tech_halvorsen",
+   "hvac tech halvorsen"
+  ],
+  [
+   "ductwork_dan_58",
+   "ductwork dan 58"
+  ],
+  [
+   "cold_climate_cora",
+   "cold climate cora"
+  ],
+  [
+   "gas_is_king_gary",
+   "gas is king gary"
+  ],
+  [
+   "rate_nerd_rosalind",
+   "rate nerd rosalind"
+  ],
+  [
+   "spec_sheet_sigrid",
+   "spec sheet sigrid"
+  ],
+  [
+   "metered_mike",
+   "metered mike"
+  ],
+  [
+   "bill_skeptic_bo",
+   "bill skeptic bo"
+  ],
+  [
+   "rare_sighting_rachel",
+   "rare sighting rachel"
+  ],
+  [
+   "energy_auditor_elise",
+   "energy auditor elise"
+  ],
+  [
+   "geo_guy_gunnar",
+   "geo guy gunnar"
+  ],
+  [
+   "defrost_dora",
+   "defrost dora"
+  ],
+  [
+   "move_south_mo",
+   "move south mo"
+  ],
+  [
+   "rebate_hunter_rita",
+   "rebate hunter rita"
+  ],
+  [
+   "noise_ned",
+   "noise ned"
+  ],
+  [
+   "ledger_lemur_29",
+   "ledger lemur 29"
+  ],
+  [
+   "index_fund_ivy",
+   "index fund ivy"
+  ],
+  [
+   "sunk_cost_sally",
+   "sunk cost sally"
+  ],
+  [
+   "wallet_wizard_9",
+   "wallet wizard 9"
+  ],
+  [
+   "fee_only_frances",
+   "fee only frances"
+  ],
+  [
+   "skeptical_sparrow",
+   "skeptical sparrow"
+  ],
+  [
+   "three_fund_theo",
+   "three fund theo"
+  ],
+  [
+   "real_returns_rhea",
+   "real returns rhea"
+  ],
+  [
+   "link_skeptic_lou",
+   "link skeptic lou"
+  ],
+  [
+   "rainy_day_rosa",
+   "rainy day rosa"
+  ],
+  [
+   "contract_life_carl",
+   "contract life carl"
+  ],
+  [
+   "debt_free_dana",
+   "debt free dana"
+  ],
+  [
+   "quiet_quokka_finance",
+   "quiet quokka finance"
+  ],
+  [
+   "amortization_andy",
+   "amortization andy"
+  ],
+  [
+   "principal_paula",
+   "principal paula"
+  ],
+  [
+   "another_tuesday_acct",
+   "another tuesday acct"
+  ],
+  [
+   "split_the_difference_sid",
+   "split the difference sid"
+  ],
+  [
+   "hodl_hector",
+   "hodl hector"
+  ],
+  [
+   "roth_ira_rae",
+   "roth ira rae"
+  ],
+  [
+   "grandpa_greenback",
+   "grandpa greenback"
+  ],
+  [
+   "lurking_larch",
+   "lurking larch"
+  ],
+  [
+   "cold_hard_cache",
+   "cold hard cache"
+  ],
+  [
+   "billboard_with_ice",
+   "billboard with ice"
+  ],
+  [
+   "future_is_now_nate",
+   "future is now nate"
+  ],
+  [
+   "skip_ad_sally",
+   "skip ad sally"
+  ],
+  [
+   "premium_milk_pat",
+   "premium milk pat"
+  ],
+  [
+   "lawyer_on_the_door",
+   "lawyer on the door"
+  ],
+  [
+   "literal_lena",
+   "literal lena"
+  ],
+  [
+   "whoosh_warden",
+   "whoosh warden"
+  ],
+  [
+   "router_ronin",
+   "router ronin"
+  ],
+  [
+   "tried_it_tam",
+   "tried it tam"
+  ],
+  [
+   "smart_home_skeptic",
+   "smart home skeptic"
+  ],
+  [
+   "no_wifi_wendy",
+   "no wifi wendy"
+  ],
+  [
+   "sticky_note_steve",
+   "sticky note steve"
+  ],
+  [
+   "warranty_worrier",
+   "warranty worrier"
+  ],
+  [
+   "tos_truther",
+   "tos truther"
+  ],
+  [
+   "not_a_lawyer_nia",
+   "not a lawyer nia"
+  ],
+  [
+   "fine_print_fan",
+   "fine print fan"
+  ],
+  [
+   "return_it_rosa",
+   "return it rosa"
+  ],
+  [
+   "review_bomber_ray",
+   "review bomber ray"
+  ],
+  [
+   "dumb_appliance_dana",
+   "dumb appliance dana"
+  ],
+  [
+   "analog_andre",
+   "analog andre"
+  ],
+  [
+   "dumb_luck_dmitri",
+   "dumb luck dmitri"
+  ],
+  [
+   "subsidy_sasha",
+   "subsidy sasha"
+  ],
+  [
+   "bait_switch_ben",
+   "bait switch ben"
+  ],
+  [
+   "also_cheap_ada",
+   "also cheap ada"
+  ],
+  [
+   "thanks_i_hate_it_tom",
+   "thanks i hate it tom"
+  ],
+  [
+   "two_star_tia",
+   "two star tia"
+  ],
+  [
+   "crisper_drawer_carl",
+   "crisper drawer carl"
+  ],
+  [
+   "freezer_curious_42",
+   "freezer curious 42"
+  ],
+  [
+   "portion_pro_pia",
+   "portion pro pia"
+  ],
+  [
+   "vacuum_val",
+   "vacuum val"
+  ],
+  [
+   "cupboard_carl",
+   "cupboard carl"
+  ],
+  [
+   "garlic_bread_gwen",
+   "garlic bread gwen"
+  ],
+  [
+   "barista_bob",
+   "barista bob"
+  ],
+  [
+   "cold_facts_frank",
+   "cold facts frank"
+  ],
+  [
+   "me_too_mia",
+   "me too mia"
+  ],
+  [
+   "quiet_kettle_88",
+   "quiet kettle 88"
+  ],
+  [
+   "inkjet_avenger",
+   "inkjet avenger"
+  ],
+  [
+   "granola_bar_truther",
+   "granola bar truther"
+  ],
+  [
+   "crumbs_of_justice",
+   "crumbs of justice"
+  ],
+  [
+   "invoice_everything",
+   "invoice everything"
+  ],
+  [
+   "hr_throwaway_2026",
+   null
+  ],
+  [
+   "skeptic_steve_ar",
+   "skeptic steve ar"
+  ],
+  [
+   "printer_whisperer",
+   "printer whisperer"
+  ],
+  [
+   "trial_shift_tara",
+   "trial shift tara"
+  ],
+  [
+   "labor_law_larry",
+   "labor law larry"
+  ],
+  [
+   "jurisdiction_jules",
+   "jurisdiction jules"
+  ],
+  [
+   "mlm_escapee_mo",
+   null
+  ],
+  [
+   "cutlery_cutie",
+   "cutlery cutie"
+  ],
+  [
+   "wrong_name_wendy",
+   "wrong name wendy"
+  ],
+  [
+   "kevin_not_ken",
+   "kevin not ken"
+  ],
+  [
+   "actual_ken_42",
+   "actual ken 42"
+  ],
+  [
+   "keith_probably",
+   "keith probably"
+  ],
+  [
+   "kenneth_formal_only",
+   "kenneth formal only"
+  ],
+  [
+   "zoom_zombie_zara",
+   "zoom zombie zara"
+  ],
+  [
+   "cat_tax_collector",
+   "cat tax collector"
+  ],
+  [
+   "coffee_catastrophe_carl",
+   "coffee catastrophe carl"
+  ],
+  [
+   "same_energy_sam",
+   "same energy sam"
+  ],
+  [
+   "eats_lunch_eli",
+   "eats lunch eli"
+  ],
+  [
+   "broth_bandit",
+   "broth bandit"
+  ],
+  [
+   "unprepared_una",
+   "unprepared una"
+  ],
+  [
+   "momsplaining",
+   "momsplaining"
+  ],
+  [
+   "illegal_q_ivy",
+   "illegal q ivy"
+  ],
+  [
+   "pen_test_pablo",
+   "pen test pablo"
+  ],
+  [
+   "pen_pals_pat",
+   "pen pals pat"
+  ],
+  [
+   "trash_test_tilly",
+   "trash test tilly"
+  ],
+  [
+   "mind_games_mila",
+   "mind games mila"
+  ],
+  [
+   "spirit_animal_seth",
+   "spirit animal seth"
+  ],
+  [
+   "sloth_dba_fan",
+   "sloth dba fan"
+  ],
+  [
+   "silver_lining_sol",
+   "silver lining sol"
+  ],
+  [
+   "red_flag_ranger",
+   "red flag ranger"
+  ],
+  [
+   "contrarian_kai",
+   "contrarian kai"
+  ],
+  [
+   "take_home_tim",
+   "take home tim"
+  ],
+  [
+   "dev_with_receipts",
+   "dev with receipts"
+  ],
+  [
+   "tinkering_tomas",
+   "tinkering tomas"
+  ],
+  [
+   "pep_621_pam",
+   "pep 621 pam"
+  ],
+  [
+   "editable_eddie",
+   "editable eddie"
+  ],
+  [
+   "oldschool_olaf",
+   "oldschool olaf"
+  ],
+  [
+   "FenceCheckerBot",
+   "Fence Checker Bot"
+  ],
+  [
+   "stdlib_sofia",
+   null
+  ],
+  [
+   "gremlin_in_the_ci",
+   "gremlin in the ci"
+  ],
+  [
+   "uv_evangelist_umi",
+   "uv evangelist umi"
+  ],
+  [
+   "boring_tech_bart",
+   "boring tech bart"
+  ],
+  [
+   "poetry_pete_dev",
+   "poetry pete dev"
+  ],
+  [
+   "changelog_chloe",
+   "changelog chloe"
+  ],
+  [
+   "src_layout_sam",
+   null
+  ],
+  [
+   "flat_is_fine_finn",
+   "flat is fine finn"
+  ],
+  [
+   "pytest_priya",
+   "pytest priya"
+  ],
+  [
+   "requirements_rita",
+   "requirements rita"
+  ],
+  [
+   "tomllib_tina",
+   "tomllib tina"
+  ],
+  [
+   "private_index_ivan",
+   "private index ivan"
+  ],
+  [
+   "devops_dana_k",
+   "devops dana k"
+  ],
+  [
+   "ver_ver_victor",
+   "ver ver victor"
+  ],
+  [
+   "just_here_for_memes",
+   "just here for memes"
+  ]
+ ],
+ "subreddits": [
+  [
+   "AskHistorians",
+   "Ask Historians"
+  ],
+  [
+   "r/relationship_advice",
+   "Relationship Advice"
+  ],
+  [
+   "TwoXChromosomes",
+   "Two X Chromosomes"
+  ],
+  [
+   "explainlikeimfive",
+   "Explain Like I'm Five"
+  ],
+  [
+   "r/AskReddit",
+   "Ask Reddit"
+  ],
+  [
+   "/r/AskReddit",
+   "Ask Reddit"
+  ],
+  [
+   "R/AskReddit",
+   "Ask Reddit"
+  ],
+  [
+   "/R/x",
+   "x"
+  ],
+  [
+   "r/",
+   ""
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "amitheasshole",
+   "Am I the A-hole"
+  ],
+  [
+   "AMITHEASSHOLE",
+   "Am I the A-hole"
+  ],
+  [
+   "r/AmItheAsshole",
+   "Am I the A-hole"
+  ],
+  [
+   "personalfinance",
+   "Personal Finance"
+  ],
+  [
+   "IAmA",
+   "I Am A"
+  ],
+  [
+   "NoStupidQuestions",
+   "No Stupid Questions"
+  ],
+  [
+   "a_b__c",
+   "a b c"
+  ],
+  [
+   "___",
+   "___"
+  ],
+  [
+   "123",
+   "123"
+  ],
+  [
+   "abc123def",
+   "abc 123 def"
+  ],
+  [
+   "ABC",
+   "ABC"
+  ],
+  [
+   "ABCdef",
+   "AB Cdef"
+  ],
+  [
+   "Ελλάδα",
+   "Ελλάδα"
+  ],
+  [
+   "日本",
+   "日本"
+  ],
+  [
+   "ÆØÅ",
+   "ÆØÅ"
+  ],
+  [
+   "straße",
+   "stra ße"
+  ],
+  [
+   "STRASSE",
+   "STRASSE"
+  ],
+  [
+   "İstanbul",
+   "İstanbul"
+  ],
+  [
+   "x",
+   "x"
+  ],
+  [
+   " padded ",
+   "padded"
+  ],
+  [
+   "LPT",
+   "life pro tip"
+  ],
+  [
+   "lpt",
+   "life pro tip"
+  ],
+  [
+   "TIL",
+   "today I learned"
+  ],
+  [
+   "todayilearned",
+   "Today I Learned"
+  ],
+  [
+   "r/IAmA_",
+   "I Am A"
+  ],
+  [
+   "_x_",
+   "x"
+  ],
+  [
+   "HTTPServer",
+   "HTTP Server"
+  ],
+  [
+   "iOS",
+   "i OS"
+  ],
+  [
+   "MacOS",
+   "Mac OS"
+  ],
+  [
+   "r2d2",
+   "r 2 d 2"
+  ],
+  [
+   "Ab12Cd",
+   "Ab 12 Cd"
+  ],
+  [
+   "Speech normalization: deterministic rules for what the TTS front end should read.",
+   "Speech normalization deterministic rules for what the TTS front end should read"
+  ],
+  [
+   "[\\w\\s.,!?;:'\\\"()—…+=-]*",
+   "w s"
+  ],
+  [
+   "¯\\_(ツ)_/¯ whatever",
+   "ツ whatever"
+  ],
+  [
+   "a < b > c",
+   "a b c"
+  ],
+  [
+   "5 * 3 = 15",
+   "5 3 15"
+  ],
+  [
+   "foo|bar|baz",
+   "foo bar baz"
+  ],
+  [
+   "user_name_here",
+   "user name here"
+  ],
+  [
+   "\\*not italic\\*",
+   "not italic"
+  ],
+  [
+   "H&M and P&G",
+   "H M and P G"
+  ],
+  [
+   "12/25/2026",
+   "12 25 2026"
+  ],
+  [
+   "555-123-4567",
+   "555 123 4567"
+  ],
+  [
+   "→ next ← back",
+   "next back"
+  ],
+  [
+   "x² + y² ≈ z",
+   "x ² y ² z"
+  ],
+  [
+   "Price: $$$ ~~~",
+   "Price"
+  ],
+  [
+   "#hashtag #CamelCase",
+   "hashtag Camel Case"
+  ],
+  [
+   "50/50 and/or 3/4",
+   "50 50 and or 3 4"
+  ],
+  [
+   "™®© © 2026",
+   "2026"
+  ],
+  [
+   "Ελλάδα και αβγ",
+   "Ελλάδα και αβγ"
+  ],
+  [
+   "مرحبا שלום नमस्ते 你好",
+   "مرحبا שלום नमस त 你好"
+  ],
+  [
+   "1️⃣ 🇺🇸 👍🏽 👨‍👩‍👧",
+   "1"
+  ],
+  [
+   "`code` ```block```",
+   "code block"
+  ],
+  [
+   "https://x.com/a_b?c=d&e=f#frag",
+   "https x com a b c d e f frag"
+  ],
+  [
+   "<br/> <b>bold</b>",
+   "br b bold b"
+  ],
+  [
+   "A | B | C",
+   "A B C"
+  ],
+  [
+   "r/ u/ /s",
+   "u s"
+  ],
+  [
+   "text",
+   "text"
+  ],
+  [
+   "slˈæʃ",
+   "sl ˈæʃ"
+  ],
+  [
+   "dˈæʃ",
+   "d ˈæʃ"
+  ],
+  [
+   "ˈæstɚɹˌɪsk",
+   "ˈæstɚɹˌɪsk"
+  ],
+  [
+   "hˈæʃ",
+   "h ˈæʃ"
+  ],
+  [
+   "tˈɪldə",
+   "t ˈɪldə"
+  ],
+  [
+   "bˈækslæʃ",
+   "b ˈækslæʃ"
+  ],
+  [
+   "ʌndɚskˈoʊɹ",
+   "ʌndɚskˈoʊɹ"
+  ],
+  [
+   "ˈæɹoʊ",
+   "ˈæɹoʊ"
+  ],
+  [
+   "kˈɑːpɪɹˌaɪt",
+   "k ˈɑːpɪɹˌaɪt"
+  ],
+  [
+   "slash",
+   "slash"
+  ],
+  [
+   "dash",
+   "dash"
+  ],
+  [
+   "asterisk",
+   "asterisk"
+  ],
+  [
+   "hash",
+   "hash"
+  ],
+  [
+   "tilde",
+   "tilde"
+  ],
+  [
+   "backslash",
+   "backslash"
+  ],
+  [
+   "underscore",
+   "underscore"
+  ],
+  [
+   "arrow",
+   "arrow"
+  ],
+  [
+   "copyright",
+   "copyright"
+  ],
+  [
+   "lˌɛɾɚ",
+   "l ˌɛɾɚ"
+  ],
+  [
+   "fˈeɪs wɪð",
+   "f ˈeɪs w ɪð"
+  ],
+  [
+   "(en",
+   "en"
+  ],
+  [
+   "(hi",
+   "hi"
+  ],
+  [
+   "(zh",
+   "zh"
+  ],
+  [
+   "letter",
+   "letter"
+  ],
+  [
+   "emoji name",
+   "emoji name"
+  ],
+  [
+   "language switch",
+   "language switch"
+  ],
+  [
+   "Sanity check of the test above: unnormalized text does trip the detector.",
+   "Sanity check of the test above unnormalized text does trip the detector"
+  ],
+  [
+   "name",
+   "name"
+  ],
+  [
+   "r/AskHistorians is great.",
+   "Ask Historians is great"
+  ],
+  [
+   "The Ask Historians subreddit is great.",
+   "The Ask Historians subreddit is great"
+  ],
+  [
+   "Over on r/AskHistorians, people said no.",
+   "Over on r Ask Historians people said no"
+  ],
+  [
+   "Over on the Ask Historians subreddit, people said no.",
+   "Over on the Ask Historians subreddit people said no"
+  ],
+  [
+   "the r/AskHistorians subreddit has rules",
+   "the r Ask Historians subreddit has rules"
+  ],
+  [
+   "The Ask Historians subreddit has rules",
+   "The Ask Historians subreddit has rules"
+  ],
+  [
+   "an r/AskHistorians moderator",
+   "an r Ask Historians moderator"
+  ],
+  [
+   "an Ask Historians moderator",
+   "an Ask Historians moderator"
+  ],
+  [
+   "a r/Fitness post",
+   "a r Fitness post"
+  ],
+  [
+   "a Fitness post",
+   "a Fitness post"
+  ],
+  [
+   "r/AmItheAsshole's rules",
+   "Am Ithe Asshole s rules"
+  ],
+  [
+   "The Am I the A-hole subreddit's rules",
+   "The Am I the A hole subreddit s rules"
+  ],
+  [
+   "I asked on /r/AskHistorians and r/history.",
+   "I asked on r Ask Historians and r history"
+  ],
+  [
+   "I asked on the Ask Historians subreddit and the history subreddit.",
+   "I asked on the Ask Historians subreddit and the history subreddit"
+  ],
+  [
+   "u/Some_User123 said so.",
+   "u Some User 123 said so"
+  ],
+  [
+   "Some User said so.",
+   "Some User said so"
+  ],
+  [
+   "u/xkq7vzp disagreed.",
+   "u xkq 7 vzp disagreed"
+  ],
+  [
+   "A commenter disagreed.",
+   "A commenter disagreed"
+  ],
+  [
+   "According to u/jfkdlsa, it's fine.",
+   "According to u jfkdlsa it s fine"
+  ],
+  [
+   "According to a commenter, it's fine.",
+   "According to a commenter it s fine"
+  ],
+  [
+   "u/Some_User123's comment, /u/xkq7vzp's reply",
+   "u Some User 123 s comment u xkq 7 vzp s reply"
+  ],
+  [
+   "Some User's comment, a commenter's reply",
+   "Some User s comment a commenter s reply"
+  ],
+  [
+   "See https://example.com/path?a=1.",
+   "See https example com path a 1"
+  ],
+  [
+   "See a link to example dot com.",
+   "See a link to example dot com"
+  ],
+  [
+   "Check out https://en.wikipedia.org/wiki/Foo_(bar), it's great.",
+   "Check out https en wikipedia org wiki Foo bar it s great"
+  ],
+  [
+   "Check out a link to Wikipedia, it's great.",
+   "Check out a link to Wikipedia it s great"
+  ],
+  [
+   "Source: [the study](https://www.nature.com/articles/x) shows",
+   "Source the study https www nature com articles x shows"
+  ],
+  [
+   "Source: the study shows",
+   "Source the study shows"
+  ],
+  [
+   "[link: nytimes.com]",
+   "link nytimes com"
+  ],
+  [
+   "a link to the New York Times",
+   "a link to the New York Times"
+  ],
+  [
+   "More at www.example.org/page",
+   "More at www example org page"
+  ],
+  [
+   "More at a link to example dot org",
+   "More at a link to example dot org"
+  ],
+  [
+   "It's on Amazon.com now",
+   "It s on Amazon com now"
+  ],
+  [
+   "It's on Amazon now",
+   "It s on Amazon now"
+  ],
+  [
+   "email foo.bar@example.co.uk now",
+   "email foo bar example co uk now"
+  ],
+  [
+   "email an email address now",
+   "email an email address now"
+  ],
+  [
+   "Great point 😂👍 really ❤️",
+   "Great point really"
+  ],
+  [
+   "Great point really",
+   "Great point really"
+  ],
+  [
+   "**Bold** and *italic* and _under_ and ~~strike~~ and `code` and >!spoiler!<",
+   "Bold and italic and under and strike and code and spoiler"
+  ],
+  [
+   "Bold and italic and under and strike and code and spoiler",
+   "Bold and italic and under and strike and code and spoiler"
+  ],
+  [
+   "- first item\n- second item",
+   "first item second item"
+  ],
+  [
+   "first item. second item",
+   "first item second item"
+  ],
+  [
+   "# Heading\nBody text",
+   "Heading Body text"
+  ],
+  [
+   "Heading. Body text",
+   "Heading Body text"
+  ],
+  [
+   "> quoted text\nreply",
+   "quoted text reply"
+  ],
+  [
+   "quoted text. reply",
+   "quoted text reply"
+  ],
+  [
+   "Here's my code:\n```python\nprint(1)\n```\nIt fails.",
+   "Here s my code python print 1 It fails"
+  ],
+  [
+   "Here's my code: a code snippet. It fails.",
+   "Here s my code a code snippet It fails"
+  ],
+  [
+   "an unclosed ``` fence keeps the rest",
+   "an unclosed fence keeps the rest"
+  ],
+  [
+   "an unclosed fence keeps the rest",
+   "an unclosed fence keeps the rest"
+  ],
+  [
+   "Hello :) world :D <3",
+   "Hello world D 3"
+  ],
+  [
+   "Hello world",
+   "Hello world"
+  ],
+  [
+   "&lt;tag&gt; &amp; stuff",
+   "lt tag gt amp stuff"
+  ],
+  [
+   "tag and stuff",
+   "tag and stuff"
+  ],
+  [
+   "😂😂",
+   "😂😂"
+  ],
+  [
+   "50% of people",
+   "50 of people"
+  ],
+  [
+   "50 percent of people",
+   "50 percent of people"
+  ],
+  [
+   "R&D",
+   "R D"
+  ],
+  [
+   "R and D",
+   "R and D"
+  ],
+  [
+   "~5 people",
+   "5 people"
+  ],
+  [
+   "about 5 people",
+   "about 5 people"
+  ],
+  [
+   "C++ rocks",
+   "C rocks"
+  ],
+  [
+   "C plus plus rocks",
+   "C plus plus rocks"
+  ],
+  [
+   "#1 rule",
+   "1 rule"
+  ],
+  [
+   "number 1 rule",
+   "number 1 rule"
+  ],
+  [
+   "20°C outside",
+   "20 C outside"
+  ],
+  [
+   "20 degrees Celsius outside",
+   "20 degrees Celsius outside"
+  ],
+  [
+   "1½ hours",
+   "1 ½ hours"
+  ],
+  [
+   "1 and a half hours",
+   "1 and a half hours"
+  ],
+  [
+   "$12",
+   "12"
+  ],
+  [
+   "12 dollars",
+   "12 dollars"
+  ],
+  [
+   "$1",
+   "1"
+  ],
+  [
+   "1 dollar",
+   "1 dollar"
+  ],
+  [
+   "$1.5M",
+   "1 5 M"
+  ],
+  [
+   "1.5 million dollars",
+   "1 5 million dollars"
+  ],
+  [
+   "$10k",
+   "10 k"
+  ],
+  [
+   "10 thousand dollars",
+   "10 thousand dollars"
+  ],
+  [
+   "$0.50",
+   "0 50"
+  ],
+  [
+   "50 cents",
+   "50 cents"
+  ],
+  [
+   "$12.50",
+   "12 50"
+  ],
+  [
+   "12 dollars and 50 cents",
+   "12 dollars and 50 cents"
+  ],
+  [
+   "£5",
+   "5"
+  ],
+  [
+   "5 pounds",
+   "5 pounds"
+  ],
+  [
+   "$5-10",
+   "5 10"
+  ],
+  [
+   "5 to 10 dollars",
+   "5 to 10 dollars"
+  ],
+  [
+   "$1,200 a month",
+   "1 200 a month"
+  ],
+  [
+   "1200 dollars a month",
+   "1200 dollars a month"
+  ],
+  [
+   "It costs $5.99/mo",
+   "It costs 5 99 mo"
+  ],
+  [
+   "It costs 5 dollars and 99 cents per month",
+   "It costs 5 dollars and 99 cents per month"
+  ],
+  [
+   "invest a $10k bonus instead",
+   "invest a 10 k bonus instead"
+  ],
+  [
+   "invest a 10 thousand dollar bonus instead",
+   "invest a 10 thousand dollar bonus instead"
+  ],
+  [
+   "a $20 bill and an $80 dinner",
+   "a 20 bill and an 80 dinner"
+  ],
+  [
+   "a 20 dollar bill and an 80 dollar dinner",
+   "a 20 dollar bill and an 80 dollar dinner"
+  ],
+  [
+   "about a $100 a month",
+   "about a 100 a month"
+  ],
+  [
+   "about a 100 dollars a month",
+   "about a 100 dollars a month"
+  ],
+  [
+   "the $10k is gone",
+   "the 10 k is gone"
+  ],
+  [
+   "the 10 thousand dollars is gone",
+   "the 10 thousand dollars is gone"
+  ],
+  [
+   "10k upvotes",
+   "10 k upvotes"
+  ],
+  [
+   "10 thousand upvotes",
+   "10 thousand upvotes"
+  ],
+  [
+   "2x faster",
+   "2 x faster"
+  ],
+  [
+   "2 times faster",
+   "2 times faster"
+  ],
+  [
+   "1.5x",
+   "1 5 x"
+  ],
+  [
+   "1.5 times",
+   "1 5 times"
+  ],
+  [
+   "3-5 years",
+   "3 5 years"
+  ],
+  [
+   "3 to 5 years",
+   "3 to 5 years"
+  ],
+  [
+   "3 – 5 years",
+   "3 5 years"
+  ],
+  [
+   "Around 3-5% of 10k users",
+   "Around 3 5 of 10 k users"
+  ],
+  [
+   "Around 3 to 5 percent of 10 thousand users",
+   "Around 3 to 5 percent of 10 thousand users"
+  ],
+  [
+   "1,234 comments",
+   "1 234 comments"
+  ],
+  [
+   "1234 comments",
+   "1234 comments"
+  ],
+  [
+   "1,234,567",
+   "1 234 567"
+  ],
+  [
+   "1234567",
+   "1234567"
+  ],
+  [
+   "5km run",
+   "5 km run"
+  ],
+  [
+   "5 kilometers run",
+   "5 kilometers run"
+  ],
+  [
+   "a 16yo",
+   "a 16 yo"
+  ],
+  [
+   "a 16 year old",
+   "a 16 year old"
+  ],
+  [
+   "I (28F) and him (30M)",
+   "I 28 F and him 30 M"
+  ],
+  [
+   "I (28, female) and him (30, male)",
+   "I 28 female and him 30 male"
+  ],
+  [
+   "10/10 would recommend",
+   "10 10 would recommend"
+  ],
+  [
+   "10 out of 10 would recommend",
+   "10 out of 10 would recommend"
+  ],
+  [
+   "1/2 cup",
+   "1 2 cup"
+  ],
+  [
+   "one half cup",
+   "one half cup"
+  ],
+  [
+   "24/7",
+   "24 7"
+  ],
+  [
+   "24 7",
+   "24 7"
+  ],
+  [
+   "he/she",
+   "he she"
+  ],
+  [
+   "he or she",
+   "he or she"
+  ],
+  [
+   "in 1984",
+   "in 1984"
+  ],
+  [
+   "in 19 84",
+   "in 19 84"
+  ],
+  [
+   "the 1990s",
+   "the 1990 s"
+  ],
+  [
+   "the nineteen nineties",
+   "the nineteen nineties"
+  ],
+  [
+   "the '90s",
+   "the 90 s"
+  ],
+  [
+   "the nineties",
+   "the nineties"
+  ],
+  [
+   "in my 20s",
+   "in my 20 s"
+  ],
+  [
+   "in my twenties",
+   "in my twenties"
+  ],
+  [
+   "from 1939-1945",
+   "from 1939 1945"
+  ],
+  [
+   "from 19 39 to 19 45",
+   "from 19 39 to 19 45"
+  ],
+  [
+   "2026-12-02",
+   "2026 12 02"
+  ],
+  [
+   "December 2nd, 2026",
+   "December 2 nd 2026"
+  ],
+  [
+   "on 12/25/2026",
+   "on 12 25 2026"
+  ],
+  [
+   "on December 25th, 2026",
+   "on December 25 th 2026"
+  ],
+  [
+   "on 25/12/2026",
+   "on 25 12 2026"
+  ],
+  [
+   "on 25th December 2026",
+   "on 25 th December 2026"
+  ],
+  [
+   "in 1066 AD",
+   "in 1066 AD"
+  ],
+  [
+   "in 10 66 A D",
+   "in 10 66 A D"
+  ],
+  [
+   "AD 79",
+   "AD 79"
+  ],
+  [
+   "A D 79",
+   "A D 79"
+  ],
+  [
+   "at 10:30",
+   "at 10 30"
+  ],
+  [
+   "at 10 30",
+   "at 10 30"
+  ],
+  [
+   "at 3 p.m. Then",
+   "at 3 p m Then"
+  ],
+  [
+   "at 3 PM. Then",
+   "at 3 PM Then"
+  ],
+  [
+   "call 555-123-4567",
+   "call 555 123 4567"
+  ],
+  [
+   "call 5 5 5, 1 2 3, 4 5 6 7",
+   "call 5 5 5 1 2 3 4 5 6 7"
+  ],
+  [
+   "a 4K TV but 4K upvotes",
+   "a 4 K TV but 4 K upvotes"
+  ],
+  [
+   "a 4 K TV but 4 thousand upvotes",
+   "a 4 K TV but 4 thousand upvotes"
+  ],
+  [
+   "Up 15% YoY",
+   "Up 15 Yo Y"
+  ],
+  [
+   "Up 15 percent year over year",
+   "Up 15 percent year over year"
+  ],
+  [
+   "e.g. this",
+   "e g this"
+  ],
+  [
+   "for example this",
+   "for example this"
+  ],
+  [
+   "e.g., this",
+   "e g this"
+  ],
+  [
+   "for example, this",
+   "for example this"
+  ],
+  [
+   "i.e. that",
+   "i e that"
+  ],
+  [
+   "that is that",
+   "that is that"
+  ],
+  [
+   "apples, pears, etc.",
+   "apples pears etc"
+  ],
+  [
+   "apples, pears, et cetera.",
+   "apples pears et cetera"
+  ],
+  [
+   "apples, etc. are fine",
+   "apples etc are fine"
+  ],
+  [
+   "apples, et cetera are fine",
+   "apples et cetera are fine"
+  ],
+  [
+   "Apple vs. Google",
+   "Apple vs Google"
+  ],
+  [
+   "Apple versus Google",
+   "Apple versus Google"
+  ],
+  [
+   "w/ friends",
+   "w friends"
+  ],
+  [
+   "with friends",
+   "with friends"
+  ],
+  [
+   "w/o sugar",
+   "w o sugar"
+  ],
+  [
+   "without sugar",
+   "without sugar"
+  ],
+  [
+   "Dr. Smith and Mr. Jones",
+   "Dr Smith and Mr Jones"
+  ],
+  [
+   "Doctor Smith and Mister Jones",
+   "Doctor Smith and Mister Jones"
+  ],
+  [
+   "the U.S. is big",
+   "the U S is big"
+  ],
+  [
+   "the US is big",
+   "the US is big"
+  ],
+  [
+   "in the U.S.",
+   "in the U S"
+  ],
+  [
+   "in the US.",
+   "in the US"
+  ],
+  [
+   "It was great /s",
+   "It was great s"
+  ],
+  [
+   "It was great",
+   "It was great"
+  ],
+  [
+   "\"Great idea /s\" he said",
+   "Great idea s he said"
+  ],
+  [
+   "\"Great idea\" he said",
+   "Great idea he said"
+  ],
+  [
+   "NTA. Your car, your rules.",
+   "NTA Your car your rules"
+  ],
+  [
+   "Not the A-hole. Your car, your rules.",
+   "Not the A hole Your car your rules"
+  ],
+  [
+   "Honestly YTA, ESH or NAH?",
+   "Honestly YTA ESH or NAH"
+  ],
+  [
+   "Honestly you're the A-hole, everyone sucks here or no A-holes here?",
+   "Honestly you re the A hole everyone sucks here or no A holes here"
+  ],
+  [
+   "INFO: did you ask?",
+   "INFO did you ask"
+  ],
+  [
+   "Not enough info: did you ask?",
+   "Not enough info did you ask"
+  ],
+  [
+   "**TL;DR:** invest instead.",
+   "TL DR invest instead"
+  ],
+  [
+   "Too long, didn't read: invest instead.",
+   "Too long didn t read invest instead"
+  ],
+  [
+   "TIL that ELI5 works",
+   "TIL that ELI 5 works"
+  ],
+  [
+   "Today I learned that explain like I'm five works",
+   "Today I learned that explain like I m five works"
+  ],
+  [
+   "IMO, IIRC, AFAIK",
+   "IMO IIRC AFAIK"
+  ],
+  [
+   "In my opinion, if I remember correctly, as far as I know",
+   "In my opinion if I remember correctly as far as I know"
+  ],
+  [
+   "FWIW, IANAL, YMMV",
+   "FWIW IANAL YMMV"
+  ],
+  [
+   "For what it's worth, I am not a lawyer, your mileage may vary",
+   "For what it s worth I am not a lawyer your mileage may vary"
+  ],
+  [
+   "ETA: she apologized",
+   "ETA she apologized"
+  ],
+  [
+   "Edited to add: she apologized",
+   "Edited to add she apologized"
+  ],
+  [
+   "my MIL, FIL, SIL and BIL",
+   "my MIL FIL SIL and BIL"
+  ],
+  [
+   "my mother-in-law, father-in-law, sister-in-law and brother-in-law",
+   "my mother in law father in law sister in law and brother in law"
+  ],
+  [
+   "the OP's update",
+   "the OP s update"
+  ],
+  [
+   "the O P's update",
+   "the O P s update"
+  ],
+  [
+   "CMV: PSA, DM me",
+   "CMV PSA DM me"
+  ],
+  [
+   "Change my view: public service announcement, direct message me",
+   "Change my view public service announcement direct message me"
+  ],
+  [
+   "Wait... really?!",
+   "Wait really"
+  ],
+  [
+   "Wait… really?",
+   "Wait really"
+  ],
+  [
+   "No!!!",
+   "No"
+  ],
+  [
+   "No!",
+   "No"
+  ],
+  [
+   "word - word",
+   "word word"
+  ],
+  [
+   "word — word",
+   "word word"
+  ],
+  [
+   "Привет мир hello",
+   "Привет мир hello"
+  ],
+  [
+   "hello",
+   "hello"
+  ],
+  [
+   "Nguyễn said",
+   "Nguy ễn said"
+  ],
+  [
+   "Nguyen said",
+   "Nguyen said"
+  ],
+  [
+   "café naïve",
+   "caf é na ïve"
+  ],
+  [
+   "   ",
+   ""
+  ],
+  [
+   "expected",
+   "expected"
+  ],
+  [
+   "_expected",
+   "expected"
+  ],
+  [
+   "AITA",
+   "am I the A-hole"
+  ],
+  [
+   "NTA",
+   "not the A-hole"
+  ],
+  [
+   "YTA",
+   "you're the A-hole"
+  ],
+  [
+   "ESH",
+   "everyone sucks here"
+  ],
+  [
+   "NAH",
+   "no A-holes here"
+  ],
+  [
+   "INFO",
+   "not enough info"
+  ],
+  [
+   "ELI5",
+   "explain like I'm five"
+  ],
+  [
+   "IMO",
+   "in my opinion"
+  ],
+  [
+   "IMHO",
+   "in my humble opinion"
+  ],
+  [
+   "IIRC",
+   "if I remember correctly"
+  ],
+  [
+   "AFAIK",
+   "as far as I know"
+  ],
+  [
+   "TL;DR",
+   "too long, didn't read"
+  ],
+  [
+   "CMV",
+   "change my view"
+  ],
+  [
+   "PSA",
+   "public service announcement"
+  ],
+  [
+   "FWIW",
+   "for what it's worth"
+  ],
+  [
+   "IANAL",
+   "I am not a lawyer"
+  ],
+  [
+   "YMMV",
+   "your mileage may vary"
+  ],
+  [
+   "ETA",
+   "E T A"
+  ],
+  [
+   "DM",
+   "direct message"
+  ],
+  [
+   "MIL",
+   "mother-in-law"
+  ],
+  [
+   "FIL",
+   "father-in-law"
+  ],
+  [
+   "SIL",
+   "sister-in-law"
+  ],
+  [
+   "BIL",
+   "brother-in-law"
+  ],
+  [
+   "Kubernetes",
+   "Kubernetes"
+  ],
+  [
+   "cat",
+   "cat"
+  ],
+  [
+   "koo ber net ease",
+   "koo ber net ease"
+  ],
+  [
+   "dog",
+   "dog"
+  ],
+  [
+   "We run koo ber net ease.",
+   "We run koo ber net ease"
+  ],
+  [
+   "we run kubernetes.",
+   "we run kubernetes"
+  ],
+  [
+   "concatenate the dog",
+   "concatenate the dog"
+  ],
+  [
+   "We ran everyone sucks here-style",
+   "We ran everyone sucks here style"
+  ],
+  [
+   "Verdict: not the A-hole.",
+   "Verdict not the A hole"
+  ],
+  [
+   "Verdict: not the jerk.",
+   "Verdict not the jerk"
+  ],
+  [
+   "Verdict: N T A.",
+   "Verdict N T A"
+  ],
+  [
+   "on the Life Pro Tips subreddit",
+   "on the Life Pro Tips subreddit"
+  ],
+  [
+   "The Am I the A-hole subreddit",
+   "The Am I the A hole subreddit"
+  ],
+  [
+   "the nurse said",
+   "the nurse said"
+  ],
+  [
+   "the G P U (500 dollars)",
+   "the G P U 500 dollars"
+  ],
+  [
+   "xkq7vzp",
+   "xkq 7 vzp"
+  ],
+  [
+   "jfkdlsa",
+   "jfkdlsa"
+  ],
+  [
+   "Zxq_Kjfh",
+   "Zxq Kjfh"
+  ],
+  [
+   "asdfghjkl",
+   "asdfghjkl"
+  ],
+  [
+   "xXx_Gamer_xXx",
+   "x Xx Gamer x Xx"
+  ],
+  [
+   "a_b_c",
+   "a b c"
+  ],
+  [
+   "Sn1per",
+   "Sn 1 per"
+  ],
+  [
+   "l33t",
+   "l 33 t"
+  ],
+  [
+   "[deleted]",
+   "deleted"
+  ],
+  [
+   "12345",
+   "12345"
+  ],
+  [
+   "bcdfgh_lol",
+   "bcdfgh lol"
+  ],
+  [
+   "u/",
+   "u"
+  ],
+  [
+   "name with spaces",
+   "name with spaces"
+  ],
+  [
+   "Some_User123",
+   "Some User 123"
+  ],
+  [
+   "TheRealDJ",
+   "The Real DJ"
+  ],
+  [
+   "Agent47",
+   "Agent 47"
+  ],
+  [
+   "Ask Historians",
+   "Ask Historians"
+  ],
+  [
+   "Relationship Advice",
+   "Relationship Advice"
+  ],
+  [
+   "Two X Chromosomes",
+   "Two X Chromosomes"
+  ],
+  [
+   "Explain Like I'm Five",
+   "Explain Like I m Five"
+  ],
+  [
+   "example dot com",
+   "example dot com"
+  ],
+  [
+   "docs dot python dot org",
+   "docs dot python dot org"
+  ],
+  [
+   "YouTube",
+   "You Tube"
+  ],
+  [
+   "Wikipedia",
+   "Wikipedia"
+  ],
+  [
+   "Reddit",
+   "Reddit"
+  ],
+  [
+   "The first camp argued, at considerable length and with many examples, that paying off the loan early is a guaranteed return; the second camp, which was larger, said that index funds have historically done better over long periods, although several people stressed that past returns are not a promise. ",
+   "The first camp argued at considerable length and with many examples that paying off the loan early is a guaranteed return the second camp which was larger said that index funds have historically done better over long periods although several people stressed that past returns are not a promise"
+  ],
+  [
+   "u/Some_User123 said that 3-5% of $10k is about $300-500, e.g. a lot, see https://example.com/x 😂. ",
+   "u Some User 123 said that 3 5 of 10 k is about 300 500 e g a lot see https example com x"
+  ],
+  [
+   "_",
+   "_"
+  ],
+  [
+   "  ",
+   ""
+  ],
+  [
+   " -> ",
+   "->"
+  ],
+  [
+   " says ",
+   "says"
+  ],
+  [
+   "We run Kubernetes.",
+   "We run Kubernetes"
+  ],
+  [
+   "concatenate the cat",
+   "concatenate the cat"
+  ],
+  [
+   "We ran ESH-style",
+   "We ran ESH style"
+  ],
+  [
+   "Verdict: NTA.",
+   "Verdict NTA"
+  ],
+  [
+   "on r/LPT",
+   "on r LPT"
+  ],
+  [
+   "r/amitheasshole",
+   "Am I the A-hole"
+  ],
+  [
+   "u/xkq7vzp said",
+   "u xkq 7 vzp said"
+  ],
+  [
+   "the GPU",
+   "the GPU"
+  ],
+  [
+   "Some User",
+   "Some User"
+  ],
+  [
+   "u/Some_User123",
+   "u Some User 123"
+  ],
+  [
+   "/u/Some_User123",
+   "u Some User 123"
+  ],
+  [
+   "Agent 47",
+   "Agent 47"
+  ],
+  [
+   "throwaway83726",
+   "throwaway 83726"
+  ],
+  [
+   "throwaway",
+   "throwaway"
+  ],
+  [
+   "Ok-Seaweed-5678",
+   "Ok Seaweed 5678"
+  ],
+  [
+   "Ok Seaweed",
+   "Ok Seaweed"
+  ],
+  [
+   "Embarrassed_Ad5387",
+   "Embarrassed Ad 5387"
+  ],
+  [
+   "Embarrassed Ad",
+   "Embarrassed Ad"
+  ],
+  [
+   "The Real DJ",
+   "The Real DJ"
+  ],
+  [
+   "DJ_Khaled",
+   "DJ Khaled"
+  ],
+  [
+   "DJ Khaled",
+   "DJ Khaled"
+  ],
+  [
+   "MrBean",
+   "Mr Bean"
+  ],
+  [
+   "Mr Bean",
+   "Mr Bean"
+  ],
+  [
+   "AutoModerator",
+   "Auto Moderator"
+  ],
+  [
+   "Auto Moderator",
+   "Auto Moderator"
+  ],
+  [
+   "poem_for_your_sprog",
+   "poem for your sprog"
+  ],
+  [
+   "poem for your sprog",
+   "poem for your sprog"
+  ],
+  [
+   "[A-Za-z0-9 ]+",
+   "A Za z 0 9"
+  ],
+  [
+   "www.example.com",
+   "www example com"
+  ],
+  [
+   "docs.python.org",
+   "docs python org"
+  ],
+  [
+   "m.youtube.com",
+   "m youtube com"
+  ],
+  [
+   "en.wikipedia.org",
+   "en wikipedia org"
+  ],
+  [
+   "old.reddit.com",
+   "old reddit com"
+  ],
+  [
+   "short",
+   "short"
+  ],
+  [
+   "Some User said that 3 to 5 percent of 10 thousand dollars",
+   "Some User said that 3 to 5 percent of 10 thousand dollars"
+  ],
+  [
+   "r/AskHistorians",
+   "Ask Historians"
+  ],
+  [
+   "3-5 people",
+   "3 5 people"
+  ],
+  [
+   "great 😂",
+   "great"
+  ],
+  [
+   "the #hashtag",
+   "the hashtag"
+  ],
+  [
+   "a hashtag",
+   "a hashtag"
+  ],
+  [
+   "not the jerk",
+   "not the jerk"
+  ],
+  [
+   "N T A",
+   "N T A"
+  ],
+  [
+   "r/LPT",
+   "life pro tip"
+  ],
+  [
+   "Life Pro Tips",
+   "Life Pro Tips"
+  ],
+  [
+   "u/xkq7vzp",
+   "u xkq 7 vzp"
+  ],
+  [
+   "the nurse",
+   "the nurse"
+  ],
+  [
+   "GPU",
+   "GPU"
+  ],
+  [
+   "G P U ($500)",
+   "G P U 500"
+  ],
+  [
+   "espeak-ng phonemizer unavailable: ",
+   "espeak ng phonemizer unavailable"
+  ],
+  [
+   " ",
+   ""
+  ],
+  [
+   "AmItheAsshole",
+   "Am I the A-hole"
+  ],
+  [
+   "BudgetAudiophile",
+   "Budget Audiophile"
+  ],
+  [
+   "changemyview",
+   "Change My View"
+  ],
+  [
+   "Renters",
+   "Renters"
+  ],
+  [
+   "AskHistory",
+   "Ask History"
+  ],
+  [
+   "vegetablegardening",
+   "vegetablegardening"
+  ],
+  [
+   "medicaladvice",
+   "medicaladvice"
+  ],
+  [
+   "PortEllery",
+   "Port Ellery"
+  ],
+  [
+   "cocina",
+   "cocina"
+  ],
+  [
+   "HomeImprovement",
+   "Home Improvement"
+  ],
+  [
+   "mildlyinfuriating",
+   "mildlyinfuriating"
+  ],
+  [
+   "Coffee",
+   "Coffee"
+  ],
+  [
+   "AskReddit",
+   "Ask Reddit"
+  ],
+  [
+   "learnpython",
+   "learnpython"
+  ]
+ ],
+ "subreddits_with_lexicon": [
+  {
+   "lexicon": {
+    "r/LPT": "Life Pro Tips",
+    "AskHistorians": "the history experts"
+   },
+   "cases": [
+    [
+     "AskHistorians",
+     "the history experts"
+    ],
+    [
+     "r/relationship_advice",
+     "Relationship Advice"
+    ],
+    [
+     "TwoXChromosomes",
+     "Two X Chromosomes"
+    ],
+    [
+     "explainlikeimfive",
+     "Explain Like I'm Five"
+    ],
+    [
+     "r/AskReddit",
+     "Ask Reddit"
+    ],
+    [
+     "/r/AskReddit",
+     "Ask Reddit"
+    ],
+    [
+     "R/AskReddit",
+     "Ask Reddit"
+    ],
+    [
+     "/R/x",
+     "x"
+    ],
+    [
+     "r/",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "amitheasshole",
+     "Am I the A-hole"
+    ],
+    [
+     "AMITHEASSHOLE",
+     "Am I the A-hole"
+    ],
+    [
+     "r/AmItheAsshole",
+     "Am I the A-hole"
+    ],
+    [
+     "personalfinance",
+     "Personal Finance"
+    ],
+    [
+     "IAmA",
+     "I Am A"
+    ],
+    [
+     "NoStupidQuestions",
+     "No Stupid Questions"
+    ],
+    [
+     "a_b__c",
+     "a b c"
+    ],
+    [
+     "___",
+     "___"
+    ],
+    [
+     "123",
+     "123"
+    ],
+    [
+     "abc123def",
+     "abc 123 def"
+    ],
+    [
+     "ABC",
+     "ABC"
+    ],
+    [
+     "ABCdef",
+     "AB Cdef"
+    ],
+    [
+     "Ελλάδα",
+     "Ελλάδα"
+    ],
+    [
+     "日本",
+     "日本"
+    ],
+    [
+     "ÆØÅ",
+     "ÆØÅ"
+    ],
+    [
+     "straße",
+     "stra ße"
+    ],
+    [
+     "STRASSE",
+     "STRASSE"
+    ],
+    [
+     "İstanbul",
+     "İstanbul"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     " padded ",
+     "padded"
+    ],
+    [
+     "LPT",
+     "Life Pro Tips"
+    ],
+    [
+     "lpt",
+     "life pro tip"
+    ],
+    [
+     "TIL",
+     "today I learned"
+    ],
+    [
+     "todayilearned",
+     "Today I Learned"
+    ],
+    [
+     "r/IAmA_",
+     "I Am A"
+    ],
+    [
+     "_x_",
+     "x"
+    ],
+    [
+     "HTTPServer",
+     "HTTP Server"
+    ],
+    [
+     "iOS",
+     "i OS"
+    ],
+    [
+     "MacOS",
+     "Mac OS"
+    ],
+    [
+     "r2d2",
+     "r 2 d 2"
+    ],
+    [
+     "Ab12Cd",
+     "Ab 12 Cd"
+    ],
+    [
+     "r/LPT",
+     "Life Pro Tips"
+    ],
+    [
+     "AskHistorians",
+     "the history experts"
+    ]
+   ]
+  },
+  {
+   "lexicon": {
+    "straße": "the street",
+    "R/İstanbul": "the city"
+   },
+   "cases": [
+    [
+     "AskHistorians",
+     "Ask Historians"
+    ],
+    [
+     "r/relationship_advice",
+     "Relationship Advice"
+    ],
+    [
+     "TwoXChromosomes",
+     "Two X Chromosomes"
+    ],
+    [
+     "explainlikeimfive",
+     "Explain Like I'm Five"
+    ],
+    [
+     "r/AskReddit",
+     "Ask Reddit"
+    ],
+    [
+     "/r/AskReddit",
+     "Ask Reddit"
+    ],
+    [
+     "R/AskReddit",
+     "Ask Reddit"
+    ],
+    [
+     "/R/x",
+     "x"
+    ],
+    [
+     "r/",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "amitheasshole",
+     "Am I the A-hole"
+    ],
+    [
+     "AMITHEASSHOLE",
+     "Am I the A-hole"
+    ],
+    [
+     "r/AmItheAsshole",
+     "Am I the A-hole"
+    ],
+    [
+     "personalfinance",
+     "Personal Finance"
+    ],
+    [
+     "IAmA",
+     "I Am A"
+    ],
+    [
+     "NoStupidQuestions",
+     "No Stupid Questions"
+    ],
+    [
+     "a_b__c",
+     "a b c"
+    ],
+    [
+     "___",
+     "___"
+    ],
+    [
+     "123",
+     "123"
+    ],
+    [
+     "abc123def",
+     "abc 123 def"
+    ],
+    [
+     "ABC",
+     "ABC"
+    ],
+    [
+     "ABCdef",
+     "AB Cdef"
+    ],
+    [
+     "Ελλάδα",
+     "Ελλάδα"
+    ],
+    [
+     "日本",
+     "日本"
+    ],
+    [
+     "ÆØÅ",
+     "ÆØÅ"
+    ],
+    [
+     "straße",
+     "the street"
+    ],
+    [
+     "STRASSE",
+     "the street"
+    ],
+    [
+     "İstanbul",
+     "the city"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     " padded ",
+     "padded"
+    ],
+    [
+     "LPT",
+     "life pro tip"
+    ],
+    [
+     "lpt",
+     "life pro tip"
+    ],
+    [
+     "TIL",
+     "today I learned"
+    ],
+    [
+     "todayilearned",
+     "Today I Learned"
+    ],
+    [
+     "r/IAmA_",
+     "I Am A"
+    ],
+    [
+     "_x_",
+     "x"
+    ],
+    [
+     "HTTPServer",
+     "HTTP Server"
+    ],
+    [
+     "iOS",
+     "i OS"
+    ],
+    [
+     "MacOS",
+     "Mac OS"
+    ],
+    [
+     "r2d2",
+     "r 2 d 2"
+    ],
+    [
+     "Ab12Cd",
+     "Ab 12 Cd"
+    ],
+    [
+     "straße",
+     "the street"
+    ],
+    [
+     "R/İstanbul",
+     "the city"
+    ]
+   ]
+  }
+ ],
+ "domains": [
+  [
+   "www.example.com",
+   "example dot com"
+  ],
+  [
+   "docs.python.org",
+   "docs dot python dot org"
+  ],
+  [
+   "m.youtube.com",
+   "YouTube"
+  ],
+  [
+   "en.wikipedia.org",
+   "Wikipedia"
+  ],
+  [
+   "old.reddit.com",
+   "Reddit"
+  ],
+  [
+   "WWW.EXAMPLE.COM",
+   "example dot com"
+  ],
+  [
+   "example.com.",
+   "example dot com"
+  ],
+  [
+   ".example.com",
+   "example dot com"
+  ],
+  [
+   "user@example.com",
+   "example dot com"
+  ],
+  [
+   "example.com:8080",
+   "example dot com"
+  ],
+  [
+   "user:pw@host.example.org:443",
+   "host dot example dot org"
+  ],
+  [
+   "a.b.c.d.e",
+   "a dot b dot c dot d dot e"
+  ],
+  [
+   "my-site.co.uk",
+   "my site dot co dot uk"
+  ],
+  [
+   "news.bbc.co.uk",
+   "the BBC"
+  ],
+  [
+   "bbc.co.uk",
+   "the BBC"
+  ],
+  [
+   "co.uk",
+   "co dot uk"
+  ],
+  [
+   "localhost",
+   "localhost"
+  ],
+  [
+   "",
+   "a website"
+  ],
+  [
+   ".",
+   "a website"
+  ],
+  [
+   "...",
+   "a website"
+  ],
+  [
+   "www.www.com",
+   "www dot com"
+  ],
+  [
+   "www.m.example.com",
+   "example dot com"
+  ],
+  [
+   "i.imgur.com",
+   "Imgur"
+  ],
+  [
+   "v.redd.it",
+   "Reddit"
+  ],
+  [
+   "np.reddit.com",
+   "Reddit"
+  ],
+  [
+   "amp.theguardian.com",
+   "the Guardian"
+  ],
+  [
+   "mobile.twitter.com",
+   "Twitter"
+  ],
+  [
+   "x.com",
+   "X"
+  ],
+  [
+   "www.x.com",
+   "X"
+  ],
+  [
+   "foo.x.com",
+   "X"
+  ],
+  [
+   "www.google.co.jp",
+   "google dot co dot jp"
+  ],
+  [
+   "ÉXAMPLE.com",
+   "éxample dot com"
+  ],
+  [
+   "İstanbul.com",
+   "i̇stanbul dot com"
+  ],
+  [
+   "ΟΔΟΣ.gr",
+   "οδοσ dot gr"
+  ],
+  [
+   "Straße.de",
+   "straße dot de"
+  ],
+  [
+   "xn--bcher-kva.example",
+   "xn  bcher kva dot example"
+  ],
+  [
+   "a--b.example",
+   "a  b dot example"
+  ],
+  [
+   "-lead.example",
+   " lead dot example"
+  ],
+  [
+   " spaced.example.com ",
+   "spaced dot example dot com"
+  ],
+  [
+   "\texample.com\n",
+   "example dot com"
+  ],
+  [
+   "example..com",
+   "example dot com"
+  ],
+  [
+   "www.youtube.com",
+   "YouTube"
+  ],
+  [
+   "youtube.com.evil.example",
+   "youtube dot com dot evil dot example"
+  ],
+  [
+   "evil.example.youtube.com",
+   "YouTube"
+  ],
+  [
+   "www.nytimes.com",
+   "the New York Times"
+  ],
+  [
+   "washingtonpost.com",
+   "the Washington Post"
+  ],
+  [
+   "github.com",
+   "GitHub"
+  ],
+  [
+   "stackoverflow.com",
+   "Stack Overflow"
+  ],
+  [
+   "archive.org",
+   "the Internet Archive"
+  ],
+  [
+   "web.archive.org",
+   "the Internet Archive"
+  ],
+  [
+   "Some_User123",
+   "some_user123"
+  ],
+  [
+   "u/Some_User123",
+   "u/some_user123"
+  ],
+  [
+   "/u/Some_User123",
+   "/u/some_user123"
+  ],
+  [
+   "U/Some_User123",
+   "u/some_user123"
+  ],
+  [
+   "/U/x_y",
+   "/u/x_y"
+  ],
+  [
+   "Agent47",
+   "agent47"
+  ],
+  [
+   "throwaway83726",
+   "throwaway83726"
+  ],
+  [
+   "Ok-Seaweed-5678",
+   "ok seaweed 5678"
+  ],
+  [
+   "Embarrassed_Ad5387",
+   "embarrassed_ad5387"
+  ],
+  [
+   "TheRealDJ",
+   "therealdj"
+  ],
+  [
+   "DJ_Khaled",
+   "dj_khaled"
+  ],
+  [
+   "MrBean",
+   "mrbean"
+  ],
+  [
+   "AutoModerator",
+   "automoderator"
+  ],
+  [
+   "poem_for_your_sprog",
+   "poem_for_your_sprog"
+  ],
+  [
+   "xkq7vzp",
+   "xkq7vzp"
+  ],
+  [
+   "jfkdlsa",
+   "jfkdlsa"
+  ],
+  [
+   "Zxq_Kjfh",
+   "zxq_kjfh"
+  ],
+  [
+   "asdfghjkl",
+   "asdfghjkl"
+  ],
+  [
+   "xXx_Gamer_xXx",
+   "xxx_gamer_xxx"
+  ],
+  [
+   "a_b_c",
+   "a_b_c"
+  ],
+  [
+   "Sn1per",
+   "sn1per"
+  ],
+  [
+   "l33t",
+   "l33t"
+  ],
+  [
+   "[deleted]",
+   "[deleted]"
+  ],
+  [
+   "12345",
+   "12345"
+  ],
+  [
+   "bcdfgh_lol",
+   "bcdfgh_lol"
+  ],
+  [
+   "u/",
+   "u/"
+  ],
+  [
+   "name with spaces",
+   "name with spaces"
+  ],
+  [
+   "a",
+   "a"
+  ],
+  [
+   "ab",
+   "ab"
+  ],
+  [
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  [
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  [
+   "ABCDE",
+   "abcde"
+  ],
+  [
+   "ABCDEF",
+   "abcdef"
+  ],
+  [
+   "NASA_fan",
+   "nasa_fan"
+  ],
+  [
+   "hmm_ok",
+   "hmm_ok"
+  ],
+  [
+   "Mr_Mrs_Ms",
+   "mr_mrs_ms"
+  ],
+  [
+   "nyc_bbq",
+   "nyc_bbq"
+  ],
+  [
+   "tsk_tsk",
+   "tsk_tsk"
+  ],
+  [
+   "strength",
+   "strength"
+  ],
+  [
+   "rhythm",
+   "rhythm"
+  ],
+  [
+   "psst",
+   "psst"
+  ],
+  [
+   "sch",
+   "sch"
+  ],
+  [
+   "schmidt",
+   "schmidt"
+  ],
+  [
+   "tchotchke",
+   "tchotchke"
+  ],
+  [
+   "angsts",
+   "angsts"
+  ],
+  [
+   "mx_pz",
+   "mx_pz"
+  ],
+  [
+   "Agent_007",
+   "agent_007"
+  ],
+  [
+   "Agent_0071",
+   "agent_0071"
+  ],
+  [
+   "Agent_00712",
+   "agent_00712"
+  ],
+  [
+   "r2d2",
+   "r2d2"
+  ],
+  [
+   "R2D2_fan",
+   "r2d2_fan"
+  ],
+  [
+   "user_1234",
+   "user_1234"
+  ],
+  [
+   "user_12345",
+   "user_12345"
+  ],
+  [
+   "word_12_word",
+   "word_12_word"
+  ],
+  [
+   "word12word",
+   "word12word"
+  ],
+  [
+   "wo12rd",
+   "wo12rd"
+  ],
+  [
+   "a1",
+   "a1"
+  ],
+  [
+   "1a",
+   "1a"
+  ],
+  [
+   "_",
+   "_"
+  ],
+  [
+   "__",
+   "__"
+  ],
+  [
+   "-",
+   " "
+  ],
+  [
+   "--x--",
+   "  x  "
+  ],
+  [
+   "x--",
+   "x  "
+  ],
+  [
+   "Abc_",
+   "abc_"
+  ],
+  [
+   "_Abc",
+   "_abc"
+  ],
+  [
+   "ÉmileZ",
+   "émilez"
+  ],
+  [
+   "Zoë_x",
+   "zoë_x"
+  ],
+  [
+   "über_user",
+   "über_user"
+  ],
+  [
+   "日本",
+   "日本"
+  ],
+  [
+   "a.b",
+   "a dot b"
+  ],
+  [
+   "a b",
+   "a b"
+  ],
+  [
+   " padded ",
+   "padded"
+  ],
+  [
+   "\tTab",
+   "tab"
+  ],
+  [
+   "xx",
+   "xx"
+  ],
+  [
+   "QQ",
+   "qq"
+  ],
+  [
+   "qq",
+   "qq"
+  ],
+  [
+   "Qq",
+   "qq"
+  ],
+  [
+   "yY",
+   "yy"
+  ],
+  [
+   "ok_ok_ok",
+   "ok_ok_ok"
+  ],
+  [
+   "I_I_I",
+   "i_i_i"
+  ],
+  [
+   "A_b_C_d",
+   "a_b_c_d"
+  ],
+  [
+   "x_y",
+   "x_y"
+  ],
+  [
+   "OK_Y_Z",
+   "ok_y_z"
+  ],
+  [
+   "abc_d_e",
+   "abc_d_e"
+  ],
+  [
+   "camelCaseName",
+   "camelcasename"
+  ],
+  [
+   "PascalCaseName",
+   "pascalcasename"
+  ],
+  [
+   "HTTPServer",
+   "httpserver"
+  ],
+  [
+   "getHTTPResponse",
+   "gethttpresponse"
+  ],
+  [
+   "iPhoneUser",
+   "iphoneuser"
+  ],
+  [
+   "eBayer",
+   "ebayer"
+  ],
+  [
+   "McDonald",
+   "mcdonald"
+  ],
+  [
+   "IAmA_bot",
+   "iama_bot"
+  ],
+  [
+   "BotFather9000",
+   "botfather9000"
+  ],
+  [
+   "B0b",
+   "b0b"
+  ],
+  [
+   "Bob0",
+   "bob0"
+  ],
+  [
+   "Bob_0",
+   "bob_0"
+  ],
+  [
+   "Bob1",
+   "bob1"
+  ],
+  [
+   "Bob12",
+   "bob12"
+  ],
+  [
+   "Bob123",
+   "bob123"
+  ],
+  [
+   "Bob1234",
+   "bob1234"
+  ],
+  [
+   "Bob12345",
+   "bob12345"
+  ],
+  [
+   "1234_Bob",
+   "1234_bob"
+  ],
+  [
+   "Bob_1234_Smith",
+   "bob_1234_smith"
+  ],
+  [
+   "Speech normalization: deterministic rules for what the TTS front end should read.",
+   "speech normalization"
+  ],
+  [
+   "[\\w\\s.,!?;:'\\\"()—…+=-]*",
+   "[\\w\\s dot ,!?;"
+  ],
+  [
+   "¯\\_(ツ)_/¯ whatever",
+   "¯\\_(ツ)_/¯ whatever"
+  ],
+  [
+   "a < b > c",
+   "a < b > c"
+  ],
+  [
+   "5 * 3 = 15",
+   "5 * 3 = 15"
+  ],
+  [
+   "foo|bar|baz",
+   "foo|bar|baz"
+  ],
+  [
+   "user_name_here",
+   "user_name_here"
+  ],
+  [
+   "\\*not italic\\*",
+   "\\*not italic\\*"
+  ],
+  [
+   "H&M and P&G",
+   "h&m and p&g"
+  ],
+  [
+   "12/25/2026",
+   "12/25/2026"
+  ],
+  [
+   "555-123-4567",
+   "555 123 4567"
+  ],
+  [
+   "→ next ← back",
+   "→ next ← back"
+  ],
+  [
+   "x² + y² ≈ z",
+   "x² + y² ≈ z"
+  ],
+  [
+   "Price: $$$ ~~~",
+   "price"
+  ],
+  [
+   "#hashtag #CamelCase",
+   "#hashtag #camelcase"
+  ],
+  [
+   "50/50 and/or 3/4",
+   "50/50 and/or 3/4"
+  ],
+  [
+   "™®© © 2026",
+   "™®© © 2026"
+  ],
+  [
+   "Ελλάδα και αβγ",
+   "ελλάδα και αβγ"
+  ],
+  [
+   "مرحبا שלום नमस्ते 你好",
+   "مرحبا שלום नमस्ते 你好"
+  ],
+  [
+   "1️⃣ 🇺🇸 👍🏽 👨‍👩‍👧",
+   "1️⃣ 🇺🇸 👍🏽 👨‍👩‍👧"
+  ],
+  [
+   "`code` ```block```",
+   "`code` ```block```"
+  ],
+  [
+   "https://x.com/a_b?c=d&e=f#frag",
+   "https"
+  ],
+  [
+   "<br/> <b>bold</b>",
+   "<br/> <b>bold</b>"
+  ],
+  [
+   "A | B | C",
+   "a | b | c"
+  ],
+  [
+   "r/ u/ /s",
+   "r/ u/ /s"
+  ],
+  [
+   "text",
+   "text"
+  ],
+  [
+   "slˈæʃ",
+   "slˈæʃ"
+  ],
+  [
+   "dˈæʃ",
+   "dˈæʃ"
+  ],
+  [
+   "ˈæstɚɹˌɪsk",
+   "ˈæstɚɹˌɪsk"
+  ],
+  [
+   "hˈæʃ",
+   "hˈæʃ"
+  ],
+  [
+   "tˈɪldə",
+   "tˈɪldə"
+  ],
+  [
+   "bˈækslæʃ",
+   "bˈækslæʃ"
+  ],
+  [
+   "ʌndɚskˈoʊɹ",
+   "ʌndɚskˈoʊɹ"
+  ],
+  [
+   "ˈæɹoʊ",
+   "ˈæɹoʊ"
+  ],
+  [
+   "kˈɑːpɪɹˌaɪt",
+   "kˈɑːpɪɹˌaɪt"
+  ],
+  [
+   "slash",
+   "slash"
+  ],
+  [
+   "dash",
+   "dash"
+  ],
+  [
+   "asterisk",
+   "asterisk"
+  ],
+  [
+   "hash",
+   "hash"
+  ],
+  [
+   "tilde",
+   "tilde"
+  ],
+  [
+   "backslash",
+   "backslash"
+  ],
+  [
+   "underscore",
+   "underscore"
+  ],
+  [
+   "arrow",
+   "arrow"
+  ],
+  [
+   "copyright",
+   "copyright"
+  ],
+  [
+   "lˌɛɾɚ",
+   "lˌɛɾɚ"
+  ],
+  [
+   "fˈeɪs wɪð",
+   "fˈeɪs wɪð"
+  ],
+  [
+   "(en",
+   "(en"
+  ],
+  [
+   "(hi",
+   "(hi"
+  ],
+  [
+   "(zh",
+   "(zh"
+  ],
+  [
+   "letter",
+   "letter"
+  ],
+  [
+   "emoji name",
+   "emoji name"
+  ],
+  [
+   "language switch",
+   "language switch"
+  ],
+  [
+   "Sanity check of the test above: unnormalized text does trip the detector.",
+   "sanity check of the test above"
+  ],
+  [
+   "name",
+   "name"
+  ],
+  [
+   "r/AskHistorians is great.",
+   "r/askhistorians is great"
+  ],
+  [
+   "The Ask Historians subreddit is great.",
+   "the ask historians subreddit is great"
+  ],
+  [
+   "Over on r/AskHistorians, people said no.",
+   "over on r/askhistorians, people said no"
+  ],
+  [
+   "Over on the Ask Historians subreddit, people said no.",
+   "over on the ask historians subreddit, people said no"
+  ],
+  [
+   "the r/AskHistorians subreddit has rules",
+   "the r/askhistorians subreddit has rules"
+  ],
+  [
+   "The Ask Historians subreddit has rules",
+   "the ask historians subreddit has rules"
+  ],
+  [
+   "an r/AskHistorians moderator",
+   "an r/askhistorians moderator"
+  ],
+  [
+   "an Ask Historians moderator",
+   "an ask historians moderator"
+  ],
+  [
+   "a r/Fitness post",
+   "a r/fitness post"
+  ],
+  [
+   "a Fitness post",
+   "a fitness post"
+  ],
+  [
+   "r/AmItheAsshole's rules",
+   "r/amitheasshole's rules"
+  ],
+  [
+   "The Am I the A-hole subreddit's rules",
+   "the am i the a hole subreddit's rules"
+  ],
+  [
+   "I asked on /r/AskHistorians and r/history.",
+   "i asked on /r/askhistorians and r/history"
+  ],
+  [
+   "I asked on the Ask Historians subreddit and the history subreddit.",
+   "i asked on the ask historians subreddit and the history subreddit"
+  ],
+  [
+   "u/Some_User123 said so.",
+   "u/some_user123 said so"
+  ],
+  [
+   "Some User said so.",
+   "some user said so"
+  ],
+  [
+   "u/xkq7vzp disagreed.",
+   "u/xkq7vzp disagreed"
+  ],
+  [
+   "A commenter disagreed.",
+   "a commenter disagreed"
+  ],
+  [
+   "According to u/jfkdlsa, it's fine.",
+   "according to u/jfkdlsa, it's fine"
+  ],
+  [
+   "According to a commenter, it's fine.",
+   "according to a commenter, it's fine"
+  ],
+  [
+   "u/Some_User123's comment, /u/xkq7vzp's reply",
+   "u/some_user123's comment, /u/xkq7vzp's reply"
+  ],
+  [
+   "Some User's comment, a commenter's reply",
+   "some user's comment, a commenter's reply"
+  ],
+  [
+   "See https://example.com/path?a=1.",
+   "see https"
+  ],
+  [
+   "See a link to example dot com.",
+   "see a link to example dot com"
+  ],
+  [
+   "Check out https://en.wikipedia.org/wiki/Foo_(bar), it's great.",
+   "check out https"
+  ],
+  [
+   "Check out a link to Wikipedia, it's great.",
+   "check out a link to wikipedia, it's great"
+  ],
+  [
+   "Source: [the study](https://www.nature.com/articles/x) shows",
+   "source"
+  ],
+  [
+   "Source: the study shows",
+   "source"
+  ],
+  [
+   "[link: nytimes.com]",
+   "[link"
+  ],
+  [
+   "a link to the New York Times",
+   "a link to the new york times"
+  ],
+  [
+   "More at www.example.org/page",
+   "more at www dot example dot org/page"
+  ],
+  [
+   "More at a link to example dot org",
+   "more at a link to example dot org"
+  ],
+  [
+   "It's on Amazon.com now",
+   "it's on amazon dot com now"
+  ],
+  [
+   "It's on Amazon now",
+   "it's on amazon now"
+  ],
+  [
+   "email foo.bar@example.co.uk now",
+   "example dot co dot uk now"
+  ],
+  [
+   "email an email address now",
+   "email an email address now"
+  ],
+  [
+   "Great point 😂👍 really ❤️",
+   "great point 😂👍 really ❤️"
+  ],
+  [
+   "Great point really",
+   "great point really"
+  ],
+  [
+   "**Bold** and *italic* and _under_ and ~~strike~~ and `code` and >!spoiler!<",
+   "**bold** and *italic* and _under_ and ~~strike~~ and `code` and >!spoiler!<"
+  ],
+  [
+   "Bold and italic and under and strike and code and spoiler",
+   "bold and italic and under and strike and code and spoiler"
+  ],
+  [
+   "- first item\n- second item",
+   "  first item\n  second item"
+  ],
+  [
+   "first item. second item",
+   "first item dot  second item"
+  ]
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "repr": [
+  [
+   "",
+   "''"
+  ],
+  [
+   "a",
+   "'a'"
+  ],
+  [
+   "it's",
+   "\"it's\""
+  ],
+  [
+   "say \"hi\"",
+   "'say \"hi\"'"
+  ],
+  [
+   "both ' and \"",
+   "'both \\' and \"'"
+  ],
+  [
+   "back\\slash",
+   "'back\\\\slash'"
+  ],
+  [
+   "tab\tnew\nret\r",
+   "'tab\\tnew\\nret\\r'"
+  ],
+  [
+   "\u0000\u0001\u001f ­",
+   "'\\x00\\x01\\x1f\\x7f\\x80\\x9f\\xa0\\xad'"
+  ],
+  [
+   "é ☕ 東京",
+   "'é ☕ 東京'"
+  ],
+  [
+   "​  ﻿　 ",
+   "'\\u200b\\u2028\\u2029\\ufeff\\u3000 '"
+  ],
+  [
+   "😀",
+   "'😀'"
+  ],
+  [
+   "󠀁",
+   "'\\U000e0001'"
+  ],
+  [
+   "",
+   "'\\ue000'"
+  ],
+  [
+   "͸",
+   "'\\u0378'"
+  ],
+  [
+   "􏿿",
+   "'\\U0010ffff'"
+  ],
+  [
+   "𝄞",
+   "'𝄞'"
+  ]
+ ],
+ "check_voice": [
+  {
+   "voice": null,
+   "value": "tone-mid"
+  },
+  {
+   "voice": "",
+   "value": "tone-mid"
+  },
+  {
+   "voice": "tone-mid",
+   "value": "tone-mid"
+  },
+  {
+   "voice": "tone-low",
+   "value": "tone-low"
+  },
+  {
+   "voice": "nope",
+   "error": "TTSError",
+   "message": "Unknown tone voice 'nope'. Available voices: tone-high, tone-low, tone-mid"
+  },
+  {
+   "voice": "it's",
+   "error": "TTSError",
+   "message": "Unknown tone voice \"it's\". Available voices: tone-high, tone-low, tone-mid"
+  },
+  {
+   "voice": "Tone-Mid",
+   "error": "TTSError",
+   "message": "Unknown tone voice 'Tone-Mid'. Available voices: tone-high, tone-low, tone-mid"
+  },
+  {
+   "voice": "tab\t",
+   "error": "TTSError",
+   "message": "Unknown tone voice 'tab\\t'. Available voices: tone-high, tone-low, tone-mid"
+  },
+  {
+   "voice": "☕",
+   "error": "TTSError",
+   "message": "Unknown tone voice '☕'. Available voices: tone-high, tone-low, tone-mid"
+  }
+ ],
+ "check_speed": [
+  {
+   "speed": "0.5",
+   "value": "0.5"
+  },
+  {
+   "speed": "2.0",
+   "value": "2.0"
+  },
+  {
+   "speed": "1.0",
+   "value": "1.0"
+  },
+  {
+   "speed": "0.49",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got 0.49"
+  },
+  {
+   "speed": "2.01",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got 2.01"
+  },
+  {
+   "speed": "1e-300",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got 1e-300"
+  },
+  {
+   "speed": "-0.0",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got -0.0"
+  },
+  {
+   "speed": "1.25",
+   "value": "1.25"
+  },
+  {
+   "speed": "nan",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got nan"
+  },
+  {
+   "speed": "inf",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got inf"
+  },
+  {
+   "speed": "-inf",
+   "error": "TTSError",
+   "message": "Speed must be between 0.5 and 2.0, got -inf"
+  }
+ ],
+ "basename": [
+  {
+   "basename": "episode",
+   "value": "episode"
+  },
+  {
+   "basename": "",
+   "error": "ValueError",
+   "message": "basename must be a plain file name, got ''"
+  },
+  {
+   "basename": ".",
+   "error": "ValueError",
+   "message": "basename must be a plain file name, got '.'"
+  },
+  {
+   "basename": "..",
+   "error": "ValueError",
+   "message": "basename must be a plain file name, got '..'"
+  },
+  {
+   "basename": "a/b",
+   "error": "ValueError",
+   "message": "basename must be a plain file name, got 'a/b'"
+  },
+  {
+   "basename": "a\\b",
+   "error": "ValueError",
+   "message": "basename must be a plain file name, got 'a\\\\b'"
+  },
+  {
+   "basename": "a\u0000b",
+   "error": "ValueError",
+   "message": "basename must be a plain file name, got 'a\\x00b'"
+  },
+  {
+   "basename": "...",
+   "value": "..."
+  },
+  {
+   "basename": "ep isode",
+   "value": "ep isode"
+  },
+  {
+   "basename": "é",
+   "value": "é"
+  }
+ ],
+ "chime": [
+  [
+   "nope",
+   "Unknown chime kind 'nope'; choose one of intro, chapter, outro"
+  ],
+  [
+   "Intro",
+   "Unknown chime kind 'Intro'; choose one of intro, chapter, outro"
+  ],
+  [
+   "it's",
+   "Unknown chime kind \"it's\"; choose one of intro, chapter, outro"
+  ],
+  [
+   "",
+   "Unknown chime kind ''; choose one of intro, chapter, outro"
+  ]
+ ]
+}
