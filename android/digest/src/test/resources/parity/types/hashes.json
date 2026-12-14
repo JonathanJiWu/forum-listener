@@ -1,0 +1,186 @@
+{
+ "values": [
+  {
+   "value": 1700000000.0,
+   "stable_json": "1700000000.0",
+   "hash": "3547f197d0adc7ce6b4b773a115dd806dc74b340b569450a7cee4c5558c6d38c"
+  },
+  {
+   "value": 1712345678.123,
+   "stable_json": "1712345678.123",
+   "hash": "05b051f3ae8ab9a72efc03e042d373b33365891de697a106a3b5f231b7e24b33"
+  },
+  {
+   "value": 0.1,
+   "stable_json": "0.1",
+   "hash": "6a8d9ae7978e58c9a3fd1d6617a9ccd52b3462cdf347227bdcad06a25f62db72"
+  },
+  {
+   "value": 1e-05,
+   "stable_json": "1e-05",
+   "hash": "c99f74f1229219d7166972a1a9d9f2f35ca125ab35a59bacb191635f7821213f"
+  },
+  {
+   "value": 0.0001,
+   "stable_json": "0.0001",
+   "hash": "4bdba23a09b9c9472db9d19d029656e9a666e1e60bf86fa88258a86623cd8ca8"
+  },
+  {
+   "value": 1e+16,
+   "stable_json": "1e+16",
+   "hash": "ee93d802bf48214733fc214fe6bbd4fecd325c1d15ad873802550cfb05b7bb38"
+  },
+  {
+   "value": 1000000000000000.0,
+   "stable_json": "1000000000000000.0",
+   "hash": "0502f3408bd906b759c6c64c761ec2d43b1754d776f2256bd645a2ec92980525"
+  },
+  {
+   "value": 123.456,
+   "stable_json": "123.456",
+   "hash": "59055464755a66e4d3efc544e8ef129f849457d5fd92d3bfe07f894b49f9ea2c"
+  },
+  {
+   "value": -0.0,
+   "stable_json": "-0.0",
+   "hash": "57f0b23d424c9bf5b34d500fd4f830fac833067097d79f4f483e0076eab284e1"
+  },
+  {
+   "value": 2.5e-07,
+   "stable_json": "2.5e-07",
+   "hash": "04bc48d8fd490c3a6f3d783c048b0c1414fe4137dbc5bb4c8ffeb9f823088aaa"
+  },
+  {
+   "value": 0.3333333333333333,
+   "stable_json": "0.3333333333333333",
+   "hash": "7bb6a55b61f4fb564a419122d3b4a31ad785656b8ad5246abc7c85b051cf3854"
+  },
+  {
+   "value": 5e-324,
+   "stable_json": "5e-324",
+   "hash": "e02dd2c77e570700362845fe851a4456ea88177d6e50a4d5892099760ab26cfa"
+  },
+  {
+   "value": 1.7976931348623157e+308,
+   "stable_json": "1.7976931348623157e+308",
+   "hash": "991a74c84818303eaea48e72e3abac956df7c574bf34727277f86d4e698b625c"
+  },
+  {
+   "value": 100.0,
+   "stable_json": "100.0",
+   "hash": "d19302cd76ba3735f77fe155fb380456a4a68ca5564fc1fa9e4342734fc10bc9"
+  },
+  {
+   "value": 12345678901234567890,
+   "stable_json": "12345678901234567890",
+   "hash": "1a94b61b378bab7cd6479a5a85caf71521f0a1f5325e959807debd3de6f4f77f"
+  },
+  {
+   "value": -42,
+   "stable_json": "-42",
+   "hash": "f5cd6f6c68e340ee54c41c13fbd2c4c28517b650605870f6b5b8077a8db67b0e"
+  },
+  {
+   "value": true,
+   "stable_json": "true",
+   "hash": "debc2f07db78d52d2def07b7bc620d7042367501d9439a62ba09b559a98e0957"
+  },
+  {
+   "value": false,
+   "stable_json": "false",
+   "hash": "98151954f217a510702d236de168cc35d0ab2f99c4479cc9b07eeede7ef73a66"
+  },
+  {
+   "value": null,
+   "stable_json": "null",
+   "hash": "97cccb1b1197f11c6edbb0d93975220592ef8faf618c8770a131e4f7dfe567cc"
+  },
+  {
+   "value": "plain",
+   "stable_json": "\"plain\"",
+   "hash": "56cc0e57e9b16400389d6a047dae565834481d53c9fb7b791d7def9383c11dad"
+  },
+  {
+   "value": "quote \" backslash \\ slash /",
+   "stable_json": "\"quote \\\" backslash \\\\ slash /\"",
+   "hash": "eb13774e18203ddb7560d319cacf39580ac1e016cb5de763b373e17a279cac8f"
+  },
+  {
+   "value": "tab\tnew\nline\rcr\b\f\u0001\u001f",
+   "stable_json": "\"tab\\tnew\\nline\\rcr\\b\\f\\u0001\\u001f\"",
+   "hash": "9dda6027dd8ad479ba27c0d9468b5b027591fbb6c2b6462ba3ea26c74449c064"
+  },
+  {
+   "value": "unicode é ü 中文     emoji 🎧 😀",
+   "stable_json": "\"unicode é ü 中文     emoji 🎧 😀\"",
+   "hash": "69dff13357bb9900d766a9ee8996e6f293a5dded2d391b2b95547b7943f6d545"
+  },
+  {
+   "value": {
+    "b": 1,
+    "a": [
+     1,
+     2.5,
+     "x"
+    ],
+    "A": {
+     "z": null,
+     "é": true
+    },
+    "_": [],
+    "": {}
+   },
+   "stable_json": "{\"\":{},\"A\":{\"z\":null,\"é\":true},\"_\":[],\"a\":[1,2.5,\"x\"],\"b\":1}",
+   "hash": "20ea98b52149aeccb6aa9d04965f89416302008ea8b9159a2f5445e449503cc9"
+  },
+  {
+   "value": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "stable_json": "[[1,2],[3,4]]",
+   "hash": "8a3eb869386f70a661a2e4670e38a035c913d41588a68e0d9dad621398b2a6c4"
+  }
+ ],
+ "sha256_hex": {
+  "parts": [
+   "a",
+   "é",
+   ""
+  ],
+  "hex": "dabd735da0c5c9aa1fe4e6dc8ee0f8d3a88cb709e0aee3cf855fdf557ed2e51a"
+ },
+ "b32": [
+  {
+   "data": "alice",
+   "length": 6,
+   "value": "FPMANS"
+  },
+  {
+   "data": "Bob_99",
+   "length": 24,
+   "value": "FM6ND6NFURXUNNK3IMZFUOBH"
+  },
+  {
+   "data": "deleted:t1_abc",
+   "length": 4,
+   "value": "3ABK"
+  },
+  {
+   "data": "中文",
+   "length": 10,
+   "value": "OJZG3CAY62"
+  },
+  {
+   "data": "",
+   "length": 52,
+   "value": "4OYMIQUY7QOBJGX36TEJS35ZEQT24QPEMSNZGTFESWMRW6CSXBKQ"
+  }
+ ]
+}

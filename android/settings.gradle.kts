@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "ForumListener"
 include(":app")
+include(":digest")

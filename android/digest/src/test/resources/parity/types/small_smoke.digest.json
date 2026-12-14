@@ -1,0 +1,1437 @@
+{
+ "format": "forum-listener.digest.v1",
+ "snapshot_id": "sn_5ade5db1292ecd96",
+ "thread": {
+  "post_id": "smallsmoke",
+  "title": "Is it OK to store coffee beans in the freezer?",
+  "subreddit": "Coffee",
+  "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/",
+  "author": "freezer_curious_42",
+  "created_utc": 1796032800.0,
+  "captured_at": "2024-01-01T00:00:00Z",
+  "num_comments": 9,
+  "flair": null,
+  "is_self": true,
+  "link_domain": null,
+  "nsfw": false,
+  "locked": false,
+  "archived": false
+ },
+ "options": {
+  "length": "standard",
+  "style": "narrator",
+  "names": "main",
+  "coverage": "top",
+  "max_comments": 2000,
+  "focus": null,
+  "review_gate": "auto_hold",
+  "economy": false,
+  "make_audio": true
+ },
+ "engine": "heuristic",
+ "thread_type": "advice",
+ "question": "Is it OK to store coffee beans in the freezer?",
+ "tldr": [
+  {
+   "id": "d1",
+   "text": "{{who:OP}} asks: “Is it OK to store coffee beans in the freezer?”",
+   "cites": [
+    "post.1"
+   ],
+   "signpost": false,
+   "generated": false,
+   "edited": false,
+   "flags": [],
+   "verdict": null
+  },
+  {
+   "id": "d2",
+   "text": "The view with the most support, from {{support:P1}}: “Freezing is fine if you do it right…”",
+   "cites": [
+    "c01.1",
+    "c02.1"
+   ],
+   "signpost": false,
+   "generated": false,
+   "edited": false,
+   "flags": [],
+   "verdict": null
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "kind": "overview",
+   "title": "The situation",
+   "intro": [],
+   "points": [
+    {
+     "id": "s1p1",
+     "kind": "question",
+     "relation": "main",
+     "position_id": null,
+     "sentences": [
+      {
+       "id": "d3",
+       "text": "{{who:OP}} asks: “Is it OK to store coffee beans in the freezer?”",
+       "cites": [
+        "post.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    },
+    {
+     "id": "s1p2",
+     "kind": "summary",
+     "relation": "main",
+     "position_id": null,
+     "sentences": [
+      {
+       "id": "d4",
+       "text": "{{who:OP}} explains: “Bought 1kg of beans on sale and there's no way I'll get through them before they go stale.”",
+       "cites": [
+        "post.2"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    }
+   ],
+   "position_ids": [],
+   "stats_line": null,
+   "confidence": "high",
+   "locked": false,
+   "hidden": false
+  },
+  {
+   "id": "s2",
+   "kind": "theme",
+   "title": "The main answers",
+   "intro": [
+    {
+     "id": "d18",
+     "text": "Opinions were divided here.",
+     "cites": [],
+     "signpost": true,
+     "generated": false,
+     "edited": false,
+     "flags": [],
+     "verdict": null
+    }
+   ],
+   "points": [
+    {
+     "id": "s2p2",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P1",
+     "sentences": [
+      {
+       "id": "d5",
+       "text": "{{support:P1}} took this view.",
+       "cites": [
+        "c01.1",
+        "c02.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d6",
+       "text": "{{who:AECCZ}} put it this way: “Freezing is fine if you do it right: split the bag into small airtight portions, about a week's worth each, and only take out what”",
+       "cites": [
+        "c01.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": [
+      {
+       "id": "s2p1",
+       "kind": "fact_claim",
+       "relation": "support",
+       "position_id": null,
+       "sentences": [
+        {
+         "id": "d7",
+         "text": "{{who:AT3UV}} added: “I vacuum-seal mine in 100g bags the day I buy them.”",
+         "cites": [
+          "c02.1"
+         ],
+         "signpost": false,
+         "generated": false,
+         "edited": false,
+         "flags": [],
+         "verdict": null
+        }
+       ],
+       "quote_from": null,
+       "sub_points": []
+      }
+     ]
+    },
+    {
+     "id": "s2p3",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P3",
+     "sentences": [
+      {
+       "id": "d8",
+       "text": "Another view came from {{support:P3}}.",
+       "cites": [
+        "c05.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d9",
+       "text": "{{who:AF64Z}} put it this way: “An airtight container in a cool, dark cupboard is fine if you use them within a few weeks.”",
+       "cites": [
+        "c05.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    },
+    {
+     "id": "s2p4",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P6",
+     "sentences": [
+      {
+       "id": "d10",
+       "text": "Another view came from {{support:P6}}.",
+       "cites": [
+        "c08.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d11",
+       "text": "{{who:A46SY}} put it this way: “Cold slows down staling, so frozen beans stay fresh for months instead of weeks.”",
+       "cites": [
+        "c08.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    },
+    {
+     "id": "s2p5",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P2",
+     "sentences": [
+      {
+       "id": "d12",
+       "text": "Another view came from {{support:P2}}.",
+       "cites": [
+        "c06.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d13",
+       "text": "{{who:AMPJO}} put it this way: “Can confirm, my beans tasted like garlic bread after a month in the freezer next to the garlic bread.”",
+       "cites": [
+        "c06.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    },
+    {
+     "id": "s2p6",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P4",
+     "sentences": [
+      {
+       "id": "d14",
+       "text": "Another view came from {{support:P4}}.",
+       "cites": [
+        "c07.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d15",
+       "text": "{{who:AY3XV}} put it this way: “garlic bread latte, coming soon to a cafe near you”",
+       "cites": [
+        "c07.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    },
+    {
+     "id": "s2p7",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P5",
+     "sentences": [
+      {
+       "id": "d16",
+       "text": "Another view came from {{support:P5}}.",
+       "cites": [
+        "c04.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d17",
+       "text": "{{who:AECCZ}} put it this way: “Let the sealed bag come up to room temperature before you open it, so moisture doesn't condense on the cold beans.”",
+       "cites": [
+        "c04.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    }
+   ],
+   "position_ids": [
+    "P1",
+    "P3",
+    "P6",
+    "P2",
+    "P4",
+    "P5"
+   ],
+   "stats_line": "6 positions · 6 commenters",
+   "confidence": "high",
+   "locked": false,
+   "hidden": false
+  },
+  {
+   "id": "s3",
+   "kind": "theme",
+   "title": "“Came here to ask the same thing”",
+   "intro": [],
+   "points": [
+    {
+     "id": "s3p1",
+     "kind": "opinion",
+     "relation": "main",
+     "position_id": "P7",
+     "sentences": [
+      {
+       "id": "d19",
+       "text": "{{support:P7}} took this view.",
+       "cites": [
+        "c09.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      },
+      {
+       "id": "d20",
+       "text": "{{who:A2JX4}} put it this way: “Came here to ask the same thing”",
+       "cites": [
+        "c09.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    }
+   ],
+   "position_ids": [
+    "P7"
+   ],
+   "stats_line": "one commenter",
+   "confidence": "high",
+   "locked": false,
+   "hidden": false
+  },
+  {
+   "id": "s4",
+   "kind": "facts",
+   "title": "Claims worth checking",
+   "intro": [],
+   "points": [
+    {
+     "id": "s4p1",
+     "kind": "fact_claim",
+     "relation": "main",
+     "position_id": null,
+     "sentences": [
+      {
+       "id": "d21",
+       "text": "{{who:AT3UV}} claims: “I vacuum-seal mine in 100g bags the day I buy them.”",
+       "cites": [
+        "c02.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    }
+   ],
+   "position_ids": [],
+   "stats_line": "1 claims",
+   "confidence": "high",
+   "locked": false,
+   "hidden": false
+  },
+  {
+   "id": "s5",
+   "kind": "wrap_up",
+   "title": "Where the thread landed",
+   "intro": [
+    {
+     "id": "d23",
+     "text": "This digest was put together offline, without an AI model, so it quotes commenters instead of summarizing them.",
+     "cites": [],
+     "signpost": true,
+     "generated": false,
+     "edited": false,
+     "flags": [],
+     "verdict": null
+    }
+   ],
+   "points": [
+    {
+     "id": "s5p1",
+     "kind": "summary",
+     "relation": "main",
+     "position_id": "P1",
+     "sentences": [
+      {
+       "id": "d22",
+       "text": "Overall, the view with the most support, from {{support:P1}}, was “Freezing is fine if you do it right…”",
+       "cites": [
+        "c01.1",
+        "c02.1"
+       ],
+       "signpost": false,
+       "generated": false,
+       "edited": false,
+       "flags": [],
+       "verdict": null
+      }
+     ],
+     "quote_from": null,
+     "sub_points": []
+    }
+   ],
+   "position_ids": [
+    "P1",
+    "P3",
+    "P6"
+   ],
+   "stats_line": "3 positions · 4 commenters",
+   "confidence": "high",
+   "locked": false,
+   "hidden": false
+  }
+ ],
+ "script": {
+  "style": "narrator",
+  "chapters": [
+   {
+    "id": "ch0",
+    "title": "Introduction",
+    "section_ids": [],
+    "segments": [
+     {
+      "id": "ch0g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v1",
+        "text": "This is an automatically generated digest of a Reddit discussion on r/Coffee, captured on January 1st.",
+        "cites": [],
+        "signpost": true,
+        "generated": true,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v2",
+        "text": "The post, titled “Is it OK to store coffee beans in the freezer,” went up on November 30th.",
+        "cites": [],
+        "signpost": true,
+        "generated": true,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v3",
+        "text": "It covers 9 comments.",
+        "cites": [],
+        "signpost": true,
+        "generated": true,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": true
+   },
+   {
+    "id": "ch1",
+    "title": "The situation",
+    "section_ids": [
+     "s1"
+    ],
+    "segments": [
+     {
+      "id": "ch1g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v4",
+        "text": "Let's start with the situation.",
+        "cites": [],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch1g2",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v5",
+        "text": "{{who:OP}} asks: “Is it OK to store coffee beans in the freezer?”",
+        "cites": [
+         "post.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch1g3",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v6",
+        "text": "{{who:OP}} explains: “Bought 1kg of beans on sale and there's no way I'll get through them before they go stale.”",
+        "cites": [
+         "post.2"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": false
+   },
+   {
+    "id": "ch2",
+    "title": "The main answers",
+    "section_ids": [
+     "s2"
+    ],
+    "segments": [
+     {
+      "id": "ch2g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v7",
+        "text": "Next: The main answers.",
+        "cites": [],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g2",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v8",
+        "text": "Opinions were divided here.",
+        "cites": [],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g3",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v9",
+        "text": "{{support:P1}} took this view.",
+        "cites": [
+         "c01.1",
+         "c02.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v10",
+        "text": "{{who:AECCZ}} put it this way: “Freezing is fine if you do it right: split the bag into small airtight portions, about a week's worth each, and only take out what”",
+        "cites": [
+         "c01.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v11",
+        "text": "{{who:AT3UV}} added: “I vacuum-seal mine in 100g bags the day I buy them.”",
+        "cites": [
+         "c02.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g4",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v12",
+        "text": "Another view came from {{support:P3}}.",
+        "cites": [
+         "c05.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v13",
+        "text": "{{who:AF64Z}} put it this way: “An airtight container in a cool, dark cupboard is fine if you use them within a few weeks.”",
+        "cites": [
+         "c05.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g5",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v14",
+        "text": "Another view came from {{support:P6}}.",
+        "cites": [
+         "c08.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v15",
+        "text": "{{who:A46SY}} put it this way: “Cold slows down staling, so frozen beans stay fresh for months instead of weeks.”",
+        "cites": [
+         "c08.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g6",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v16",
+        "text": "Another view came from {{support:P2}}.",
+        "cites": [
+         "c06.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v17",
+        "text": "{{who:AMPJO}} put it this way: “Can confirm, my beans tasted like garlic bread after a month in the freezer next to the garlic bread.”",
+        "cites": [
+         "c06.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g7",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v18",
+        "text": "Another view came from {{support:P4}}.",
+        "cites": [
+         "c07.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v19",
+        "text": "{{who:AY3XV}} put it this way: “garlic bread latte, coming soon to a cafe near you”",
+        "cites": [
+         "c07.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch2g8",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v20",
+        "text": "Another view came from {{support:P5}}.",
+        "cites": [
+         "c04.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v21",
+        "text": "{{who:AECCZ}} put it this way: “Let the sealed bag come up to room temperature before you open it, so moisture doesn't condense on the cold beans.”",
+        "cites": [
+         "c04.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": false
+   },
+   {
+    "id": "ch3",
+    "title": "“Came here to ask the same thing”",
+    "section_ids": [
+     "s3"
+    ],
+    "segments": [
+     {
+      "id": "ch3g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v22",
+        "text": "Next: “Came here to ask the same thing”.",
+        "cites": [
+         "c09.1"
+        ],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch3g2",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v23",
+        "text": "{{support:P7}} took this view.",
+        "cites": [
+         "c09.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v24",
+        "text": "{{who:A2JX4}} put it this way: “Came here to ask the same thing”",
+        "cites": [
+         "c09.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": false
+   },
+   {
+    "id": "ch4",
+    "title": "Claims worth checking",
+    "section_ids": [
+     "s4"
+    ],
+    "segments": [
+     {
+      "id": "ch4g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v25",
+        "text": "Next: Claims worth checking.",
+        "cites": [],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch4g2",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v26",
+        "text": "{{who:AT3UV}} claims: “I vacuum-seal mine in 100g bags the day I buy them.”",
+        "cites": [
+         "c02.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": false
+   },
+   {
+    "id": "ch5",
+    "title": "Where the thread landed",
+    "section_ids": [
+     "s5"
+    ],
+    "segments": [
+     {
+      "id": "ch5g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v27",
+        "text": "Finally, where the thread landed.",
+        "cites": [],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch5g2",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v28",
+        "text": "This digest was put together offline, without an AI model, so it quotes commenters instead of summarizing them.",
+        "cites": [],
+        "signpost": true,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     },
+     {
+      "id": "ch5g3",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v29",
+        "text": "Overall, the view with the most support, from {{support:P1}}, was “Freezing is fine if you do it right…”",
+        "cites": [
+         "c01.1",
+         "c02.1"
+        ],
+        "signpost": false,
+        "generated": false,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": false
+   },
+   {
+    "id": "ch6",
+    "title": "Wrap-up",
+    "section_ids": [],
+    "segments": [
+     {
+      "id": "ch6g1",
+      "speaker": "narrator",
+      "sentences": [
+       {
+        "id": "v30",
+        "text": "That's the digest.",
+        "cites": [],
+        "signpost": true,
+        "generated": true,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v31",
+        "text": "Remember that it was put together automatically from a snapshot taken on January 1st, and that the most upvoted views are not necessarily correct.",
+        "cites": [],
+        "signpost": true,
+        "generated": true,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       },
+       {
+        "id": "v32",
+        "text": "The full discussion, with every comment in context, is on Reddit.",
+        "cites": [],
+        "signpost": true,
+        "generated": true,
+        "edited": false,
+        "flags": [],
+        "verdict": null
+       }
+      ]
+     }
+    ],
+    "generated": true
+   }
+  ],
+  "stale": false,
+  "word_count": 425,
+  "target_words": 1200
+ },
+ "coverage_note": "Covers 9 comments, captured Jan 1, 2024.",
+ "coverage": {
+  "captured": 9,
+  "reported": 9,
+  "with_content": 9,
+  "analyzed": 9,
+  "skipped_budget": 0,
+  "noise": 0,
+  "failed": 0,
+  "contributions": 11,
+  "deleted": 0,
+  "removed": 0,
+  "bots": 0,
+  "unexpanded_comments": 0,
+  "continue_threads": 0,
+  "partial": false,
+  "mode": "full",
+  "distinct_authors": 7,
+  "injections": 0
+ },
+ "sources": {
+  "post.1": {
+   "id": "post.1",
+   "comment_id": "post",
+   "author_key": "OP",
+   "kind": "question",
+   "summary": "Asks: “Is it OK to store coffee beans in the freezer?”",
+   "quote": "Is it OK to store coffee beans in the freezer?",
+   "excerpt": "Bought 1kg of beans on sale and there's no way I'll get through them before they go stale. Is the freezer OK, or does it ruin them?",
+   "score": 214,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/",
+   "created_utc": 1796032800.0,
+   "is_op": true,
+   "depth": 0,
+   "expertise": null,
+   "evidence": null
+  },
+  "c01.1": {
+   "id": "c01.1",
+   "comment_id": "c01",
+   "author_key": "AECCZ",
+   "kind": "opinion",
+   "summary": "Argues: “Freezing is fine if you do it right: split the bag into small airtight portions, about a week's worth each, and only take out what…”",
+   "quote": "Freezing is fine if you do it right: split the bag into small airtight portions, about a week's worth each, and only take out what",
+   "excerpt": "Freezing is fine if you do it right: split the bag into small airtight portions, about a week's worth each, and only take out what you need. Don't refreeze beans once they've thawed.",
+   "score": 180,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c01/",
+   "created_utc": 1796033520.0,
+   "is_op": false,
+   "depth": 0,
+   "expertise": null,
+   "evidence": null
+  },
+  "c02.1": {
+   "id": "c02.1",
+   "comment_id": "c02",
+   "author_key": "AT3UV",
+   "kind": "fact_claim",
+   "summary": "Claims: “I vacuum-seal mine in 100g bags the day I buy them.”",
+   "quote": "I vacuum-seal mine in 100g bags the day I buy them.",
+   "excerpt": "This. I vacuum-seal mine in 100g bags the day I buy them.",
+   "score": 60,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c02/",
+   "created_utc": 1796034000.0,
+   "is_op": false,
+   "depth": 1,
+   "expertise": null,
+   "evidence": "data"
+  },
+  "post.2": {
+   "id": "post.2",
+   "comment_id": "post",
+   "author_key": "OP",
+   "kind": "claim",
+   "summary": "Explains: “Bought 1kg of beans on sale and there's no way I'll get through them before they go stale.”",
+   "quote": "Bought 1kg of beans on sale and there's no way I'll get through them before they go stale.",
+   "excerpt": "Bought 1kg of beans on sale and there's no way I'll get through them before they go stale. Is the freezer OK, or does it ruin them?",
+   "score": 214,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/",
+   "created_utc": 1796032800.0,
+   "is_op": true,
+   "depth": 0,
+   "expertise": null,
+   "evidence": null
+  },
+  "c05.1": {
+   "id": "c05.1",
+   "comment_id": "c05",
+   "author_key": "AF64Z",
+   "kind": "opinion",
+   "summary": "Argues: “An airtight container in a cool, dark cupboard is fine if you use them within a few weeks.”",
+   "quote": "An airtight container in a cool, dark cupboard is fine if you use them within a few weeks.",
+   "excerpt": "I'd skip the freezer. An airtight container in a cool, dark cupboard is fine if you use them within a few weeks. Freezers are full of smells and coffee soaks them up.",
+   "score": 95,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c05/",
+   "created_utc": 1796033880.0,
+   "is_op": false,
+   "depth": 0,
+   "expertise": null,
+   "evidence": null
+  },
+  "c08.1": {
+   "id": "c08.1",
+   "comment_id": "c08",
+   "author_key": "A46SY",
+   "kind": "opinion",
+   "summary": "Argues: “Cold slows down staling, so frozen beans stay fresh for months instead of weeks.”",
+   "quote": "Cold slows down staling, so frozen beans stay fresh for months instead of weeks.",
+   "excerpt": "Freeze them. Cold slows down staling, so frozen beans stay fresh for months instead of weeks. Just keep them airtight.",
+   "score": 40,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c08/",
+   "created_utc": 1796035260.0,
+   "is_op": false,
+   "depth": 0,
+   "expertise": null,
+   "evidence": null
+  },
+  "c06.1": {
+   "id": "c06.1",
+   "comment_id": "c06",
+   "author_key": "AMPJO",
+   "kind": "claim",
+   "summary": "Says: “Can confirm, my beans tasted like garlic bread after a month in the freezer next to the garlic bread.”",
+   "quote": "Can confirm, my beans tasted like garlic bread after a month in the freezer next to the garlic bread.",
+   "excerpt": "Can confirm, my beans tasted like garlic bread after a month in the freezer next to the garlic bread.",
+   "score": 120,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c06/",
+   "created_utc": 1796034540.0,
+   "is_op": false,
+   "depth": 1,
+   "expertise": null,
+   "evidence": null
+  },
+  "c07.1": {
+   "id": "c07.1",
+   "comment_id": "c07",
+   "author_key": "AY3XV",
+   "kind": "claim",
+   "summary": "Says: “garlic bread latte, coming soon to a cafe near you”",
+   "quote": "garlic bread latte, coming soon to a cafe near you",
+   "excerpt": "garlic bread latte, coming soon to a cafe near you",
+   "score": 85,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c07/",
+   "created_utc": 1796035020.0,
+   "is_op": false,
+   "depth": 2,
+   "expertise": null,
+   "evidence": null
+  },
+  "c04.1": {
+   "id": "c04.1",
+   "comment_id": "c04",
+   "author_key": "AECCZ",
+   "kind": "claim",
+   "summary": "Says: “Let the sealed bag come up to room temperature before you open it, so moisture doesn't condense on the cold beans.”",
+   "quote": "Let the sealed bag come up to room temperature before you open it, so moisture doesn't condense on the cold beans.",
+   "excerpt": "Let the sealed bag come up to room temperature before you open it, so moisture doesn't condense on the cold beans.",
+   "score": 70,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c04/",
+   "created_utc": 1796034840.0,
+   "is_op": false,
+   "depth": 2,
+   "expertise": null,
+   "evidence": null
+  },
+  "c09.1": {
+   "id": "c09.1",
+   "comment_id": "c09",
+   "author_key": "A2JX4",
+   "kind": "opinion",
+   "summary": "Argues: “Came here to ask the same thing”",
+   "quote": "Came here to ask the same thing",
+   "excerpt": "Came here to ask the same thing",
+   "score": 5,
+   "url": "https://www.reddit.com/r/Coffee/comments/smallsmoke/is_it_ok_to_store_coffee_beans_in/c09/",
+   "created_utc": 1796036100.0,
+   "is_op": false,
+   "depth": 0,
+   "expertise": null,
+   "evidence": null
+  }
+ },
+ "authors": {
+  "OP": {
+   "key": "OP",
+   "username": "freezer_curious_42",
+   "is_op": true,
+   "speakable": "freezer curious 42",
+   "descriptor": null,
+   "main": false,
+   "url": "https://www.reddit.com/user/freezer_curious_42/"
+  },
+  "AECCZ": {
+   "key": "AECCZ",
+   "username": "portion_pro_pia",
+   "is_op": false,
+   "speakable": "portion pro pia",
+   "descriptor": null,
+   "main": true,
+   "url": "https://www.reddit.com/user/portion_pro_pia/"
+  },
+  "AT3UV": {
+   "key": "AT3UV",
+   "username": "vacuum_val",
+   "is_op": false,
+   "speakable": "vacuum val",
+   "descriptor": null,
+   "main": false,
+   "url": "https://www.reddit.com/user/vacuum_val/"
+  },
+  "AF64Z": {
+   "key": "AF64Z",
+   "username": "cupboard_carl",
+   "is_op": false,
+   "speakable": "cupboard carl",
+   "descriptor": null,
+   "main": true,
+   "url": "https://www.reddit.com/user/cupboard_carl/"
+  },
+  "AMPJO": {
+   "key": "AMPJO",
+   "username": "garlic_bread_gwen",
+   "is_op": false,
+   "speakable": "garlic bread gwen",
+   "descriptor": null,
+   "main": true,
+   "url": "https://www.reddit.com/user/garlic_bread_gwen/"
+  },
+  "AY3XV": {
+   "key": "AY3XV",
+   "username": "barista_bob",
+   "is_op": false,
+   "speakable": "barista bob",
+   "descriptor": null,
+   "main": true,
+   "url": "https://www.reddit.com/user/barista_bob/"
+  },
+  "A46SY": {
+   "key": "A46SY",
+   "username": "cold_facts_frank",
+   "is_op": false,
+   "speakable": "cold facts frank",
+   "descriptor": null,
+   "main": true,
+   "url": "https://www.reddit.com/user/cold_facts_frank/"
+  },
+  "A2JX4": {
+   "key": "A2JX4",
+   "username": "me_too_mia",
+   "is_op": false,
+   "speakable": "me too mia",
+   "descriptor": null,
+   "main": false,
+   "url": "https://www.reddit.com/user/me_too_mia/"
+  }
+ },
+ "positions": {
+  "P1": {
+   "id": "P1",
+   "label": "Freezing is fine if you do it right",
+   "statement": "Freezing is fine if you do it right: split the bag into small airtight portions, about a week's worth each, and only take out what",
+   "phrase": "two commenters",
+   "count_phrase": "two commenters",
+   "authors": 2,
+   "minority": false,
+   "theme_id": "T1"
+  },
+  "P2": {
+   "id": "P2",
+   "label": "My beans tasted like garlic bread after a month in",
+   "statement": "Can confirm, my beans tasted like garlic bread after a month in the freezer next to the garlic bread.",
+   "phrase": "one commenter",
+   "count_phrase": "one commenter",
+   "authors": 1,
+   "minority": false,
+   "theme_id": "T1"
+  },
+  "P3": {
+   "id": "P3",
+   "label": "An airtight container in a cool",
+   "statement": "An airtight container in a cool, dark cupboard is fine if you use them within a few weeks.",
+   "phrase": "one commenter",
+   "count_phrase": "one commenter",
+   "authors": 1,
+   "minority": false,
+   "theme_id": "T1"
+  },
+  "P4": {
+   "id": "P4",
+   "label": "Coming soon to a cafe near you",
+   "statement": "garlic bread latte, coming soon to a cafe near you",
+   "phrase": "one commenter",
+   "count_phrase": "one commenter",
+   "authors": 1,
+   "minority": false,
+   "theme_id": "T1"
+  },
+  "P5": {
+   "id": "P5",
+   "label": "Let the sealed bag come up to room temperature before",
+   "statement": "Let the sealed bag come up to room temperature before you open it, so moisture doesn't condense on the cold beans.",
+   "phrase": "one commenter",
+   "count_phrase": "one commenter",
+   "authors": 1,
+   "minority": false,
+   "theme_id": "T1"
+  },
+  "P6": {
+   "id": "P6",
+   "label": "Cold slows down staling",
+   "statement": "Cold slows down staling, so frozen beans stay fresh for months instead of weeks.",
+   "phrase": "one commenter",
+   "count_phrase": "one commenter",
+   "authors": 1,
+   "minority": false,
+   "theme_id": "T1"
+  },
+  "P7": {
+   "id": "P7",
+   "label": "Came here to ask the same thing",
+   "statement": "Came here to ask the same thing",
+   "phrase": "one commenter",
+   "count_phrase": "one commenter",
+   "authors": 1,
+   "minority": false,
+   "theme_id": "T2"
+  }
+ },
+ "verdict_tally": null,
+ "content_notes": [],
+ "verification": {
+  "checked_at": "2024-01-01T00:00:00Z",
+  "judge": "skipped (offline mode)",
+  "sentences_checked": 55,
+  "errors": 0,
+  "warnings": 1,
+  "unsupported": 0,
+  "revised": 0,
+  "dropped": 0,
+  "whole_digest": [
+   {
+    "code": "length",
+    "severity": "warning",
+    "message": "The script is 425 words; the target is about 1200.",
+    "source": "check"
+   }
+  ],
+  "hold_audio": false,
+  "summary": "55 sentences checked; judge: skipped (offline mode); 0 errors, 1 warnings."
+ },
+ "cost": {
+  "usd": 0.0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "calls": 4,
+  "cached_calls": 0,
+  "by_stage": {
+   "extract": 0.0,
+   "consolidate": 0.0,
+   "write": 0.0,
+   "script": 0.0
+  }
+ },
+ "created_at": "2024-01-01T00:00:00Z",
+ "previous_snapshot_id": null,
+ "analysis_key": "870c654438ebe993f07aecda9716be7f3f9f8d0debd8b94db54f58a202630d26",
+ "new_contribution_ids": []
+}
