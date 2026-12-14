@@ -119,10 +119,10 @@ class ClaudeEngineTest {
         judge()
         val sent = api.messages.single()
         assertEquals("POST", sent.method)
-        // The key once, as x-api-key (no Bearer header), and one version header, not the SDK's default as well.
-        assertEquals("test-key", sent.headers["x-api-key"])
-        assertNull(sent.headers.toString(), sent.headers["authorization"])
-        assertEquals("2023-06-01", sent.headers["anthropic-version"])
+        // The SDK's headers, as the server's Python SDK sends them: the key once, as a Bearer token, and one version.
+        assertEquals("Bearer test-key", sent.headers["authorization"])
+        assertNull(sent.headers.toString(), sent.headers["x-api-key"])
+        assertTrue(sent.headers.toString(), sent.headers["anthropic-version"].orEmpty().matches(Regex("\\d{4}-\\d{2}-\\d{2}")))
         assertEquals(FALLBACK_BETA, sent.headers["anthropic-beta"])
         assertEquals("text/event-stream", sent.headers["accept"])
         assertTrue(sent.headers.getValue("content-type").startsWith("application/json"))
@@ -307,9 +307,9 @@ class ClaudeEngineTest {
         assertEquals(2, api.listings.size) // both pages, once
         assertTrue(api.listings[0].query!!, "limit=100" in api.listings[0].query!!)
         assertTrue(api.listings[1].query!!, "after_id=claude-test-opus-old" in api.listings[1].query!!)
-        assertEquals("test-key", api.listings[0].headers["x-api-key"])
-        assertNull(api.listings[0].headers["authorization"])
-        assertEquals("2023-06-01", api.listings[0].headers["anthropic-version"])
+        assertEquals("Bearer test-key", api.listings[0].headers["authorization"])
+        assertNull(api.listings[0].headers["x-api-key"])
+        assertTrue(api.listings[0].headers["anthropic-version"].orEmpty().matches(Regex("\\d{4}-\\d{2}-\\d{2}")))
         assertNull("the listing sends no beta", api.listings[0].headers["anthropic-beta"])
 
         api.answer(streamed(verdicts))

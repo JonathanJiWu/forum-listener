@@ -11,6 +11,7 @@ import app.forumlistener.data.api.JobDetail
 import app.forumlistener.data.api.JobEnvelope
 import app.forumlistener.data.api.Library
 import app.forumlistener.digest.DigestJson
+import app.forumlistener.digest.pyRound
 import app.forumlistener.digest.thread.ThreadSnapshot
 import app.forumlistener.ui.PlainBox
 import java.io.File
@@ -131,8 +132,9 @@ class LocalDigestFlowTest {
             .map { it["stage"]!!.jsonPrimitive.content }
         assertEquals(runStages.sorted(), replay.stages.sorted())
         for (h in replay.headers) {
-            assertEquals(key, h["x-api-key"])
-            assertEquals("2023-06-01", h["anthropic-version"])
+            // The SDK's headers, as the server sends them: the key as a Bearer token, and an API version.
+            assertEquals("Bearer $key", h["authorization"])
+            assertTrue(h["anthropic-version"].orEmpty().isNotEmpty())
             assertTrue(h["anthropic-beta"].orEmpty(), h["anthropic-beta"].orEmpty().contains("server-side-fallback"))
         }
         for (r in replay.requests) {
@@ -146,8 +148,9 @@ class LocalDigestFlowTest {
         assertEquals("review", digest.status)
         assertTrue(digest.heldForReview)
         assertEquals(case["doc"]!!.jsonObject["sections"]!!.jsonArray.size, digest.sections.size)
+        // Rounded to 4 places, as the server's API shows it.
         val cost = case["doc"]!!.jsonObject["cost"]!!.jsonObject["usd"]!!.jsonPrimitive.content.toDouble()
-        assertEquals(cost, digest.costUsd, 1e-6)
+        assertEquals(pyRound(cost, 4), digest.costUsd, 1e-9)
         val library = get<Library>("library")
         assertEquals(listOf(digestId), library.items.map { it.id })
     }

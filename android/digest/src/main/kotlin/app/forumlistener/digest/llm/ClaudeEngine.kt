@@ -223,10 +223,7 @@ class ClaudeEngine(apiKey: String, private val modelOverride: String? = null, ba
             .apiKey(apiKey)
             .maxRetries(4)
             .timeout(LONG_CALLS)
-            // The headers agreed with the app. With x-api-key set the SDK adds no "Authorization: Bearer" header, and a
-            // client-level anthropic-version replaces the SDK's default (2026-10-21) instead of being sent twice.
-            .putHeader("x-api-key", apiKey)
-            .putHeader("anthropic-version", API_VERSION)
+            // The SDK's own headers (the key as a Bearer token, its API version), as the server's Python SDK sends them.
             .apply { baseUrl?.trimEnd('/')?.takeIf { it.isNotEmpty() }?.let(::baseUrl) }
             .build()
     }
@@ -374,13 +371,6 @@ class ClaudeEngine(apiKey: String, private val modelOverride: String? = null, ba
     }
 
     companion object {
-        /**
-         * The API version every request sends. The SDK (like the server's Python SDK) defaults to 2026-10-21; that
-         * version only changes requests this engine never makes (sampling settings, documents in assistant turns,
-         * citations in user turns, Admin API fields), so both answer these requests the same way.
-         */
-        internal const val API_VERSION = "2023-06-01"
-
         /**
          * Up to an hour for a whole call, at most ten minutes without a byte (the Python SDK's read timeout): a long
          * answer on a slow phone connection mustn't be cut off at the SDK's default ten-minute total.

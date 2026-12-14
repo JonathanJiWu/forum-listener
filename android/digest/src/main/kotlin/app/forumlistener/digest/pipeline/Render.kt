@@ -11,6 +11,7 @@ import app.forumlistener.digest.schema.Contribution
 import app.forumlistener.digest.schema.DigestDoc
 import app.forumlistener.digest.schema.Sentence
 import app.forumlistener.digest.shortDate
+import app.forumlistener.digest.speech.speakableUsername
 import app.forumlistener.digest.spokenDate
 import app.forumlistener.digest.thread.ThreadSnapshot
 import kotlinx.serialization.json.JsonElement
@@ -34,12 +35,13 @@ private val VERDICT_WORDS = mapOf(
 )
 
 /**
- * How usernames are spoken. The speech module (listener/tts/speech.py speakable_username on the server)
- * installs its function here; until then the simple [fallbackSpeakable] is used. Exceptions fall back too.
+ * How usernames are spoken: the speech package's [speakableUsername], as on the server (render.py imports
+ * listener/tts/speech.py's speakable_username). Tests may put another function here. If it throws, the
+ * simple [fallbackSpeakable] is used.
  */
 object Speakable {
     @Volatile
-    var username: (String) -> String? = ::fallbackSpeakable
+    var username: (String) -> String? = ::speakableUsername
 }
 
 fun speakable(name: String): String? = try {

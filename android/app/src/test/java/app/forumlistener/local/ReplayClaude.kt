@@ -83,7 +83,7 @@ internal class ReplayClaude(case: JsonObject, private val model: String = "claud
     }
 
     private fun messages(request: RecordedRequest): MockResponse {
-        headers += listOf("x-api-key", "anthropic-version", "anthropic-beta", "content-type")
+        headers += listOf("authorization", "x-api-key", "anthropic-version", "anthropic-beta", "content-type")
             .associateWith { request.headers[it].orEmpty() }
         val body = Json.parseToJsonElement(request.body!!.utf8()).jsonObject
         requests += body
