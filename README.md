@@ -6,9 +6,9 @@
 
 **Listen to long Reddit threads instead of scrolling through them.**
 
-Forum Listener reads every comment, writes a short summary of who said what, and reads it to you like a podcast.
+It reads every comment, sums up who said what, and reads it to you like a podcast.
 
-📱 [**Get the Android app**](https://jonathanjiwu.github.io/forum-listener/android/) &nbsp;&nbsp; ▶️ [**Try the demo**](https://jonathanjiwu.github.io/forum-listener/) &nbsp;&nbsp; 💻 [**Run it on your computer**](#on-your-computer)
+📱&nbsp;[**Get the Android app**](https://jonathanjiwu.github.io/forum-listener/android/) &nbsp;&nbsp; ▶️&nbsp;[**Try the demo**](https://jonathanjiwu.github.io/forum-listener/) &nbsp;&nbsp; 💻&nbsp;[**Run it on your computer**](#on-your-computer)
 
 </div>
 
@@ -36,9 +36,9 @@ Some threads have hundreds of comments. Forum Listener reads them all and writes
 
 ## Get started
 
-Use Forum Listener on its own on an Android phone, or on your computer.
+There are two ways to use it: on an Android phone by itself, or on your computer.
 
-<a name="the-android-app"></a>
+<a id="the-android-app"></a>
 
 ### On your Android phone
 
@@ -57,7 +57,7 @@ The phone reads digests aloud with its own voices. You can download better ones 
 
 Already running Forum Listener on your computer? Choose **With your computer** instead and connect the two: [here's how](docs/guide.md#use-the-android-app-with-your-computer).
 
-<a name="quick-start"></a>
+<a id="quick-start"></a>
 
 ### On your computer
 
@@ -85,7 +85,7 @@ To capture threads, add the Forum Listener extension to Chrome, Edge or Firefox:
 
 | | On your phone | On your computer |
 |---|---|---|
-| **The app** | Free | Free |
+| **App** | Free | Free |
 | **Digests** | Written by Claude: about $0.50 for 100 comments and $1.50–2 for 500, paid to Anthropic | Free, or written by Claude at the same price |
 | **Voices** | Your phone's own, free | Natural voices that run on your computer, free |
 
