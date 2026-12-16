@@ -79,7 +79,27 @@ listener demo-site ../gh-pages --base-path /forum-listener/
 cd ../gh-pages && git add -A && git commit -m "Update the demo" && git push
 ```
 
-The same site has the Android app's download page, in its `android/` folder, which a demo rebuild keeps. For a release, `python tools/android_page.py forum-listener-X.Y.Z.apk --version X.Y.Z --cert-sha256 … --out ../gh-pages/android` puts the signed APK there with its checksum and a page that links to it.
+The same site has the Android app's download page, in its `android/` folder, which a demo rebuild keeps. The release workflow updates it with `tools/android_page.py`, which puts the signed APK there with its checksum and a page that links to it.
+
+## Releasing
+
+1. Start the next version with `python tools/release.py bump 0.3.0`. It sets the version in the Android app (and raises its `versionCode`), `pyproject.toml` and `listener/__init__.py`, and adds 0.3.0 to `CHANGELOG.md` and to the download page's list of what's new (`NEWS` in `tools/android_page.py`). Write what's new in both.
+2. When main has everything and CI has passed, open **Actions → Release → Run workflow** on GitHub, on main. Pushing a tag like `v0.3.0` runs it too.
+
+The workflow checks that the version is the same everywhere, that the changelog and the page have something for it, that its `versionCode` is higher than the last release's, and that CI passed for the commit. Then it builds and signs the APK, checks that it's signed with the release key, creates the release (tag `v0.3.0`, with the APK, its checksum and the changelog's section as notes), and puts the APK on the download page. If a step fails, nothing is published.
+
+**Only build and check** does everything except publishing, and keeps the APK, its checksum and the notes as an artifact of the run. Running the workflow again for a version that's already out only makes sure the download page has it.
+
+The signing key is the `ANDROID_SIGNING` repository secret (**Settings → Secrets and variables → Actions**). It has four lines:
+
+```text
+store_base64=<the keystore file, base64 on one line>
+store_password=<the keystore's password>
+key_alias=<the key's alias>
+key_password=<the key's password>
+```
+
+The workflow refuses an APK signed with any other key: Android installs an update only if it's signed with the same key as the installed app. Keep a copy of the keystore and its passwords somewhere safe, outside GitHub.
 
 ## The API
 
@@ -124,5 +144,6 @@ The offline engine currently passes every gate. It presents 92% of the annotated
 | `extension/` | Forum Listener, the Manifest V3 capture extension for Chrome, Edge and Firefox; `lib/capture-core.js` also runs in the Android app's browser |
 | `android/` | the Android app: Kotlin and Jetpack Compose, Media3 for playback, WorkManager for downloads and notifications; `digest/` is the pipeline for using it on its own |
 | `contracts/` | API fixtures and URL test vectors that the server's and the app's tests both use |
-| `tools/` | the Kotlin parity fixtures, the Android download page and the README's pictures |
+| `tools/` | the Kotlin parity fixtures, the release steps, the Android download page and the README's pictures |
+| `.github/workflows/` | CI, and the release workflow |
 | `docs/` | the plan, the user guide, this file, and the capture-format contract between the capture code and the app |

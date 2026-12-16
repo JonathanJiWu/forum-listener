@@ -1,7 +1,7 @@
 """Write the Android app's download page for GitHub Pages: the APK, its checksum and index.html.
 
 The page lives in the `android/` folder of the gh-pages branch, next to the demo (which keeps that
-folder when it is rebuilt). For a release:
+folder when it is rebuilt). The Release workflow runs it; by hand:
 
     python tools/android_page.py forum-listener-0.2.0.apk --version 0.2.0 \\
         --cert-sha256 7e286802… --out ../gh-pages/android
@@ -64,7 +64,7 @@ PAGE = """<!doctype html>
   <h2>Two ways to use it</h2>
   <ul>
     <li><strong>On this phone only.</strong> No computer needed. The phone captures threads in its built-in Reddit browser, writes digests with Claude using your own API key (roughly $0.50 to $2 a digest, shown before you start), and reads them aloud with the phone's text-to-speech voices. Get a key from the <a href="https://console.anthropic.com/settings/keys">Anthropic Console</a> and add it in the app's Settings.</li>
-    <li><strong>With your computer.</strong> The app is a remote for your own Forum Listener server, with its offline engine and its natural voices. <a href="{repo}#the-android-app">The README</a> has the steps.</li>
+    <li><strong>With your computer.</strong> The app is a remote for your own Forum Listener server, with its offline engine and its natural voices. <a href="{repo}/blob/main/docs/guide.md#use-the-android-app-with-your-computer">The user guide</a> has the steps.</li>
   </ul>
 
   <h2>New in {version}</h2>

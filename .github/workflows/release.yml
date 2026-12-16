@@ -1,0 +1,219 @@
+name: Release
+run-name: ${{ inputs.dry_run && 'Release (only build and check)' || 'Release' }}
+
+# Publishes the version that's in the code. It checks the version, and that CI passed for the
+# commit; builds and signs the Android app; creates the GitHub release (tag v0.3.0, with the APK, its
+# checksum and the notes from CHANGELOG.md); and puts the APK on the download page.
+#
+# Run it from the Actions tab (Release → Run workflow, on main), or push a tag like v0.3.0. "Only
+# build and check" makes the release files as an artifact and publishes nothing. Run again for a
+# version that's already out, it only makes sure the download page has it. Signing needs the
+# ANDROID_SIGNING secret: see "Releasing" in docs/development.md.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only build and check (publish nothing)
+        type: boolean
+        default: false
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # the tag, the release, and the download page on the gh-pages branch
+      actions: read    # whether CI passed for the commit
+      pages: write     # ask GitHub Pages to publish the new download page
+    env:
+      DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0  # with the tags, to compare with the last release
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Check the version
+        run: |
+          version=$(python tools/release.py check)
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "OUT=$RUNNER_TEMP/release" >> "$GITHUB_ENV"
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+              echo "::error::The tag is $GITHUB_REF_NAME, but the version in the code is $version."
+              exit 1
+            fi
+          elif [ "$GITHUB_REF" != refs/heads/main ] && [ "$DRY_RUN" != true ]; then
+            echo "::error::Releases come from main. Run this on main, or choose Only build and check."
+            exit 1
+          fi
+          echo "Version $version"
+
+      - name: Check that CI passed for this commit
+        run: |
+          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?head_sha=$GITHUB_SHA&status=success&per_page=1" --jq .total_count)
+          if [ "$passed" -gt 0 ]; then
+            echo "CI passed for $GITHUB_SHA."
+          elif [ "$DRY_RUN" = true ]; then
+            echo "::warning::CI hasn't passed for $GITHUB_SHA. A real release would stop here."
+          else
+            echo "::error::CI hasn't passed for $GITHUB_SHA yet. Wait for it to finish (or fix it), then run this again."
+            exit 1
+          fi
+
+      - name: Look for the release
+        id: existing
+        run: |
+          # none, draft, incomplete (published without the APK, say made by hand) or published.
+          # Drafts have no tag yet, so look through the list.
+          # shellcheck disable=SC2016 # \(...) is jq's, not the shell's
+          state=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '
+            [.[] | select(.tag_name == "v\($ENV.VERSION)")][0] // empty
+            | if .draft then "draft"
+              elif any(.assets[]; .name == "forum-listener-\($ENV.VERSION).apk") then "published"
+              else "incomplete" end')
+          state=${state:-none}
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+          echo "v$VERSION: $state"
+          mkdir -p "$OUT"
+          if [ "$state" = published ]; then
+            echo "v$VERSION is already out, so this only makes sure the download page has it."
+            for name in "forum-listener-$VERSION.apk" "forum-listener-$VERSION.apk.sha256"; do
+              id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/v$VERSION" --jq ".assets[] | select(.name == \"$name\") | .id")
+              gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > "$OUT/$name"
+            done
+            (cd "$OUT" && sha256sum --check "forum-listener-$VERSION.apk.sha256")
+          elif tagged=$(git rev-parse -q --verify "refs/tags/v$VERSION^{commit}") && [ "$tagged" != "$GITHUB_SHA" ]; then
+            echo "::error::The tag v$VERSION is on $tagged, not on this commit. Run the workflow on the tag instead (Use workflow from → Tags → v$VERSION)."
+            exit 1
+          fi
+
+      - uses: actions/setup-java@v5
+        if: steps.existing.outputs.state != 'published'
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Install the Android SDK platform the app compiles against
+        if: steps.existing.outputs.state != 'published'
+        run: |
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$sdkmanager" --licenses > /dev/null
+          "$sdkmanager" "platforms;android-37.2" "build-tools;37.0.0"
+
+      - name: Set up the signing key
+        if: steps.existing.outputs.state != 'published'
+        env:
+          ANDROID_SIGNING: ${{ secrets.ANDROID_SIGNING }}
+        run: |
+          if [ "$DRY_RUN" = true ]; then extra=--test-key-if-missing; else extra=; fi
+          python tools/release.py signing "$RUNNER_TEMP/signing" ${extra:+"$extra"}
+
+      - name: Build the release APK
+        if: steps.existing.outputs.state != 'published'
+        working-directory: android
+        run: ./gradlew --no-daemon assembleRelease
+
+      - name: Check the APK
+        id: apk
+        run: |
+          apk=android/app/build/outputs/apk/release/app-release.apk
+          [ "${{ steps.existing.outputs.state }}" != published ] || apk="$OUT/forum-listener-$VERSION.apk"
+          if [ "${TEST_KEY:-false}" = true ]; then extra=--any-certificate; else extra=; fi
+          python tools/release.py apk "$apk" --version "$VERSION" --out "$OUT" ${extra:+"$extra"} >> "$GITHUB_OUTPUT"
+
+      - name: Write the release notes
+        if: steps.existing.outputs.state != 'published'
+        run: |
+          python tools/release.py notes "$VERSION" --apk "$OUT/forum-listener-$VERSION.apk" \
+            --cert-sha256 "${{ steps.apk.outputs.certificate }}" > "$OUT/notes.md"
+
+      - name: Keep the release files
+        uses: actions/upload-artifact@v4
+        with:
+          name: forum-listener-${{ env.VERSION }}${{ env.DRY_RUN == 'true' && '-dry-run' || '' }}
+          path: ${{ runner.temp }}/release/
+          if-no-files-found: error
+
+      - name: Publish the release
+        if: env.DRY_RUN != 'true' && steps.existing.outputs.state != 'published'
+        run: |
+          tag="v$VERSION"
+          files=("$OUT/forum-listener-$VERSION.apk" "$OUT/forum-listener-$VERSION.apk.sha256")
+          case "${{ steps.existing.outputs.state }}" in
+            none)
+              gh release create "$tag" "${files[@]}" --title "Forum Listener $VERSION" \
+                --notes-file "$OUT/notes.md" --target "$GITHUB_SHA" ;;
+            draft)
+              gh release upload "$tag" "${files[@]}" --clobber
+              gh release edit "$tag" --title "Forum Listener $VERSION" --notes-file "$OUT/notes.md" \
+                --target "$GITHUB_SHA" --draft=false ;;
+            incomplete)
+              # Published by hand: add the files, and the notes only if it has none.
+              gh release upload "$tag" "${files[@]}" --clobber
+              if [ -z "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq '.body // ""')" ]; then
+                gh release edit "$tag" --notes-file "$OUT/notes.md"
+              fi ;;
+          esac
+          url=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq .html_url)
+          echo "Published $url"
+          echo "Published [Forum Listener $VERSION]($url)." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Update the download page
+        run: |
+          published=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/v$VERSION" --jq '.published_at // empty' 2>/dev/null) \
+            || published=
+          released=$(date -u -d "${published:-now}" '+%B %Y')
+          git fetch --no-tags origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/gh-pages" FETCH_HEAD
+          python tools/android_page.py "$OUT/forum-listener-$VERSION.apk" --version "$VERSION" \
+            --cert-sha256 "${{ steps.apk.outputs.certificate }}" --released "$released" \
+            --out "$RUNNER_TEMP/gh-pages/android"
+          cd "$RUNNER_TEMP/gh-pages"
+          git add -A android
+          if git diff --cached --quiet; then
+            echo "The download page already has $VERSION."
+          elif [ "$DRY_RUN" = true ]; then
+            git diff --cached --stat
+            echo "Only building and checking, so the page isn't published."
+          else
+            git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Android $VERSION download page"
+            git push origin HEAD:gh-pages
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
+              || echo "::notice::GitHub Pages will publish the page on its own."
+            echo "Updated the [download page](https://jonathanjiwu.github.io/forum-listener/android/)." \
+              >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: What a release would publish
+        if: env.DRY_RUN == 'true' && steps.existing.outputs.state != 'published'
+        run: |
+          {
+            echo "Only built and checked $VERSION, so nothing was published. The APK, its checksum and these"
+            echo "notes are in the forum-listener-$VERSION-dry-run artifact."
+            if [ "${TEST_KEY:-false}" = true ]; then
+              echo
+              echo "**There's no ANDROID_SIGNING secret, so the APK is signed with a throwaway key.**"
+            fi
+            echo
+            echo "---"
+            echo
+            cat "$OUT/notes.md"
+          } >> "$GITHUB_STEP_SUMMARY"
